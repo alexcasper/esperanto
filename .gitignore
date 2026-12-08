@@ -35,6 +35,7 @@ RAW/lf-arkivo/*
 # HF dataset blobs (esp-9c0/esp-aor; digests + provenance in RAW/hf-*/README.md)
 RAW/hf-*/data/*
 !RAW/hf-*/README.md
+RAW/hf-*/.gitattributes
 EVAL/**/.cache/
 
 # nix build artifacts (playwright/chromium install leaves one)
