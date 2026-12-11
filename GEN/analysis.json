@@ -1,0 +1,814 @@
+{
+ "claude": {
+  "files": 12,
+  "tokens": 1492,
+  "known_pct_mean": 98.3830048955139,
+  "known_pct_median": 98.74763361001894,
+  "known_pct_min": 95.04132231404958,
+  "productive_pct_mean": 6.409189350822008,
+  "unknown_classes_total": {
+   "unknown_root": 17,
+   "proper_noun": 7
+  },
+  "per_file": [
+   {
+    "tokens": 133,
+    "known_pct": 97.74436090225564,
+    "productive_pct": 4.511278195488722,
+    "unknown_classes": {
+     "unknown_root": 3
+    },
+    "file": "GEN/claude/p1.txt"
+   },
+   {
+    "tokens": 117,
+    "known_pct": 96.58119658119658,
+    "productive_pct": 6.837606837606837,
+    "unknown_classes": {
+     "proper_noun": 2,
+     "unknown_root": 2
+    },
+    "file": "GEN/claude/p10.txt"
+   },
+   {
+    "tokens": 109,
+    "known_pct": 99.08256880733946,
+    "productive_pct": 3.669724770642202,
+    "unknown_classes": {
+     "unknown_root": 1
+    },
+    "file": "GEN/claude/p11.txt"
+   },
+   {
+    "tokens": 121,
+    "known_pct": 95.04132231404958,
+    "productive_pct": 2.479338842975207,
+    "unknown_classes": {
+     "proper_noun": 3,
+     "unknown_root": 3
+    },
+    "file": "GEN/claude/p12.txt"
+   },
+   {
+    "tokens": 139,
+    "known_pct": 99.28057553956835,
+    "productive_pct": 4.316546762589928,
+    "unknown_classes": {
+     "unknown_root": 1
+    },
+    "file": "GEN/claude/p2.txt"
+   },
+   {
+    "tokens": 131,
+    "known_pct": 96.94656488549619,
+    "productive_pct": 9.16030534351145,
+    "unknown_classes": {
+     "unknown_root": 2,
+     "proper_noun": 2
+    },
+    "file": "GEN/claude/p3.txt"
+   },
+   {
+    "tokens": 121,
+    "known_pct": 98.34710743801652,
+    "productive_pct": 7.43801652892562,
+    "unknown_classes": {
+     "unknown_root": 2
+    },
+    "file": "GEN/claude/p4.txt"
+   },
+   {
+    "tokens": 126,
+    "known_pct": 98.41269841269842,
+    "productive_pct": 6.349206349206349,
+    "unknown_classes": {
+     "unknown_root": 2
+    },
+    "file": "GEN/claude/p5.txt"
+   },
+   {
+    "tokens": 149,
+    "known_pct": 100.0,
+    "productive_pct": 6.040268456375839,
+    "unknown_classes": {},
+    "file": "GEN/claude/p6.txt"
+   },
+   {
+    "tokens": 109,
+    "known_pct": 100.0,
+    "productive_pct": 10.091743119266056,
+    "unknown_classes": {},
+    "file": "GEN/claude/p7.txt"
+   },
+   {
+    "tokens": 119,
+    "known_pct": 99.15966386554622,
+    "productive_pct": 10.084033613445378,
+    "unknown_classes": {
+     "unknown_root": 1
+    },
+    "file": "GEN/claude/p8.txt"
+   },
+   {
+    "tokens": 118,
+    "known_pct": 100.0,
+    "productive_pct": 5.932203389830509,
+    "unknown_classes": {},
+    "file": "GEN/claude/p9.txt"
+   }
+  ]
+ },
+ "gemini": {
+  "files": 12,
+  "tokens": 1542,
+  "known_pct_mean": 98.80493828896466,
+  "known_pct_median": 99.24429019256605,
+  "known_pct_min": 96.3963963963964,
+  "productive_pct_mean": 5.416022361729107,
+  "unknown_classes_total": {
+   "proper_noun": 5,
+   "unknown_root": 12,
+   "foreign": 1
+  },
+  "per_file": [
+   {
+    "tokens": 137,
+    "known_pct": 100.0,
+    "productive_pct": 8.02919708029197,
+    "unknown_classes": {},
+    "file": "GEN/gemini/p1.txt"
+   },
+   {
+    "tokens": 120,
+    "known_pct": 98.33333333333333,
+    "productive_pct": 5.833333333333333,
+    "unknown_classes": {
+     "proper_noun": 2
+    },
+    "file": "GEN/gemini/p10.txt"
+   },
+   {
+    "tokens": 116,
+    "known_pct": 99.13793103448276,
+    "productive_pct": 4.310344827586207,
+    "unknown_classes": {
+     "unknown_root": 1
+    },
+    "file": "GEN/gemini/p11.txt"
+   },
+   {
+    "tokens": 111,
+    "known_pct": 96.3963963963964,
+    "productive_pct": 4.504504504504505,
+    "unknown_classes": {
+     "proper_noun": 3,
+     "foreign": 1
+    },
+    "file": "GEN/gemini/p12.txt"
+   },
+   {
+    "tokens": 154,
+    "known_pct": 99.35064935064935,
+    "productive_pct": 4.545454545454546,
+    "unknown_classes": {
+     "unknown_root": 1
+    },
+    "file": "GEN/gemini/p2.txt"
+   },
+   {
+    "tokens": 119,
+    "known_pct": 98.31932773109244,
+    "productive_pct": 4.201680672268908,
+    "unknown_classes": {
+     "unknown_root": 2
+    },
+    "file": "GEN/gemini/p3.txt"
+   },
+   {
+    "tokens": 119,
+    "known_pct": 100.0,
+    "productive_pct": 6.722689075630252,
+    "unknown_classes": {},
+    "file": "GEN/gemini/p4.txt"
+   },
+   {
+    "tokens": 148,
+    "known_pct": 96.62162162162163,
+    "productive_pct": 6.756756756756757,
+    "unknown_classes": {
+     "unknown_root": 5
+    },
+    "file": "GEN/gemini/p5.txt"
+   },
+   {
+    "tokens": 151,
+    "known_pct": 100.0,
+    "productive_pct": 3.9735099337748343,
+    "unknown_classes": {},
+    "file": "GEN/gemini/p6.txt"
+   },
+   {
+    "tokens": 137,
+    "known_pct": 100.0,
+    "productive_pct": 6.569343065693431,
+    "unknown_classes": {},
+    "file": "GEN/gemini/p7.txt"
+   },
+   {
+    "tokens": 120,
+    "known_pct": 97.5,
+    "productive_pct": 5.0,
+    "unknown_classes": {
+     "unknown_root": 3
+    },
+    "file": "GEN/gemini/p8.txt"
+   },
+   {
+    "tokens": 110,
+    "known_pct": 100.0,
+    "productive_pct": 4.545454545454546,
+    "unknown_classes": {},
+    "file": "GEN/gemini/p9.txt"
+   }
+  ]
+ },
+ "glm": {
+  "files": 12,
+  "tokens": 1518,
+  "known_pct_mean": 98.65169228380687,
+  "known_pct_median": 98.72418879056048,
+  "known_pct_min": 96.66666666666667,
+  "productive_pct_mean": 5.914076260048998,
+  "unknown_classes_total": {
+   "unknown_root": 18,
+   "proper_noun": 2
+  },
+  "per_file": [
+   {
+    "tokens": 150,
+    "known_pct": 100.0,
+    "productive_pct": 6.0,
+    "unknown_classes": {},
+    "file": "GEN/glm/p1.txt"
+   },
+   {
+    "tokens": 120,
+    "known_pct": 98.33333333333333,
+    "productive_pct": 2.5,
+    "unknown_classes": {
+     "unknown_root": 2
+    },
+    "file": "GEN/glm/p10.txt"
+   },
+   {
+    "tokens": 124,
+    "known_pct": 100.0,
+    "productive_pct": 3.225806451612903,
+    "unknown_classes": {},
+    "file": "GEN/glm/p11.txt"
+   },
+   {
+    "tokens": 120,
+    "known_pct": 96.66666666666667,
+    "productive_pct": 4.166666666666667,
+    "unknown_classes": {
+     "unknown_root": 3,
+     "proper_noun": 1
+    },
+    "file": "GEN/glm/p12.txt"
+   },
+   {
+    "tokens": 134,
+    "known_pct": 100.0,
+    "productive_pct": 7.462686567164179,
+    "unknown_classes": {},
+    "file": "GEN/glm/p2.txt"
+   },
+   {
+    "tokens": 125,
+    "known_pct": 97.6,
+    "productive_pct": 12.0,
+    "unknown_classes": {
+     "proper_noun": 1,
+     "unknown_root": 2
+    },
+    "file": "GEN/glm/p3.txt"
+   },
+   {
+    "tokens": 114,
+    "known_pct": 100.0,
+    "productive_pct": 3.508771929824561,
+    "unknown_classes": {},
+    "file": "GEN/glm/p4.txt"
+   },
+   {
+    "tokens": 133,
+    "known_pct": 97.74436090225564,
+    "productive_pct": 7.518796992481203,
+    "unknown_classes": {
+     "unknown_root": 3
+    },
+    "file": "GEN/glm/p5.txt"
+   },
+   {
+    "tokens": 138,
+    "known_pct": 100.0,
+    "productive_pct": 7.246376811594203,
+    "unknown_classes": {},
+    "file": "GEN/glm/p6.txt"
+   },
+   {
+    "tokens": 133,
+    "known_pct": 96.99248120300751,
+    "productive_pct": 6.7669172932330826,
+    "unknown_classes": {
+     "unknown_root": 4
+    },
+    "file": "GEN/glm/p7.txt"
+   },
+   {
+    "tokens": 114,
+    "known_pct": 97.36842105263158,
+    "productive_pct": 5.2631578947368425,
+    "unknown_classes": {
+     "unknown_root": 3
+    },
+    "file": "GEN/glm/p8.txt"
+   },
+   {
+    "tokens": 113,
+    "known_pct": 99.11504424778761,
+    "productive_pct": 5.3097345132743365,
+    "unknown_classes": {
+     "unknown_root": 1
+    },
+    "file": "GEN/glm/p9.txt"
+   }
+  ]
+ },
+ "corpus_baseline": {
+  "snippets": 47,
+  "tokens": 5879,
+  "known_pct_mean": 87.98739906743829,
+  "known_pct_median": 97.65625,
+  "known_pct_min": 23.387096774193548,
+  "productive_pct_mean": 3.9709191434657227,
+  "unknown_classes_total": {
+   "proper_noun": 222,
+   "unknown_root": 242,
+   "foreign": 180
+  },
+  "per_file": [
+   {
+    "tokens": 127,
+    "known_pct": 93.7007874015748,
+    "productive_pct": 7.874015748031496,
+    "unknown_classes": {
+     "proper_noun": 3,
+     "unknown_root": 5
+    },
+    "file": "baseline-0"
+   },
+   {
+    "tokens": 131,
+    "known_pct": 99.23664122137404,
+    "productive_pct": 6.106870229007634,
+    "unknown_classes": {
+     "proper_noun": 1
+    },
+    "file": "baseline-1"
+   },
+   {
+    "tokens": 125,
+    "known_pct": 98.4,
+    "productive_pct": 4.8,
+    "unknown_classes": {
+     "foreign": 1,
+     "unknown_root": 1
+    },
+    "file": "baseline-2"
+   },
+   {
+    "tokens": 83,
+    "known_pct": 36.144578313253014,
+    "productive_pct": 3.6144578313253013,
+    "unknown_classes": {
+     "unknown_root": 12,
+     "foreign": 17,
+     "proper_noun": 24
+    },
+    "file": "baseline-3"
+   },
+   {
+    "tokens": 132,
+    "known_pct": 95.45454545454545,
+    "productive_pct": 5.303030303030303,
+    "unknown_classes": {
+     "unknown_root": 4,
+     "proper_noun": 2
+    },
+    "file": "baseline-4"
+   },
+   {
+    "tokens": 129,
+    "known_pct": 98.44961240310077,
+    "productive_pct": 6.2015503875969,
+    "unknown_classes": {
+     "unknown_root": 1,
+     "proper_noun": 1
+    },
+    "file": "baseline-5"
+   },
+   {
+    "tokens": 128,
+    "known_pct": 90.625,
+    "productive_pct": 1.5625,
+    "unknown_classes": {
+     "proper_noun": 12
+    },
+    "file": "baseline-6"
+   },
+   {
+    "tokens": 125,
+    "known_pct": 97.6,
+    "productive_pct": 2.4,
+    "unknown_classes": {
+     "unknown_root": 1,
+     "proper_noun": 2
+    },
+    "file": "baseline-7"
+   },
+   {
+    "tokens": 129,
+    "known_pct": 98.44961240310077,
+    "productive_pct": 4.651162790697675,
+    "unknown_classes": {
+     "proper_noun": 2
+    },
+    "file": "baseline-8"
+   },
+   {
+    "tokens": 130,
+    "known_pct": 98.46153846153847,
+    "productive_pct": 3.076923076923077,
+    "unknown_classes": {
+     "unknown_root": 2
+    },
+    "file": "baseline-9"
+   },
+   {
+    "tokens": 128,
+    "known_pct": 95.3125,
+    "productive_pct": 3.125,
+    "unknown_classes": {
+     "unknown_root": 2,
+     "proper_noun": 4
+    },
+    "file": "baseline-10"
+   },
+   {
+    "tokens": 130,
+    "known_pct": 98.46153846153847,
+    "productive_pct": 6.923076923076923,
+    "unknown_classes": {
+     "unknown_root": 2
+    },
+    "file": "baseline-11"
+   },
+   {
+    "tokens": 121,
+    "known_pct": 65.2892561983471,
+    "productive_pct": 2.479338842975207,
+    "unknown_classes": {
+     "proper_noun": 27,
+     "unknown_root": 6,
+     "foreign": 9
+    },
+    "file": "baseline-12"
+   },
+   {
+    "tokens": 118,
+    "known_pct": 56.779661016949156,
+    "productive_pct": 1.694915254237288,
+    "unknown_classes": {
+     "proper_noun": 30,
+     "foreign": 9,
+     "unknown_root": 12
+    },
+    "file": "baseline-13"
+   },
+   {
+    "tokens": 131,
+    "known_pct": 97.70992366412214,
+    "productive_pct": 3.053435114503817,
+    "unknown_classes": {
+     "unknown_root": 2,
+     "proper_noun": 1
+    },
+    "file": "baseline-14"
+   },
+   {
+    "tokens": 133,
+    "known_pct": 98.49624060150376,
+    "productive_pct": 4.511278195488722,
+    "unknown_classes": {
+     "proper_noun": 2
+    },
+    "file": "baseline-15"
+   },
+   {
+    "tokens": 119,
+    "known_pct": 28.571428571428573,
+    "productive_pct": 5.042016806722689,
+    "unknown_classes": {
+     "foreign": 33,
+     "unknown_root": 36,
+     "proper_noun": 16
+    },
+    "file": "baseline-16"
+   },
+   {
+    "tokens": 127,
+    "known_pct": 100.0,
+    "productive_pct": 2.3622047244094486,
+    "unknown_classes": {},
+    "file": "baseline-17"
+   },
+   {
+    "tokens": 129,
+    "known_pct": 97.67441860465117,
+    "productive_pct": 6.2015503875969,
+    "unknown_classes": {
+     "unknown_root": 3
+    },
+    "file": "baseline-18"
+   },
+   {
+    "tokens": 124,
+    "known_pct": 23.387096774193548,
+    "productive_pct": 0.0,
+    "unknown_classes": {
+     "unknown_root": 42,
+     "foreign": 46,
+     "proper_noun": 7
+    },
+    "file": "baseline-19"
+   },
+   {
+    "tokens": 130,
+    "known_pct": 98.46153846153847,
+    "productive_pct": 6.153846153846154,
+    "unknown_classes": {
+     "unknown_root": 2
+    },
+    "file": "baseline-20"
+   },
+   {
+    "tokens": 130,
+    "known_pct": 98.46153846153847,
+    "productive_pct": 3.8461538461538463,
+    "unknown_classes": {
+     "unknown_root": 2
+    },
+    "file": "baseline-21"
+   },
+   {
+    "tokens": 130,
+    "known_pct": 97.6923076923077,
+    "productive_pct": 4.615384615384615,
+    "unknown_classes": {
+     "unknown_root": 3
+    },
+    "file": "baseline-22"
+   },
+   {
+    "tokens": 131,
+    "known_pct": 100.0,
+    "productive_pct": 3.053435114503817,
+    "unknown_classes": {},
+    "file": "baseline-23"
+   },
+   {
+    "tokens": 125,
+    "known_pct": 96.8,
+    "productive_pct": 1.6,
+    "unknown_classes": {
+     "unknown_root": 4
+    },
+    "file": "baseline-24"
+   },
+   {
+    "tokens": 130,
+    "known_pct": 98.46153846153847,
+    "productive_pct": 3.076923076923077,
+    "unknown_classes": {
+     "unknown_root": 2
+    },
+    "file": "baseline-25"
+   },
+   {
+    "tokens": 116,
+    "known_pct": 93.10344827586206,
+    "productive_pct": 0.8620689655172413,
+    "unknown_classes": {
+     "proper_noun": 8
+    },
+    "file": "baseline-26"
+   },
+   {
+    "tokens": 130,
+    "known_pct": 98.46153846153847,
+    "productive_pct": 6.923076923076923,
+    "unknown_classes": {
+     "proper_noun": 1,
+     "unknown_root": 1
+    },
+    "file": "baseline-27"
+   },
+   {
+    "tokens": 123,
+    "known_pct": 99.1869918699187,
+    "productive_pct": 1.6260162601626016,
+    "unknown_classes": {
+     "unknown_root": 1
+    },
+    "file": "baseline-28"
+   },
+   {
+    "tokens": 128,
+    "known_pct": 97.65625,
+    "productive_pct": 3.125,
+    "unknown_classes": {
+     "proper_noun": 3
+    },
+    "file": "baseline-29"
+   },
+   {
+    "tokens": 129,
+    "known_pct": 99.2248062015504,
+    "productive_pct": 2.3255813953488373,
+    "unknown_classes": {
+     "proper_noun": 1
+    },
+    "file": "baseline-30"
+   },
+   {
+    "tokens": 130,
+    "known_pct": 93.84615384615384,
+    "productive_pct": 3.076923076923077,
+    "unknown_classes": {
+     "proper_noun": 7,
+     "unknown_root": 1
+    },
+    "file": "baseline-31"
+   },
+   {
+    "tokens": 134,
+    "known_pct": 97.01492537313433,
+    "productive_pct": 5.223880597014926,
+    "unknown_classes": {
+     "unknown_root": 2,
+     "proper_noun": 2
+    },
+    "file": "baseline-32"
+   },
+   {
+    "tokens": 130,
+    "known_pct": 96.92307692307692,
+    "productive_pct": 3.076923076923077,
+    "unknown_classes": {
+     "unknown_root": 2,
+     "proper_noun": 2
+    },
+    "file": "baseline-33"
+   },
+   {
+    "tokens": 129,
+    "known_pct": 99.2248062015504,
+    "productive_pct": 3.10077519379845,
+    "unknown_classes": {
+     "unknown_root": 1
+    },
+    "file": "baseline-34"
+   },
+   {
+    "tokens": 124,
+    "known_pct": 26.612903225806452,
+    "productive_pct": 0.8064516129032258,
+    "unknown_classes": {
+     "proper_noun": 25,
+     "unknown_root": 30,
+     "foreign": 36
+    },
+    "file": "baseline-35"
+   },
+   {
+    "tokens": 130,
+    "known_pct": 100.0,
+    "productive_pct": 4.615384615384615,
+    "unknown_classes": {},
+    "file": "baseline-36"
+   },
+   {
+    "tokens": 124,
+    "known_pct": 64.51612903225806,
+    "productive_pct": 0.8064516129032258,
+    "unknown_classes": {
+     "unknown_root": 16,
+     "proper_noun": 14,
+     "foreign": 14
+    },
+    "file": "baseline-37"
+   },
+   {
+    "tokens": 131,
+    "known_pct": 96.94656488549619,
+    "productive_pct": 2.2900763358778624,
+    "unknown_classes": {
+     "unknown_root": 2,
+     "proper_noun": 2
+    },
+    "file": "baseline-38"
+   },
+   {
+    "tokens": 113,
+    "known_pct": 96.46017699115045,
+    "productive_pct": 5.3097345132743365,
+    "unknown_classes": {
+     "proper_noun": 4
+    },
+    "file": "baseline-39"
+   },
+   {
+    "tokens": 127,
+    "known_pct": 96.85039370078741,
+    "productive_pct": 1.5748031496062993,
+    "unknown_classes": {
+     "proper_noun": 4
+    },
+    "file": "baseline-40"
+   },
+   {
+    "tokens": 123,
+    "known_pct": 99.1869918699187,
+    "productive_pct": 4.878048780487805,
+    "unknown_classes": {
+     "unknown_root": 1
+    },
+    "file": "baseline-41"
+   },
+   {
+    "tokens": 119,
+    "known_pct": 87.39495798319328,
+    "productive_pct": 9.243697478991596,
+    "unknown_classes": {
+     "proper_noun": 4,
+     "unknown_root": 10,
+     "foreign": 1
+    },
+    "file": "baseline-42"
+   },
+   {
+    "tokens": 129,
+    "known_pct": 96.12403100775194,
+    "productive_pct": 3.10077519379845,
+    "unknown_classes": {
+     "proper_noun": 3,
+     "unknown_root": 2
+    },
+    "file": "baseline-43"
+   },
+   {
+    "tokens": 130,
+    "known_pct": 97.6923076923077,
+    "productive_pct": 11.538461538461538,
+    "unknown_classes": {
+     "proper_noun": 2,
+     "unknown_root": 1
+    },
+    "file": "baseline-44"
+   },
+   {
+    "tokens": 125,
+    "known_pct": 98.4,
+    "productive_pct": 4.8,
+    "unknown_classes": {
+     "proper_noun": 1,
+     "unknown_root": 1
+    },
+    "file": "baseline-45"
+   },
+   {
+    "tokens": 80,
+    "known_pct": 42.5,
+    "productive_pct": 5.0,
+    "unknown_classes": {
+     "unknown_root": 27,
+     "proper_noun": 5,
+     "foreign": 14
+    },
+    "file": "baseline-46"
+   }
+  ]
+ }
+}
