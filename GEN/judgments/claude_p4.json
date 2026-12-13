@@ -1,0 +1,41 @@
+{
+ "file_id": "claude_p4",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "urboestas",
+    "quote": "La merkata placo de la urboestas ĉiam plena",
+    "type": "grammar",
+    "why": "Missing space: should be 'urbo estas'."
+   },
+   {
+    "token": "fruktaĵoj",
+    "quote": "freŝaj legomoj kaj dolĉaj fruktaĵoj",
+    "type": "affix_misuse",
+    "why": "-aĵ- denotes a product made from fruit (jam, compote); fresh fruit at a market is 'fruktoj'."
+   },
+   {
+    "token": "senvivan",
+    "quote": "Muzikistoj trafas sian senvivan rondon",
+    "type": "affix_misuse",
+    "why": "sen- makes 'lifeless', contradicting the 'gaja melodio'; intended 'vivan' (lively), the plain adjective."
+   },
+   {
+    "token": "movigas",
+    "quote": "aliaj movigas pezajn kestojn al novaj lokoj",
+    "type": "affix_misuse",
+    "why": "-ig- causative is redundant: 'movi' is already transitive; should be 'movas' or 'translokigas'."
+   },
+   {
+    "token": "sinĝojante",
+    "quote": "Infanoj kuras ĉirkaŭ, sinĝojante inter la homoj",
+    "type": "other",
+    "why": "Non-word: the clitic 'sin' cannot attach to verb 'ĝoji'; probably intended 'sin kaŝante' or 'ĝojante'."
+   }
+  ],
+  "note": "Otherwise grammatical; the affix errors (fruktaĵoj, senviva, movigi) are classic calque-style machine mistranslations."
+ }
+}

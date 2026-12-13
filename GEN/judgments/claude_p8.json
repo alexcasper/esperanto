@@ -1,0 +1,29 @@
+{
+ "file_id": "claude_p8",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "kilometroj horaj",
+    "quote": "kun rapideco de ĉirkaŭ kvindek kilometroj horaj",
+    "type": "grammar",
+    "why": "post-noun attributive 'horaj' is not Esperanto; should be adverb 'kilometrojn hore' or 'kilometrojn en horo'"
+   },
+   {
+    "token": "kaŭzi akvon",
+    "quote": "kiuj povas kaŭzi akvon sur malaltaj stratoj",
+    "type": "word_choice",
+    "why": "one cannot 'cause water' in Esperanto; should be 'kaŭzi inundon' or 'akvo kolektiĝos sur malaltaj stratoj'"
+   },
+   {
+    "token": "celsiusaj",
+    "quote": "vespere nur ok celsiusaj gradoj",
+    "type": "foreign",
+    "why": "'Celsius' is an unassimilated proper name; the Esperanto form is 'celsiaj gradoj' or 'gradoj Celsia'"
+   }
+  ],
+  "note": "Otherwise clean; affix use (pluveto, nuboplena, promenejo, malfortiĝos, senĉese, malpermesita) is all correct."
+ }
+}

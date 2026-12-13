@@ -1,0 +1,29 @@
+{
+ "file_id": "gemini_p9",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "surteriĝanta",
+    "quote": "akvumata de la surteriĝanta pluvo",
+    "type": "word_choice",
+    "why": "surteriĝi estas la verbo por la alteriĝo de veturilo/aviadilo; pluvo falas, do 'falanta pluvo'"
+   },
+   {
+    "token": "de la patrinaj brakoj",
+    "quote": "plantita en la teron de la patrinaj brakoj",
+    "type": "word_choice",
+    "why": "kunfandita metaforo: 'la tero de la patrinaj brakoj' miksas 'patrinan teron' kaj 'brakojn'; celata probable 'en la patrinajn brakojn de la tero' aŭ simple 'en la teron'"
+   },
+   {
+    "token": "malfiksiĝas",
+    "quote": "la ŝelo malfiksiĝas",
+    "type": "word_choice",
+    "why": "semŝelo kreviĝas/malfermiĝas, ne 'mal-fiksiĝas' (iĝi malfiksita kiel ŝraŭbo); kalkulita tradukaĵo"
+   }
+  ],
+  "note": "Senerara gramatiko kaj afiksuzo krom tiuj vortelektoj; la teksto estas alie ĝusta kaj flua."
+ }
+}

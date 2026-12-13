@@ -1,0 +1,17 @@
+{
+ "file_id": "glm_p12",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "biciklovon",
+    "quote": "malfermis novan biciklovon, kiu ligas",
+    "type": "grammar",
+    "why": "Malformed word missing the -oj- of vojo; should be 'biciklovojon' (also with accusative -n as object of malfermis)"
+   }
+  ],
+  "note": "Otherwise clean: compounds (biciklovojo, laga parko, vendredvespere) are semantically transparent and affix use (igos, daŭrigon, antaŭvidas) is correct; 'igos la urbon pli sekura' uses an accepted nominative complement."
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "file_id": "glm_p8",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [],
+  "note": "clean"
+ }
+}

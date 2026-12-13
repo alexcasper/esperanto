@@ -1,0 +1,71 @@
+{
+ "file_id": "claude_p5",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "bezolas",
+    "quote": "Ĉu vi bezolas helpon?",
+    "type": "other",
+    "why": "Non-word; the verb is 'bezonas' — likely a corruption/misspelling."
+   },
+   {
+    "token": "lacigita",
+    "quote": "kiu sidis sur trunko, lacigita",
+    "type": "affix_misuse",
+    "why": "-ig- marks causing tiredness in someone else; for the state 'tired' the plain adjective 'laca' is required."
+   },
+   {
+    "token": "elfaris",
+    "quote": "kaj elfaras fajnajn ilojn el sia korpo",
+    "type": "affix_misuse",
+    "why": "el- prefixed to 'fari' gives no standard sense ('elfari' = perform/commit a deed); plain 'faris ilojn el' is correct."
+   },
+   {
+    "token": "empilis",
+    "quote": "kaj empilis la lignon",
+    "type": "foreign",
+    "why": "French-derived invented verb (empiler); Esperanto uses 'stapli' or 'amasi' (en amason)."
+   },
+   {
+    "token": "nete",
+    "quote": "empilis la lignon nete apud la kabano",
+    "type": "word_choice",
+    "why": "Calque of English 'neatly'; 'nete' means 'net/clear (as in net weight)', use 'zorge'/'ordige'."
+   },
+   {
+    "token": "mirigo",
+    "quote": "rigardis kun mirigo",
+    "type": "affix_misuse",
+    "why": "-ig- makes it 'the act of causing amazement'; the felt emotion is plain 'miro' ('kun miro')."
+   },
+   {
+    "token": "frua",
+    "quote": "Vi estas frua mirego",
+    "type": "word_choice",
+    "why": "'early' makes no sense here; the source word was surely 'vera' (true)."
+   },
+   {
+    "token": "mirego",
+    "quote": "Vi estas frua mirego",
+    "type": "affix_misuse",
+    "why": "'miro' is the feeling of amazement, not a marvel; a thing that amazes is 'mirindaĵo'."
+   },
+   {
+    "token": "kore",
+    "quote": "Ne nur maŝino, sed kore.",
+    "type": "grammar",
+    "why": "Adverb 'kore' (heartily) cannot parallel the noun 'maŝino'; needed is the noun 'koro' (a heart)."
+   },
+   {
+    "token": "bante",
+    "quote": "bante varmegajn teojn",
+    "type": "foreign",
+    "why": "Invented non-word (garbled 'bolante'/'faran­te'); no plausible Esperanto root 'bant-'."
+   }
+  ],
+  "note": "Cohesive narrative but riddled with calques and -ig-/-aĵ- affix errors; 'bezolas', 'empilis', 'bante' are outright non-words."
+ }
+}

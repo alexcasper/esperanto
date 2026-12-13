@@ -1,0 +1,23 @@
+{
+ "file_id": "claude_p12",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "STAÑO",
+    "quote": "STAÑO, 11-a de decembro",
+    "type": "foreign",
+    "why": "Dateline contains 'Ñ', which is not in Esperanto orthography; untranslated foreign fragment."
+   },
+   {
+    "token": "tri cent",
+    "quote": "proksimume tri cent loĝantoj",
+    "type": "other",
+    "why": "Composite numeral should be written as one word: 'tricent'."
+   }
+  ],
+  "note": "Otherwise well-formed; affix use (malfermo, ripozbenkoj, riparstacioj, urbestro) is correct and compounds are transparent."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "file_id": "gemini_p12",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "ledluman",
+    "quote": "havas ledluman noktan prilumon",
+    "type": "foreign",
+    "why": "English acronym LED reanalyzed as root led- (leather) + lumo, producing the nonsense word 'ledlumo'; should be 'LED-luma'/'lumdioda'."
+   },
+   {
+    "token": "stands",
+    "quote": "kun benkoj kaj biciklaj stands",
+    "type": "foreign",
+    "why": "Untranslated English 'stands' (bike stands); not an Esperanto word — e.g. 'bicikloparkaj subteniloj'."
+   },
+   {
+    "token": "计划",
+    "quote": "La urbo计划 ankaŭ estindi la vojon",
+    "type": "foreign",
+    "why": "Untranslated Chinese 计划 (plan) spliced in; should be 'La urbo planas estendi...'."
+   },
+   {
+    "token": "parte financitajn de regiona subvencio",
+    "quote": "kostis proksimume 320 mil eŭrojn, parte financitajn de regiona subvencio",
+    "type": "grammar",
+    "why": "Participle attaches to 'eŭrojn' (the euros were not financed); should modify la konstruado/projekto, with 'el/per subvencio' rather than 'de'."
+   }
+  ],
+  "note": "Overall fluent and grammatical; main faults are two untranslated foreign fragments, the LED calque 'ledlumo', and one dangling participle — no genuine affix misuse found."
+ }
+}

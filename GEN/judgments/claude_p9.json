@@ -1,0 +1,17 @@
+{
+ "file_id": "claude_p9",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "konvertita",
+    "quote": "la delikata plantido estas konvertita en fortan arbon",
+    "type": "word_choice",
+    "why": "'konverti' means to convert in the sense of religion or units; physical transformation requires 'transformita'"
+   }
+  ],
+  "note": "Otherwise clean: participles (metata, malsekigata, formataj, daŭrigata) are grammatical passives with expressed agents, and dikiĝas/multobliĝas/leviĝas/rompiĝas use -iĝ- correctly."
+ }
+}

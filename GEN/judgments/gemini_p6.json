@@ -1,0 +1,41 @@
+{
+ "file_id": "gemini_p6",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "Estimata membroj",
+    "quote": "Estimata membroj de la urba konsilantaro",
+    "type": "grammar",
+    "why": "Adjective must agree in number: 'Estimataj membroj'."
+   },
+   {
+    "token": "loke",
+    "quote": "kaj loke por maljunuloj kolektiĝi",
+    "type": "word_choice",
+    "why": "Adverb 'loke' used where the noun 'loko' is required, parallel to salonojn/ĉambrojn/spacon."
+   },
+   {
+    "token": "Servus",
+    "quote": "ĉi tiu investo Servus tutan la komunumon",
+    "type": "foreign",
+    "why": "Capitalized Latin/German word mid-sentence; intended verb form is 'servos'."
+   },
+   {
+    "token": "tutan la komunumon",
+    "quote": "Servus tutan la komunumon dum multaj jaroj",
+    "type": "grammar",
+    "why": "Article must precede the adjective: 'la tutan komunumon'."
+   },
+   {
+    "token": "Diskuti",
+    "quote": "kaj Diskuti ĝin en baldaŭa kunveno",
+    "type": "grammar",
+    "why": "Spurious mid-sentence capitalization; should be 'diskuti'."
+   }
+  ],
+  "note": "Otherwise well-formed; no genuine affix misuse found (ruiniĝi, renkontiĝoj, maljunuloj, komunuma are all correctly built)."
+ }
+}

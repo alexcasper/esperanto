@@ -1,0 +1,41 @@
+{
+ "file_id": "glm_p3",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "deadline",
+    "quote": "La deadline estas vendrede je la tria posttagmeze.",
+    "type": "foreign",
+    "why": "Untranslated English word; Esperanto needs 'limtempo' or 'limdato'."
+   },
+   {
+    "token": "kontrolu",
+    "quote": "mi kontrolu la grafikojn, ĉu?",
+    "type": "grammar",
+    "why": "Volitive -u misused in a plain first-person future statement; should be 'mi kontrolos'."
+   },
+   {
+    "token": "Konsentu",
+    "quote": "Konsentu. Ni povu renkontiĝi je la kvina",
+    "type": "grammar",
+    "why": "Imperative 'agree!' used as interjection 'agreed'; correct form is 'Konsentite' or 'Konsentas'."
+   },
+   {
+    "token": "povu",
+    "quote": "Ni povu renkontiĝi je la kvina por legi la tuton kune.",
+    "type": "grammar",
+    "why": "-u form expresses a wish, not ability; intended meaning needs 'Ni povas/povus renkontiĝi'."
+   },
+   {
+    "token": "vizje",
+    "quote": "tiam ni sendos ĝin al la estro vizje vendrede",
+    "type": "other",
+    "why": "Invented root, not a plausible Esperanto word; it is meaningless here and should be deleted."
+   }
+  ],
+  "note": "Main defect is mood misuse of -u forms plus one English loanword and one non-word; no affix misuse found."
+ }
+}

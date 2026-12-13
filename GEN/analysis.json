@@ -810,5 +810,1631 @@
     "file": "baseline-46"
    }
   ]
+ },
+ "wp_baseline": {
+  "snippets": 150,
+  "tokens": 95148,
+  "known_pct_mean": 91.76501179452158,
+  "known_pct_median": 92.55422102966716,
+  "known_pct_min": 55.66150178784267,
+  "productive_pct_mean": 3.221539992099161,
+  "unknown_classes_total": {
+   "unknown_root": 1482,
+   "proper_noun": 5490,
+   "foreign": 571,
+   "scorer_miss": 3
+  },
+  "per_file": [
+   {
+    "tokens": 470,
+    "known_pct": 96.17021276595744,
+    "productive_pct": 1.2765957446808511,
+    "unknown_classes": {
+     "unknown_root": 3,
+     "proper_noun": 15
+    },
+    "file": "wp-2M1207b.txt"
+   },
+   {
+    "tokens": 324,
+    "known_pct": 93.51851851851852,
+    "productive_pct": 2.7777777777777777,
+    "unknown_classes": {
+     "proper_noun": 18,
+     "unknown_root": 3
+    },
+    "file": "wp-34-a_IS.txt"
+   },
+   {
+    "tokens": 713,
+    "known_pct": 94.24964936886396,
+    "productive_pct": 2.9453015427769986,
+    "unknown_classes": {
+     "proper_noun": 30,
+     "unknown_root": 11
+    },
+    "file": "wp-Afonso_de_Paiva.txt"
+   },
+   {
+    "tokens": 449,
+    "known_pct": 89.75501113585746,
+    "productive_pct": 3.7861915367483294,
+    "unknown_classes": {
+     "proper_noun": 35,
+     "foreign": 5,
+     "unknown_root": 6
+    },
+    "file": "wp-Alberto_la_Urso.txt"
+   },
+   {
+    "tokens": 1003,
+    "known_pct": 94.01794616151545,
+    "productive_pct": 5.483549351944167,
+    "unknown_classes": {
+     "proper_noun": 53,
+     "unknown_root": 6,
+     "foreign": 1
+    },
+    "file": "wp-Aleksander_Herzen.txt"
+   },
+   {
+    "tokens": 311,
+    "known_pct": 91.63987138263666,
+    "productive_pct": 3.8585209003215435,
+    "unknown_classes": {
+     "proper_noun": 20,
+     "unknown_root": 5,
+     "foreign": 1
+    },
+    "file": "wp-Alfred_Grandidier.txt"
+   },
+   {
+    "tokens": 839,
+    "known_pct": 55.66150178784267,
+    "productive_pct": 2.502979737783075,
+    "unknown_classes": {
+     "proper_noun": 278,
+     "foreign": 67,
+     "unknown_root": 27
+    },
+    "file": "wp-Alfred_Schütz.txt"
+   },
+   {
+    "tokens": 368,
+    "known_pct": 83.69565217391305,
+    "productive_pct": 2.717391304347826,
+    "unknown_classes": {
+     "proper_noun": 54,
+     "unknown_root": 4,
+     "foreign": 2
+    },
+    "file": "wp-Alice_Herz-Sommer.txt"
+   },
+   {
+    "tokens": 1055,
+    "known_pct": 95.82938388625593,
+    "productive_pct": 4.454976303317536,
+    "unknown_classes": {
+     "proper_noun": 30,
+     "unknown_root": 11,
+     "foreign": 3
+    },
+    "file": "wp-Alkemio.txt"
+   },
+   {
+    "tokens": 328,
+    "known_pct": 91.46341463414635,
+    "productive_pct": 3.3536585365853657,
+    "unknown_classes": {
+     "foreign": 4,
+     "proper_noun": 21,
+     "unknown_root": 3
+    },
+    "file": "wp-Alpeñés.txt"
+   },
+   {
+    "tokens": 335,
+    "known_pct": 95.22388059701493,
+    "productive_pct": 5.074626865671642,
+    "unknown_classes": {
+     "proper_noun": 12,
+     "unknown_root": 4
+    },
+    "file": "wp-Anatolij_Babanin.txt"
+   },
+   {
+    "tokens": 1135,
+    "known_pct": 93.83259911894272,
+    "productive_pct": 2.8193832599118944,
+    "unknown_classes": {
+     "unknown_root": 18,
+     "proper_noun": 45,
+     "foreign": 7
+    },
+    "file": "wp-Angolo.txt"
+   },
+   {
+    "tokens": 323,
+    "known_pct": 91.64086687306502,
+    "productive_pct": 1.238390092879257,
+    "unknown_classes": {
+     "proper_noun": 25,
+     "unknown_root": 2
+    },
+    "file": "wp-Antony_Blinken.txt"
+   },
+   {
+    "tokens": 394,
+    "known_pct": 89.08629441624366,
+    "productive_pct": 2.284263959390863,
+    "unknown_classes": {
+     "proper_noun": 42,
+     "unknown_root": 1
+    },
+    "file": "wp-Antônio_Jacó_da_Paixão.txt"
+   },
+   {
+    "tokens": 1047,
+    "known_pct": 91.49952244508118,
+    "productive_pct": 5.157593123209169,
+    "unknown_classes": {
+     "proper_noun": 69,
+     "unknown_root": 18,
+     "foreign": 2
+    },
+    "file": "wp-Arbaro_de_Fontainebleau.txt"
+   },
+   {
+    "tokens": 484,
+    "known_pct": 90.08264462809917,
+    "productive_pct": 2.8925619834710745,
+    "unknown_classes": {
+     "proper_noun": 27,
+     "scorer_miss": 2,
+     "unknown_root": 16,
+     "foreign": 3
+    },
+    "file": "wp-Arturo_Barea.txt"
+   },
+   {
+    "tokens": 529,
+    "known_pct": 93.76181474480151,
+    "productive_pct": 5.482041587901701,
+    "unknown_classes": {
+     "proper_noun": 28,
+     "unknown_root": 4,
+     "foreign": 1
+    },
+    "file": "wp-Assassin's_Creed.txt"
+   },
+   {
+    "tokens": 458,
+    "known_pct": 96.2882096069869,
+    "productive_pct": 5.676855895196507,
+    "unknown_classes": {
+     "proper_noun": 11,
+     "unknown_root": 6
+    },
+    "file": "wp-Babar_la_Elefanto.txt"
+   },
+   {
+    "tokens": 443,
+    "known_pct": 92.55079006772009,
+    "productive_pct": 2.9345372460496613,
+    "unknown_classes": {
+     "proper_noun": 21,
+     "unknown_root": 11,
+     "foreign": 1
+    },
+    "file": "wp-Balon-ekspedicio_al_la_Norda_Poluso_de_S.A._Andrée_en_1897.txt"
+   },
+   {
+    "tokens": 464,
+    "known_pct": 98.27586206896552,
+    "productive_pct": 6.681034482758621,
+    "unknown_classes": {
+     "proper_noun": 5,
+     "unknown_root": 3
+    },
+    "file": "wp-Batalo_de_Farsalo.txt"
+   },
+   {
+    "tokens": 462,
+    "known_pct": 90.04329004329004,
+    "productive_pct": 8.008658008658008,
+    "unknown_classes": {
+     "proper_noun": 40,
+     "foreign": 1,
+     "unknown_root": 5
+    },
+    "file": "wp-Batalo_de_La_Albuera.txt"
+   },
+   {
+    "tokens": 937,
+    "known_pct": 94.87726787620063,
+    "productive_pct": 2.5613660618996796,
+    "unknown_classes": {
+     "proper_noun": 44,
+     "unknown_root": 4
+    },
+    "file": "wp-Belo_(mitologio).txt"
+   },
+   {
+    "tokens": 663,
+    "known_pct": 92.3076923076923,
+    "productive_pct": 1.9607843137254901,
+    "unknown_classes": {
+     "proper_noun": 27,
+     "foreign": 6,
+     "unknown_root": 18
+    },
+    "file": "wp-Benešov.txt"
+   },
+   {
+    "tokens": 460,
+    "known_pct": 80.8695652173913,
+    "productive_pct": 3.0434782608695654,
+    "unknown_classes": {
+     "proper_noun": 73,
+     "foreign": 7,
+     "unknown_root": 8
+    },
+    "file": "wp-Berthold_Auerbach.txt"
+   },
+   {
+    "tokens": 594,
+    "known_pct": 95.11784511784512,
+    "productive_pct": 3.7037037037037037,
+    "unknown_classes": {
+     "proper_noun": 11,
+     "unknown_root": 17,
+     "foreign": 1
+    },
+    "file": "wp-Blankokula_buteo.txt"
+   },
+   {
+    "tokens": 478,
+    "known_pct": 94.56066945606695,
+    "productive_pct": 4.602510460251046,
+    "unknown_classes": {
+     "proper_noun": 8,
+     "unknown_root": 3,
+     "foreign": 15
+    },
+    "file": "wp-Brazila_araŭkario.txt"
+   },
+   {
+    "tokens": 508,
+    "known_pct": 95.2755905511811,
+    "productive_pct": 2.7559055118110236,
+    "unknown_classes": {
+     "proper_noun": 15,
+     "foreign": 1,
+     "unknown_root": 8
+    },
+    "file": "wp-Bruno_Mann.txt"
+   },
+   {
+    "tokens": 541,
+    "known_pct": 79.66728280961183,
+    "productive_pct": 4.621072088724584,
+    "unknown_classes": {
+     "proper_noun": 101,
+     "unknown_root": 6,
+     "foreign": 3
+    },
+    "file": "wp-Chapman_Stick.txt"
+   },
+   {
+    "tokens": 319,
+    "known_pct": 87.46081504702194,
+    "productive_pct": 3.4482758620689653,
+    "unknown_classes": {
+     "proper_noun": 32,
+     "foreign": 5,
+     "unknown_root": 3
+    },
+    "file": "wp-Christian_Doppler.txt"
+   },
+   {
+    "tokens": 3697,
+    "known_pct": 97.48444684879632,
+    "productive_pct": 4.084392750879092,
+    "unknown_classes": {
+     "proper_noun": 67,
+     "unknown_root": 22,
+     "foreign": 4
+    },
+    "file": "wp-Cionismo.txt"
+   },
+   {
+    "tokens": 541,
+    "known_pct": 90.0184842883549,
+    "productive_pct": 2.2181146025878005,
+    "unknown_classes": {
+     "proper_noun": 49,
+     "unknown_root": 5
+    },
+    "file": "wp-Clara_Kathleen_Rogers.txt"
+   },
+   {
+    "tokens": 419,
+    "known_pct": 93.79474940334129,
+    "productive_pct": 2.863961813842482,
+    "unknown_classes": {
+     "proper_noun": 22,
+     "foreign": 1,
+     "unknown_root": 3
+    },
+    "file": "wp-Duilio_Magnani.txt"
+   },
+   {
+    "tokens": 1185,
+    "known_pct": 90.71729957805907,
+    "productive_pct": 3.2911392405063293,
+    "unknown_classes": {
+     "proper_noun": 58,
+     "unknown_root": 29,
+     "foreign": 23
+    },
+    "file": "wp-Dynamite_(BTS_kanto).txt"
+   },
+   {
+    "tokens": 525,
+    "known_pct": 95.23809523809524,
+    "productive_pct": 2.2857142857142856,
+    "unknown_classes": {
+     "proper_noun": 22,
+     "unknown_root": 3
+    },
+    "file": "wp-Egipta_revolucio_de_2011.txt"
+   },
+   {
+    "tokens": 453,
+    "known_pct": 97.13024282560707,
+    "productive_pct": 3.0905077262693155,
+    "unknown_classes": {
+     "proper_noun": 6,
+     "foreign": 1,
+     "unknown_root": 6
+    },
+    "file": "wp-Epaminondas_(ludo).txt"
+   },
+   {
+    "tokens": 317,
+    "known_pct": 93.37539432176656,
+    "productive_pct": 1.8927444794952681,
+    "unknown_classes": {
+     "proper_noun": 16,
+     "unknown_root": 5
+    },
+    "file": "wp-Episkopa_kastelo_de_Fertőrákos.txt"
+   },
+   {
+    "tokens": 556,
+    "known_pct": 94.60431654676259,
+    "productive_pct": 3.9568345323741005,
+    "unknown_classes": {
+     "proper_noun": 27,
+     "unknown_root": 3
+    },
+    "file": "wp-Ernest_Shackleton.txt"
+   },
+   {
+    "tokens": 2952,
+    "known_pct": 90.98915989159892,
+    "productive_pct": 3.1504065040650406,
+    "unknown_classes": {
+     "proper_noun": 121,
+     "unknown_root": 123,
+     "foreign": 22
+    },
+    "file": "wp-Erzjoj.txt"
+   },
+   {
+    "tokens": 487,
+    "known_pct": 88.70636550308008,
+    "productive_pct": 1.8480492813141685,
+    "unknown_classes": {
+     "proper_noun": 52,
+     "foreign": 1,
+     "unknown_root": 2
+    },
+    "file": "wp-Faramondo.txt"
+   },
+   {
+    "tokens": 322,
+    "known_pct": 95.3416149068323,
+    "productive_pct": 3.1055900621118013,
+    "unknown_classes": {
+     "proper_noun": 10,
+     "unknown_root": 5
+    },
+    "file": "wp-Filipina_turto.txt"
+   },
+   {
+    "tokens": 406,
+    "known_pct": 96.05911330049261,
+    "productive_pct": 4.926108374384237,
+    "unknown_classes": {
+     "proper_noun": 13,
+     "unknown_root": 3
+    },
+    "file": "wp-Fonduso_Carnegie_por_Internacia_Paco.txt"
+   },
+   {
+    "tokens": 284,
+    "known_pct": 77.11267605633803,
+    "productive_pct": 3.1690140845070425,
+    "unknown_classes": {
+     "proper_noun": 37,
+     "foreign": 11,
+     "unknown_root": 16,
+     "scorer_miss": 1
+    },
+    "file": "wp-Georg_von_der_Gabelentz.txt"
+   },
+   {
+    "tokens": 336,
+    "known_pct": 93.1547619047619,
+    "productive_pct": 3.869047619047619,
+    "unknown_classes": {
+     "proper_noun": 13,
+     "unknown_root": 10
+    },
+    "file": "wp-Germana_Hortikultura_Muzeo.txt"
+   },
+   {
+    "tokens": 469,
+    "known_pct": 86.78038379530916,
+    "productive_pct": 2.55863539445629,
+    "unknown_classes": {
+     "proper_noun": 59,
+     "unknown_root": 1,
+     "foreign": 2
+    },
+    "file": "wp-Gian_Vincenzo_Pinelli.txt"
+   },
+   {
+    "tokens": 483,
+    "known_pct": 93.58178053830228,
+    "productive_pct": 2.277432712215321,
+    "unknown_classes": {
+     "unknown_root": 16,
+     "proper_noun": 10,
+     "foreign": 5
+    },
+    "file": "wp-Gigantkolibro.txt"
+   },
+   {
+    "tokens": 440,
+    "known_pct": 92.27272727272727,
+    "productive_pct": 5.2272727272727275,
+    "unknown_classes": {
+     "unknown_root": 12,
+     "proper_noun": 19,
+     "foreign": 3
+    },
+    "file": "wp-Glaciaĵo.txt"
+   },
+   {
+    "tokens": 460,
+    "known_pct": 94.34782608695652,
+    "productive_pct": 2.608695652173913,
+    "unknown_classes": {
+     "unknown_root": 8,
+     "proper_noun": 17,
+     "foreign": 1
+    },
+    "file": "wp-Gotika_skulptarto.txt"
+   },
+   {
+    "tokens": 569,
+    "known_pct": 94.02460456942003,
+    "productive_pct": 2.460456942003515,
+    "unknown_classes": {
+     "proper_noun": 28,
+     "unknown_root": 5,
+     "foreign": 1
+    },
+    "file": "wp-Guillermo_Uribe_Holguín.txt"
+   },
+   {
+    "tokens": 360,
+    "known_pct": 90.83333333333333,
+    "productive_pct": 5.277777777777778,
+    "unknown_classes": {
+     "proper_noun": 28,
+     "unknown_root": 3,
+     "foreign": 2
+    },
+    "file": "wp-Heinrich_Christoph_Kolbe.txt"
+   },
+   {
+    "tokens": 441,
+    "known_pct": 87.98185941043084,
+    "productive_pct": 2.0408163265306123,
+    "unknown_classes": {
+     "proper_noun": 29,
+     "foreign": 14,
+     "unknown_root": 10
+    },
+    "file": "wp-Hungara_Teatro_en_Kassa.txt"
+   },
+   {
+    "tokens": 975,
+    "known_pct": 92.0,
+    "productive_pct": 3.282051282051282,
+    "unknown_classes": {
+     "foreign": 6,
+     "proper_noun": 60,
+     "unknown_root": 12
+    },
+    "file": "wp-Instituto_de_Francio.txt"
+   },
+   {
+    "tokens": 472,
+    "known_pct": 90.88983050847457,
+    "productive_pct": 1.4830508474576272,
+    "unknown_classes": {
+     "proper_noun": 37,
+     "unknown_root": 4,
+     "foreign": 2
+    },
+    "file": "wp-Insulo_Oak.txt"
+   },
+   {
+    "tokens": 420,
+    "known_pct": 92.38095238095238,
+    "productive_pct": 3.5714285714285716,
+    "unknown_classes": {
+     "unknown_root": 6,
+     "proper_noun": 23,
+     "foreign": 3
+    },
+    "file": "wp-Internaciaj_Brigadoj.txt"
+   },
+   {
+    "tokens": 852,
+    "known_pct": 97.06572769953051,
+    "productive_pct": 2.9342723004694835,
+    "unknown_classes": {
+     "unknown_root": 10,
+     "foreign": 8,
+     "proper_noun": 7
+    },
+    "file": "wp-Itala_pasero.txt"
+   },
+   {
+    "tokens": 954,
+    "known_pct": 92.55765199161425,
+    "productive_pct": 3.459119496855346,
+    "unknown_classes": {
+     "unknown_root": 4,
+     "proper_noun": 66,
+     "foreign": 1
+    },
+    "file": "wp-Ivanhoe.txt"
+   },
+   {
+    "tokens": 557,
+    "known_pct": 96.58886894075404,
+    "productive_pct": 1.7953321364452424,
+    "unknown_classes": {
+     "unknown_root": 11,
+     "proper_noun": 4,
+     "foreign": 4
+    },
+    "file": "wp-Izotopa_spino.txt"
+   },
+   {
+    "tokens": 349,
+    "known_pct": 87.67908309455588,
+    "productive_pct": 4.871060171919771,
+    "unknown_classes": {
+     "proper_noun": 34,
+     "foreign": 2,
+     "unknown_root": 7
+    },
+    "file": "wp-Jacob_Strauß.txt"
+   },
+   {
+    "tokens": 408,
+    "known_pct": 92.15686274509804,
+    "productive_pct": 3.1862745098039214,
+    "unknown_classes": {
+     "proper_noun": 26,
+     "unknown_root": 6
+    },
+    "file": "wp-Jamie_Whitten.txt"
+   },
+   {
+    "tokens": 558,
+    "known_pct": 88.5304659498208,
+    "productive_pct": 2.3297491039426523,
+    "unknown_classes": {
+     "proper_noun": 52,
+     "foreign": 2,
+     "unknown_root": 10
+    },
+    "file": "wp-Johann_Jakob_Griesbach.txt"
+   },
+   {
+    "tokens": 381,
+    "known_pct": 89.76377952755905,
+    "productive_pct": 3.937007874015748,
+    "unknown_classes": {
+     "proper_noun": 35,
+     "foreign": 1,
+     "unknown_root": 3
+    },
+    "file": "wp-John_Linnell.txt"
+   },
+   {
+    "tokens": 402,
+    "known_pct": 88.05970149253731,
+    "productive_pct": 3.2338308457711444,
+    "unknown_classes": {
+     "proper_noun": 34,
+     "unknown_root": 11,
+     "foreign": 3
+    },
+    "file": "wp-José_María_Vitier.txt"
+   },
+   {
+    "tokens": 372,
+    "known_pct": 93.54838709677419,
+    "productive_pct": 4.032258064516129,
+    "unknown_classes": {
+     "proper_noun": 22,
+     "unknown_root": 2
+    },
+    "file": "wp-Jozefo_la_2-a_(Sankta_Romia_Imperio).txt"
+   },
+   {
+    "tokens": 341,
+    "known_pct": 90.6158357771261,
+    "productive_pct": 2.346041055718475,
+    "unknown_classes": {
+     "proper_noun": 25,
+     "foreign": 4,
+     "unknown_root": 3
+    },
+    "file": "wp-Juan_Pablo_Duarte.txt"
+   },
+   {
+    "tokens": 445,
+    "known_pct": 95.73033707865169,
+    "productive_pct": 3.146067415730337,
+    "unknown_classes": {
+     "unknown_root": 7,
+     "proper_noun": 7,
+     "foreign": 5
+    },
+    "file": "wp-Jubeo.txt"
+   },
+   {
+    "tokens": 496,
+    "known_pct": 90.5241935483871,
+    "productive_pct": 4.032258064516129,
+    "unknown_classes": {
+     "foreign": 11,
+     "proper_noun": 30,
+     "unknown_root": 6
+    },
+    "file": "wp-Józef_Franczak.txt"
+   },
+   {
+    "tokens": 307,
+    "known_pct": 89.90228013029316,
+    "productive_pct": 2.2801302931596092,
+    "unknown_classes": {
+     "foreign": 8,
+     "proper_noun": 16,
+     "unknown_root": 7
+    },
+    "file": "wp-József_Dinnyés.txt"
+   },
+   {
+    "tokens": 323,
+    "known_pct": 95.04643962848297,
+    "productive_pct": 2.7863777089783284,
+    "unknown_classes": {
+     "proper_noun": 5,
+     "unknown_root": 7,
+     "foreign": 4
+    },
+    "file": "wp-Kaspia_pluvio.txt"
+   },
+   {
+    "tokens": 305,
+    "known_pct": 88.52459016393442,
+    "productive_pct": 2.622950819672131,
+    "unknown_classes": {
+     "proper_noun": 33,
+     "unknown_root": 2
+    },
+    "file": "wp-Kastelo_de_Blankenhain.txt"
+   },
+   {
+    "tokens": 1102,
+    "known_pct": 90.92558983666062,
+    "productive_pct": 5.44464609800363,
+    "unknown_classes": {
+     "unknown_root": 19,
+     "proper_noun": 75,
+     "foreign": 6
+    },
+    "file": "wp-Katolika_Esperanto-movado_en_Litovio.txt"
+   },
+   {
+    "tokens": 646,
+    "known_pct": 96.90402476780186,
+    "productive_pct": 5.2631578947368425,
+    "unknown_classes": {
+     "proper_noun": 7,
+     "foreign": 2,
+     "unknown_root": 11
+    },
+    "file": "wp-Klasika_elektromagnetismo.txt"
+   },
+   {
+    "tokens": 550,
+    "known_pct": 93.0909090909091,
+    "productive_pct": 1.6363636363636365,
+    "unknown_classes": {
+     "proper_noun": 23,
+     "unknown_root": 5,
+     "foreign": 10
+    },
+    "file": "wp-Kometa_kerno.txt"
+   },
+   {
+    "tokens": 757,
+    "known_pct": 94.84808454425364,
+    "productive_pct": 3.4346103038309117,
+    "unknown_classes": {
+     "proper_noun": 31,
+     "unknown_root": 7,
+     "foreign": 1
+    },
+    "file": "wp-Krynki.txt"
+   },
+   {
+    "tokens": 558,
+    "known_pct": 91.57706093189964,
+    "productive_pct": 2.867383512544803,
+    "unknown_classes": {
+     "proper_noun": 40,
+     "unknown_root": 7
+    },
+    "file": "wp-La_vitra_menaĝerio.txt"
+   },
+   {
+    "tokens": 325,
+    "known_pct": 94.15384615384616,
+    "productive_pct": 3.6923076923076925,
+    "unknown_classes": {
+     "proper_noun": 16,
+     "unknown_root": 3
+    },
+    "file": "wp-La_Ŝtelita_Letero.txt"
+   },
+   {
+    "tokens": 394,
+    "known_pct": 94.67005076142132,
+    "productive_pct": 2.7918781725888326,
+    "unknown_classes": {
+     "proper_noun": 16,
+     "unknown_root": 4,
+     "foreign": 1
+    },
+    "file": "wp-Lago_Biŭa.txt"
+   },
+   {
+    "tokens": 548,
+    "known_pct": 92.33576642335767,
+    "productive_pct": 3.832116788321168,
+    "unknown_classes": {
+     "proper_noun": 30,
+     "foreign": 5,
+     "unknown_root": 7
+    },
+    "file": "wp-Larva.txt"
+   },
+   {
+    "tokens": 829,
+    "known_pct": 97.58745476477684,
+    "productive_pct": 3.1363088057901085,
+    "unknown_classes": {
+     "unknown_root": 6,
+     "foreign": 1,
+     "proper_noun": 13
+    },
+    "file": "wp-Latin-Amerika_muziko.txt"
+   },
+   {
+    "tokens": 358,
+    "known_pct": 89.66480446927375,
+    "productive_pct": 4.748603351955308,
+    "unknown_classes": {
+     "proper_noun": 24,
+     "foreign": 5,
+     "unknown_root": 8
+    },
+    "file": "wp-Lazura_ralo.txt"
+   },
+   {
+    "tokens": 1358,
+    "known_pct": 89.24889543446244,
+    "productive_pct": 4.270986745213549,
+    "unknown_classes": {
+     "proper_noun": 101,
+     "unknown_root": 29,
+     "foreign": 16
+    },
+    "file": "wp-Leon_Wyczółkowski.txt"
+   },
+   {
+    "tokens": 434,
+    "known_pct": 89.86175115207374,
+    "productive_pct": 1.8433179723502304,
+    "unknown_classes": {
+     "proper_noun": 37,
+     "unknown_root": 7
+    },
+    "file": "wp-Lincoln_Near-Earth_Asteroid_Research.txt"
+   },
+   {
+    "tokens": 304,
+    "known_pct": 93.09210526315789,
+    "productive_pct": 3.9473684210526314,
+    "unknown_classes": {
+     "unknown_root": 14,
+     "proper_noun": 7
+    },
+    "file": "wp-Lingvocido.txt"
+   },
+   {
+    "tokens": 353,
+    "known_pct": 96.3172804532578,
+    "productive_pct": 4.2492917847025495,
+    "unknown_classes": {
+     "unknown_root": 13
+    },
+    "file": "wp-Linoleo.txt"
+   },
+   {
+    "tokens": 603,
+    "known_pct": 95.6882255389718,
+    "productive_pct": 3.814262023217247,
+    "unknown_classes": {
+     "proper_noun": 17,
+     "foreign": 3,
+     "unknown_root": 6
+    },
+    "file": "wp-Lupo.txt"
+   },
+   {
+    "tokens": 297,
+    "known_pct": 95.95959595959596,
+    "productive_pct": 3.0303030303030303,
+    "unknown_classes": {
+     "proper_noun": 11,
+     "unknown_root": 1
+    },
+    "file": "wp-Lviva_Universitato.txt"
+   },
+   {
+    "tokens": 547,
+    "known_pct": 84.46069469835466,
+    "productive_pct": 2.5594149908592323,
+    "unknown_classes": {
+     "proper_noun": 70,
+     "foreign": 6,
+     "unknown_root": 9
+    },
+    "file": "wp-Marie_Dubois.txt"
+   },
+   {
+    "tokens": 330,
+    "known_pct": 94.84848484848484,
+    "productive_pct": 3.6363636363636362,
+    "unknown_classes": {
+     "unknown_root": 10,
+     "proper_noun": 4,
+     "foreign": 3
+    },
+    "file": "wp-Marĉa_kantopasero.txt"
+   },
+   {
+    "tokens": 348,
+    "known_pct": 85.34482758620689,
+    "productive_pct": 5.172413793103448,
+    "unknown_classes": {
+     "proper_noun": 40,
+     "unknown_root": 8,
+     "foreign": 3
+    },
+    "file": "wp-Mauriz_Schuster.txt"
+   },
+   {
+    "tokens": 337,
+    "known_pct": 88.13056379821958,
+    "productive_pct": 1.4836795252225519,
+    "unknown_classes": {
+     "proper_noun": 34,
+     "foreign": 5,
+     "unknown_root": 1
+    },
+    "file": "wp-Mesones_de_Isuela.txt"
+   },
+   {
+    "tokens": 364,
+    "known_pct": 93.4065934065934,
+    "productive_pct": 4.1208791208791204,
+    "unknown_classes": {
+     "proper_noun": 19,
+     "unknown_root": 4,
+     "foreign": 1
+    },
+    "file": "wp-Metodo_Feldenkrais.txt"
+   },
+   {
+    "tokens": 568,
+    "known_pct": 90.14084507042253,
+    "productive_pct": 2.816901408450704,
+    "unknown_classes": {
+     "proper_noun": 54,
+     "unknown_root": 2
+    },
+    "file": "wp-Mia_Viro_Godfredo.txt"
+   },
+   {
+    "tokens": 429,
+    "known_pct": 95.57109557109557,
+    "productive_pct": 2.331002331002331,
+    "unknown_classes": {
+     "proper_noun": 12,
+     "foreign": 5,
+     "unknown_root": 2
+    },
+    "file": "wp-Miloslav_Pastrňák.txt"
+   },
+   {
+    "tokens": 569,
+    "known_pct": 99.47275922671353,
+    "productive_pct": 1.757469244288225,
+    "unknown_classes": {
+     "proper_noun": 2,
+     "unknown_root": 1
+    },
+    "file": "wp-Moderna_angla_lingvo.txt"
+   },
+   {
+    "tokens": 354,
+    "known_pct": 88.70056497175142,
+    "productive_pct": 3.389830508474576,
+    "unknown_classes": {
+     "proper_noun": 25,
+     "foreign": 7,
+     "unknown_root": 8
+    },
+    "file": "wp-Mohamed_Atef_Ghazy.txt"
+   },
+   {
+    "tokens": 445,
+    "known_pct": 93.03370786516854,
+    "productive_pct": 2.247191011235955,
+    "unknown_classes": {
+     "proper_noun": 22,
+     "foreign": 2,
+     "unknown_root": 7
+    },
+    "file": "wp-Monfarejo_de_Usono.txt"
+   },
+   {
+    "tokens": 337,
+    "known_pct": 97.0326409495549,
+    "productive_pct": 2.373887240356083,
+    "unknown_classes": {
+     "proper_noun": 5,
+     "unknown_root": 4,
+     "foreign": 1
+    },
+    "file": "wp-Nacia_Malferma_Universitato_de_Venezuelo.txt"
+   },
+   {
+    "tokens": 526,
+    "known_pct": 92.20532319391636,
+    "productive_pct": 2.2813688212927756,
+    "unknown_classes": {
+     "unknown_root": 5,
+     "proper_noun": 34,
+     "foreign": 2
+    },
+    "file": "wp-Nacia_Parko_Tablomonto.txt"
+   },
+   {
+    "tokens": 1267,
+    "known_pct": 90.84451460142068,
+    "productive_pct": 3.6306235201262824,
+    "unknown_classes": {
+     "proper_noun": 85,
+     "unknown_root": 20,
+     "foreign": 11
+    },
+    "file": "wp-Naciliberiga_Fronto_(Alĝerio).txt"
+   },
+   {
+    "tokens": 447,
+    "known_pct": 95.52572706935123,
+    "productive_pct": 2.460850111856823,
+    "unknown_classes": {
+     "unknown_root": 16,
+     "proper_noun": 4
+    },
+    "file": "wp-Neorganika_kombinaĵo.txt"
+   },
+   {
+    "tokens": 642,
+    "known_pct": 87.53894080996885,
+    "productive_pct": 4.049844236760125,
+    "unknown_classes": {
+     "proper_noun": 55,
+     "unknown_root": 21,
+     "foreign": 4
+    },
+    "file": "wp-Nikolaus_Becker.txt"
+   },
+   {
+    "tokens": 443,
+    "known_pct": 83.52144469525959,
+    "productive_pct": 3.386004514672686,
+    "unknown_classes": {
+     "proper_noun": 67,
+     "unknown_root": 5,
+     "foreign": 1
+    },
+    "file": "wp-Norah_Jones.txt"
+   },
+   {
+    "tokens": 507,
+    "known_pct": 97.0414201183432,
+    "productive_pct": 4.536489151873767,
+    "unknown_classes": {
+     "proper_noun": 9,
+     "unknown_root": 6
+    },
+    "file": "wp-Operaco_Urano.txt"
+   },
+   {
+    "tokens": 490,
+    "known_pct": 96.3265306122449,
+    "productive_pct": 3.2653061224489797,
+    "unknown_classes": {
+     "unknown_root": 7,
+     "proper_noun": 9,
+     "foreign": 2
+    },
+    "file": "wp-Oppidum_Manching.txt"
+   },
+   {
+    "tokens": 368,
+    "known_pct": 93.47826086956522,
+    "productive_pct": 1.6304347826086956,
+    "unknown_classes": {
+     "proper_noun": 22,
+     "foreign": 2
+    },
+    "file": "wp-Palaco_Luvro.txt"
+   },
+   {
+    "tokens": 535,
+    "known_pct": 93.27102803738318,
+    "productive_pct": 1.4953271028037383,
+    "unknown_classes": {
+     "proper_noun": 23,
+     "unknown_root": 13
+    },
+    "file": "wp-Papiaso_de_Hierapoliso.txt"
+   },
+   {
+    "tokens": 408,
+    "known_pct": 86.76470588235294,
+    "productive_pct": 3.4313725490196076,
+    "unknown_classes": {
+     "proper_noun": 44,
+     "unknown_root": 9,
+     "foreign": 1
+    },
+    "file": "wp-Paul_Desmond.txt"
+   },
+   {
+    "tokens": 347,
+    "known_pct": 94.52449567723343,
+    "productive_pct": 2.5936599423631126,
+    "unknown_classes": {
+     "unknown_root": 7,
+     "proper_noun": 12
+    },
+    "file": "wp-Perua_merĝopetrelo.txt"
+   },
+   {
+    "tokens": 884,
+    "known_pct": 89.14027149321267,
+    "productive_pct": 3.733031674208145,
+    "unknown_classes": {
+     "proper_noun": 84,
+     "unknown_root": 10,
+     "foreign": 2
+    },
+    "file": "wp-Pola_Partio_Social-Demokratia.txt"
+   },
+   {
+    "tokens": 555,
+    "known_pct": 92.61261261261261,
+    "productive_pct": 4.504504504504505,
+    "unknown_classes": {
+     "proper_noun": 36,
+     "unknown_root": 5
+    },
+    "file": "wp-Ponto_Rialto.txt"
+   },
+   {
+    "tokens": 328,
+    "known_pct": 95.42682926829268,
+    "productive_pct": 3.658536585365854,
+    "unknown_classes": {
+     "proper_noun": 5,
+     "foreign": 2,
+     "unknown_root": 8
+    },
+    "file": "wp-Popola_muziko.txt"
+   },
+   {
+    "tokens": 1337,
+    "known_pct": 93.86686611817503,
+    "productive_pct": 3.2909498878085266,
+    "unknown_classes": {
+     "proper_noun": 61,
+     "unknown_root": 20,
+     "foreign": 1
+    },
+    "file": "wp-Poŝta_Administracio_de_Unuiĝintaj_Nacioj.txt"
+   },
+   {
+    "tokens": 517,
+    "known_pct": 96.90522243713733,
+    "productive_pct": 1.3539651837524178,
+    "unknown_classes": {
+     "proper_noun": 11,
+     "unknown_root": 4,
+     "foreign": 1
+    },
+    "file": "wp-Proksima_Centaŭro.txt"
+   },
+   {
+    "tokens": 1246,
+    "known_pct": 96.54895666131621,
+    "productive_pct": 3.7720706260032104,
+    "unknown_classes": {
+     "proper_noun": 33,
+     "unknown_root": 9,
+     "foreign": 1
+    },
+    "file": "wp-Reconquista.txt"
+   },
+   {
+    "tokens": 461,
+    "known_pct": 94.57700650759219,
+    "productive_pct": 2.1691973969631237,
+    "unknown_classes": {
+     "proper_noun": 22,
+     "unknown_root": 3
+    },
+    "file": "wp-Respublikana_Partio_(Usono).txt"
+   },
+   {
+    "tokens": 337,
+    "known_pct": 90.80118694362018,
+    "productive_pct": 1.1869436201780414,
+    "unknown_classes": {
+     "proper_noun": 26,
+     "unknown_root": 4,
+     "foreign": 1
+    },
+    "file": "wp-Roxas_(Kapiso).txt"
+   },
+   {
+    "tokens": 589,
+    "known_pct": 90.83191850594227,
+    "productive_pct": 2.037351443123939,
+    "unknown_classes": {
+     "proper_noun": 40,
+     "unknown_root": 12,
+     "foreign": 2
+    },
+    "file": "wp-Rudolf_Bultmann.txt"
+   },
+   {
+    "tokens": 316,
+    "known_pct": 84.49367088607595,
+    "productive_pct": 2.5316455696202533,
+    "unknown_classes": {
+     "proper_noun": 36,
+     "unknown_root": 7,
+     "foreign": 6
+    },
+    "file": "wp-Salon_d'Automne.txt"
+   },
+   {
+    "tokens": 374,
+    "known_pct": 91.71122994652407,
+    "productive_pct": 3.2085561497326203,
+    "unknown_classes": {
+     "proper_noun": 23,
+     "unknown_root": 4,
+     "foreign": 4
+    },
+    "file": "wp-San_Martín_de_la_Virgen_de_Moncayo.txt"
+   },
+   {
+    "tokens": 506,
+    "known_pct": 95.45454545454545,
+    "productive_pct": 4.150197628458498,
+    "unknown_classes": {
+     "proper_noun": 18,
+     "unknown_root": 4,
+     "foreign": 1
+    },
+    "file": "wp-Schattenburg.txt"
+   },
+   {
+    "tokens": 573,
+    "known_pct": 91.44851657940663,
+    "productive_pct": 2.966841186736475,
+    "unknown_classes": {
+     "proper_noun": 15,
+     "unknown_root": 32,
+     "foreign": 2
+    },
+    "file": "wp-Serĉolumo.txt"
+   },
+   {
+    "tokens": 361,
+    "known_pct": 92.5207756232687,
+    "productive_pct": 2.21606648199446,
+    "unknown_classes": {
+     "proper_noun": 23,
+     "unknown_root": 3,
+     "foreign": 1
+    },
+    "file": "wp-Shereen_El_Feki.txt"
+   },
+   {
+    "tokens": 374,
+    "known_pct": 99.19786096256685,
+    "productive_pct": 4.010695187165775,
+    "unknown_classes": {
+     "proper_noun": 3
+    },
+    "file": "wp-Simia_kaptilo.txt"
+   },
+   {
+    "tokens": 3313,
+    "known_pct": 98.00784787201931,
+    "productive_pct": 3.712647147600362,
+    "unknown_classes": {
+     "foreign": 2,
+     "unknown_root": 21,
+     "proper_noun": 43
+    },
+    "file": "wp-Sokrato.txt"
+   },
+   {
+    "tokens": 304,
+    "known_pct": 85.19736842105263,
+    "productive_pct": 1.9736842105263157,
+    "unknown_classes": {
+     "proper_noun": 38,
+     "foreign": 3,
+     "unknown_root": 4
+    },
+    "file": "wp-Stabio.txt"
+   },
+   {
+    "tokens": 402,
+    "known_pct": 87.31343283582089,
+    "productive_pct": 0.9950248756218906,
+    "unknown_classes": {
+     "proper_noun": 29,
+     "foreign": 5,
+     "unknown_root": 17
+    },
+    "file": "wp-Stimmen_der_Völker_in_Liedern.txt"
+   },
+   {
+    "tokens": 436,
+    "known_pct": 93.11926605504587,
+    "productive_pct": 2.522935779816514,
+    "unknown_classes": {
+     "proper_noun": 24,
+     "unknown_root": 6
+    },
+    "file": "wp-Stratono_de_Lampzako.txt"
+   },
+   {
+    "tokens": 3573,
+    "known_pct": 95.66190876014554,
+    "productive_pct": 3.4144976210467393,
+    "unknown_classes": {
+     "proper_noun": 73,
+     "foreign": 18,
+     "unknown_root": 64
+    },
+    "file": "wp-Sud-Koreio.txt"
+   },
+   {
+    "tokens": 395,
+    "known_pct": 93.41772151898734,
+    "productive_pct": 2.5316455696202533,
+    "unknown_classes": {
+     "unknown_root": 10,
+     "foreign": 11,
+     "proper_noun": 5
+    },
+    "file": "wp-Surogata_skribosistemo.txt"
+   },
+   {
+    "tokens": 346,
+    "known_pct": 95.95375722543352,
+    "productive_pct": 1.7341040462427746,
+    "unknown_classes": {
+     "proper_noun": 9,
+     "unknown_root": 4,
+     "foreign": 1
+    },
+    "file": "wp-Svisa_Poŝto.txt"
+   },
+   {
+    "tokens": 449,
+    "known_pct": 96.21380846325167,
+    "productive_pct": 2.89532293986637,
+    "unknown_classes": {
+     "proper_noun": 16,
+     "unknown_root": 1
+    },
+    "file": "wp-Tadeusz_Kotarbiński.txt"
+   },
+   {
+    "tokens": 444,
+    "known_pct": 93.01801801801801,
+    "productive_pct": 1.1261261261261262,
+    "unknown_classes": {
+     "proper_noun": 27,
+     "unknown_root": 3,
+     "foreign": 1
+    },
+    "file": "wp-Tanĝero-Tetuano.txt"
+   },
+   {
+    "tokens": 543,
+    "known_pct": 90.23941068139963,
+    "productive_pct": 3.6832412523020257,
+    "unknown_classes": {
+     "proper_noun": 48,
+     "unknown_root": 3,
+     "foreign": 2
+    },
+    "file": "wp-Tess.txt"
+   },
+   {
+    "tokens": 999,
+    "known_pct": 88.988988988989,
+    "productive_pct": 5.105105105105105,
+    "unknown_classes": {
+     "proper_noun": 102,
+     "unknown_root": 7,
+     "foreign": 1
+    },
+    "file": "wp-The_Space_Between_Us.txt"
+   },
+   {
+    "tokens": 1954,
+    "known_pct": 94.77993858751279,
+    "productive_pct": 4.452405322415558,
+    "unknown_classes": {
+     "unknown_root": 43,
+     "proper_noun": 35,
+     "foreign": 24
+    },
+    "file": "wp-Turfalko.txt"
+   },
+   {
+    "tokens": 446,
+    "known_pct": 88.56502242152466,
+    "productive_pct": 4.260089686098655,
+    "unknown_classes": {
+     "proper_noun": 33,
+     "unknown_root": 15,
+     "foreign": 3
+    },
+    "file": "wp-Urbodomo_de_Vajmaro.txt"
+   },
+   {
+    "tokens": 878,
+    "known_pct": 92.36902050113895,
+    "productive_pct": 2.5056947608200457,
+    "unknown_classes": {
+     "foreign": 15,
+     "unknown_root": 21,
+     "proper_noun": 31
+    },
+    "file": "wp-Verda_araego.txt"
+   },
+   {
+    "tokens": 602,
+    "known_pct": 88.53820598006645,
+    "productive_pct": 3.3222591362126246,
+    "unknown_classes": {
+     "proper_noun": 54,
+     "unknown_root": 9,
+     "foreign": 6
+    },
+    "file": "wp-Villacarrillo.txt"
+   },
+   {
+    "tokens": 350,
+    "known_pct": 91.71428571428571,
+    "productive_pct": 2.857142857142857,
+    "unknown_classes": {
+     "proper_noun": 22,
+     "unknown_root": 6,
+     "foreign": 1
+    },
+    "file": "wp-Villaverde_de_Rioja.txt"
+   },
+   {
+    "tokens": 466,
+    "known_pct": 95.70815450643777,
+    "productive_pct": 4.506437768240343,
+    "unknown_classes": {
+     "proper_noun": 11,
+     "unknown_root": 8,
+     "foreign": 1
+    },
+    "file": "wp-Violfrunta_brilkolibro.txt"
+   },
+   {
+    "tokens": 434,
+    "known_pct": 88.70967741935483,
+    "productive_pct": 2.0737327188940093,
+    "unknown_classes": {
+     "proper_noun": 43,
+     "unknown_root": 5,
+     "foreign": 1
+    },
+    "file": "wp-Vladimir_Safatle.txt"
+   },
+   {
+    "tokens": 414,
+    "known_pct": 92.7536231884058,
+    "productive_pct": 2.4154589371980677,
+    "unknown_classes": {
+     "proper_noun": 25,
+     "unknown_root": 5
+    },
+    "file": "wp-Vladimir_Ĵirinovskij.txt"
+   },
+   {
+    "tokens": 398,
+    "known_pct": 88.44221105527639,
+    "productive_pct": 2.763819095477387,
+    "unknown_classes": {
+     "proper_noun": 36,
+     "unknown_root": 9,
+     "foreign": 1
+    },
+    "file": "wp-Volkoj.txt"
+   },
+   {
+    "tokens": 308,
+    "known_pct": 81.16883116883118,
+    "productive_pct": 3.5714285714285716,
+    "unknown_classes": {
+     "proper_noun": 51,
+     "unknown_root": 2,
+     "foreign": 5
+    },
+    "file": "wp-Wilhelm_Reinwald.txt"
+   },
+   {
+    "tokens": 496,
+    "known_pct": 87.29838709677419,
+    "productive_pct": 4.233870967741935,
+    "unknown_classes": {
+     "proper_noun": 46,
+     "unknown_root": 14,
+     "foreign": 3
+    },
+    "file": "wp-Wilhelmsburg_(Bad_Kösen).txt"
+   },
+   {
+    "tokens": 2945,
+    "known_pct": 88.52292020373514,
+    "productive_pct": 3.904923599320883,
+    "unknown_classes": {
+     "proper_noun": 272,
+     "unknown_root": 41,
+     "foreign": 25
+    },
+    "file": "wp-William_Shakespeare.txt"
+   },
+   {
+    "tokens": 604,
+    "known_pct": 85.76158940397352,
+    "productive_pct": 3.80794701986755,
+    "unknown_classes": {
+     "proper_noun": 50,
+     "unknown_root": 28,
+     "foreign": 8
+    },
+    "file": "wp-Yrjö.txt"
+   },
+   {
+    "tokens": 526,
+    "known_pct": 97.33840304182509,
+    "productive_pct": 1.7110266159695817,
+    "unknown_classes": {
+     "unknown_root": 5,
+     "proper_noun": 9
+    },
+    "file": "wp-Zeŭsa_templo_en_Olimpio.txt"
+   },
+   {
+    "tokens": 222,
+    "known_pct": 95.49549549549549,
+    "productive_pct": 2.2522522522522523,
+    "unknown_classes": {
+     "unknown_root": 5,
+     "foreign": 1,
+     "proper_noun": 4
+    },
+    "file": "wp-Ĉikago-briĝo.txt"
+   },
+   {
+    "tokens": 2044,
+    "known_pct": 81.45792563600783,
+    "productive_pct": 4.64774951076321,
+    "unknown_classes": {
+     "proper_noun": 370,
+     "foreign": 1,
+     "unknown_root": 8
+    },
+    "file": "wp-Ĝermolisto_de_bulgaraj_esperantistoj.txt"
+   },
+   {
+    "tokens": 533,
+    "known_pct": 86.49155722326454,
+    "productive_pct": 1.125703564727955,
+    "unknown_classes": {
+     "proper_noun": 36,
+     "unknown_root": 25,
+     "foreign": 11
+    },
+    "file": "wp-Ĥebia_baseno.txt"
+   },
+   {
+    "tokens": 489,
+    "known_pct": 96.31901840490798,
+    "productive_pct": 2.044989775051125,
+    "unknown_classes": {
+     "unknown_root": 14,
+     "proper_noun": 4
+    },
+    "file": "wp-Ŝtata_buĝeto.txt"
+   }
+  ]
  }
 }

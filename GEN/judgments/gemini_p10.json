@@ -1,0 +1,23 @@
+{
+ "file_id": "gemini_p10",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "Tire, tire",
+    "quote": "Tire, tire — kaj sub la reto brilis ora fiŝo",
+    "type": "grammar",
+    "why": "Adverba finaĵo -e uzita anstataŭ volitivo -u; laŭvoka alvoko devas esti 'Tiru, tiru!'"
+   },
+   {
+    "token": "Kiu vi estas,",
+    "quote": "\"Kiu vi estas,\" li flustris",
+    "type": "grammar",
+    "why": "Mankas demandosigno post rekta demando en citaĵo"
+   }
+  ],
+  "note": "Cetera teksto gramatike korekta; afiksoj (ek-, -iĝi, -ig, -ist) ĉiuj ĝuste uzitaj"
+ }
+}

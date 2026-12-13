@@ -1,0 +1,35 @@
+{
+ "file_id": "gemini_p4",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "Frua matene",
+    "quote": "Frua matene jam ĉeestas centoj da homoj",
+    "type": "grammar",
+    "why": "Adjective 'frua' used adverbially; should be 'Frue matene' or the adverb 'fruamatene'."
+   },
+   {
+    "token": "vendejo",
+    "quote": "la plej vigla vendejo de la tuta regiono",
+    "type": "word_choice",
+    "why": "A bazarplaco (market square) is not a 'vendejo' (shop/premises); the square itself was meant."
+   },
+   {
+    "token": "placeton",
+    "quote": "purigi la placeton antaŭ la festo",
+    "type": "affix_misuse",
+    "why": "Diminutive -et- on the square described as the region's liveliest; reference is to the (large) placo, so 'la placon'."
+   },
+   {
+    "token": "beligas",
+    "quote": "kaj tial beligas la angulojn",
+    "type": "grammar",
+    "why": "Tense inconsistent with 'forigos' in the same clause chain; should be 'beligos'."
+   }
+  ],
+  "note": "Otherwise solid: -aĵo/-isto/-ulo/-ig/-iĝ and mal-/re- uses are all well-formed; 'pometo' and 'rekomenciĝos' are acceptable."
+ }
+}

@@ -110,6 +110,9 @@ def main():
     roots, words = load_vocabulary()
     out = {}
     for arm in sorted(os.listdir(os.path.join(ROOT, 'GEN'))):
+        if arm in ('baseline_wp_sample', 'judgments', 'analysis.json',
+                   'manifest.jsonl'):
+            continue
         d = os.path.join(ROOT, 'GEN', arm)
         if not os.path.isdir(d):
             continue
@@ -148,6 +151,34 @@ def main():
         'unknown_classes_total': dict(cls_total),
         'per_file': tmp,
     }
+
+    # Register-matched baseline: modern Wikipedia text (wp-* sample copied
+    # from esp_glm, the only surviving copy of the 20261001 extraction).
+    wp_files = sorted(glob.glob(os.path.join(ROOT, 'GEN',
+                                             'baseline_wp_sample', '*.txt')))
+    if wp_files:
+        tmp2 = []
+        for i, f in enumerate(wp_files):
+            text = open(f, encoding='utf-8', errors='replace').read()
+            r = analyse_text(text, roots, words)
+            if r:
+                r['file'] = os.path.basename(f)
+                tmp2.append(r)
+        known = [r['known_pct'] for r in tmp2]
+        prod = [r['productive_pct'] for r in tmp2]
+        cls_total = Counter()
+        for r in tmp2:
+            cls_total.update(r['unknown_classes'])
+        out['wp_baseline'] = {
+            'snippets': len(tmp2),
+            'tokens': sum(r['tokens'] for r in tmp2),
+            'known_pct_mean': statistics.mean(known),
+            'known_pct_median': statistics.median(known),
+            'known_pct_min': min(known),
+            'productive_pct_mean': statistics.mean(prod),
+            'unknown_classes_total': dict(cls_total),
+            'per_file': tmp2,
+        }
 
     dest = os.path.join(ROOT, 'GEN', 'analysis.json')
     with open(dest, 'w', encoding='utf-8') as fh:

@@ -1,0 +1,59 @@
+{
+ "file_id": "gemini_p1",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "Marta",
+    "quote": "kaj Marta — li estis nomita Marteno, ja —",
+    "type": "word_choice",
+    "why": "Feminine name introduced for a male subject ('li', Marteno); inconsistent/garbled naming."
+   },
+   {
+    "token": "platformo",
+    "quote": "staris sur la malplena platformo",
+    "type": "foreign",
+    "why": "Unassimilated English 'platform'; the Esperanto word for a station platform is 'kajo' or 'perono' (kajo already used earlier)."
+   },
+   {
+    "token": "Senviva",
+    "quote": "Senviva, li eliris el la stacidomo",
+    "type": "word_choice",
+    "why": "'senviva' means lifeless/dead; as an adverbial of a living person walking out it is nonsensical — 'senvive' or 'senresponde' intended."
+   },
+   {
+    "token": "Odoris",
+    "quote": "kie la stratoj Odoris je salo",
+    "type": "other",
+    "why": "Capitalized mid-sentence typo (should be 'odoris')."
+   },
+   {
+    "token": "luzerno",
+    "quote": "kies luzerno brulis flave",
+    "type": "word_choice",
+    "why": "'luzerno' is the alfalfa plant; the light above an inn entrance is 'lanterno' or 'lampo' — invented/wrong root for the meaning."
+   },
+   {
+    "token": "supre de la enirejo",
+    "quote": "brulis flave supre de la enirejo",
+    "type": "grammar",
+    "why": "Adverb 'supre' cannot govern 'de'; should be preposition 'super la enirejo'."
+   },
+   {
+    "token": "Avelino vizaĝo",
+    "quote": "La mastrino, Avelino vizaĝo kaj bonkora voĉo",
+    "type": "grammar",
+    "why": "Garbled apposition — a bare noun pair with no preposition or adjective; something like 'kun avelkolora vizaĝo kaj bonkora voĉo' is required."
+   },
+   {
+    "token": "de vojaĝo",
+    "quote": "la plej memorindaj partoj de vojaĝo",
+    "type": "grammar",
+    "why": "Missing determiner for the specific journey: 'de la vojaĝo'."
+   }
+  ],
+  "note": "Overall readable but garbled in two spots (the Marta/Marteno slip and 'Avelino vizaĝo') plus English/French-root intrusions 'platformo' and 'luzerno'."
+ }
+}

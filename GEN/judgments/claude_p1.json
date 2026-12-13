@@ -1,0 +1,41 @@
+{
+ "file_id": "claude_p1",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "concilo",
+    "quote": "Sen concilo por la nokto",
+    "type": "foreign",
+    "why": "Not an Esperanto word (looks like Italian/English); intended meaning 'lodging' should be 'loĝejo' or 'tranoktejo'."
+   },
+   {
+    "token": "luzo",
+    "quote": "Malnova luzo brilis super la pordo",
+    "type": "foreign",
+    "why": "Invented/foreign root; a lamp over a door is 'lanterno' or 'lampo'."
+   },
+   {
+    "token": "salozenta",
+    "quote": "la salozenta vento",
+    "type": "other",
+    "why": "Non-word: -ent- is not an Esperanto suffix; the salt-smelling wind is 'salodora' (or 'salodoraĉa')."
+   },
+   {
+    "token": "gajigema",
+    "quote": "la gajigema posedantino",
+    "type": "affix_misuse",
+    "why": "Overderived -ig-+-em-; a merry hostess is simply 'gaja' or 'gajema' — 'gajigema' means 'tending to cheer others up'."
+   },
+   {
+    "token": "pripensante ke",
+    "quote": "pripensante ke la perdo de la trajno eble estis donaco",
+    "type": "word_choice",
+    "why": "'pripensi' takes a thing as object (to mull over), not a ke-clause; use 'pensante, ke' or 'konsiderante, ke'."
+   }
+  ],
+  "note": "Overall fluent narrative; main faults are two foreign non-words (concilo, luzo), the invented 'salozenta', and minor overderivation/collocation slips."
+ }
+}

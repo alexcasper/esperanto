@@ -1,0 +1,17 @@
+{
+ "file_id": "claude_p11",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "konkordanas",
+    "quote": "najbaroj konkordanas kiel familio",
+    "type": "affix_misuse",
+    "why": "-an- (member) + verb ending creates a non-word; intended verb is 'konkordi' (aŭ 'vivtus/konsentus en konkordo')"
+   }
+  ],
+  "note": "Cetera teksto estas gramatike korekta kaj natura; nur tiu ĉi inventita verbo ĝenas."
+ }
+}

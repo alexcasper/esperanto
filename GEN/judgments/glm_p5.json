@@ -1,0 +1,77 @@
+{
+ "file_id": "glm_p5",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "tusantaj",
+    "quote": "ĝiaj metalaj piedoj tusantaj la muskojn",
+    "type": "grammar",
+    "why": "Adverbial participle required: 'tusante la muskojn' (or 'kiuj tusis'); agreeing -antaj cannot hang as absolute modifier here"
+   },
+   {
+    "token": "ljignhakisto",
+    "quote": "sidis ljignhakisto",
+    "type": "other",
+    "why": "Invented/garbled root; correct compound is 'lignohakisto' (ligno + hakisto); same error repeated in 'La ljignhakisto ridetas'"
+   },
+   {
+    "token": "sulkiĝinta",
+    "quote": "vizaĝo estis tiel sulkiĝinta kiel",
+    "type": "affix_misuse",
+    "why": "-iĝ- is inchoative ('became furrowed'); the state needs 'sulkplena'/'sulkhava' (or 'sulkita') for the comparison to the trunks"
+   },
+   {
+    "token": "arboŝ",
+    "quote": "kiel la arboŝ trunkoj ĉirkaŭ li",
+    "type": "other",
+    "why": "'arboŝ' is not Esperanto; intended 'la arbotrunkoj' (or 'arboŝeloj'), stray ŝ and spurious space"
+   },
+   {
+    "token": "demandas",
+    "quote": "demandas la maljunulo",
+    "type": "grammar",
+    "why": "Present tense in past-tense narrative; should be 'demandis'"
+   },
+   {
+    "token": "respondas",
+    "quote": "respondas la roboto per pureta voĉo",
+    "type": "grammar",
+    "why": "Same tense shift; should be 'respondis'"
+   },
+   {
+    "token": "pureta",
+    "quote": "per pureta voĉo",
+    "type": "affix_misuse",
+    "why": "-et- on 'pura' yields 'somewhat pure', not a small/soft voice; intended 'eta'/'mallaŭta'/'dolĉa' voĉo"
+   },
+   {
+    "token": "ridetas",
+    "quote": "La ljignhakisto ridetas kaj levis sian hakilon",
+    "type": "grammar",
+    "why": "Mixed tenses in one clause ('ridetas' present + 'levis' past); should be 'ridetis'"
+   },
+   {
+    "token": "neniu premio",
+    "quote": "vilaĝon. neniu premio venis al mi",
+    "type": "grammar",
+    "why": "Sentence begins lowercase after full stop"
+   },
+   {
+    "token": "kreskiĝas",
+    "quote": "Ĝi kreskiĝas en tio, kion vi faras por aliaj",
+    "type": "affix_misuse",
+    "why": "-iĝ- on intransitive 'kreski' is redundant/ungrammatical; plain 'kreskas' (or 'naskiĝas el') required; also present tense in past narrative"
+   },
+   {
+    "token": "circuitoj",
+    "quote": "ĝiaj circuitoj sentis ion varman",
+    "type": "foreign",
+    "why": "Untranslated English 'circuit' with Esperanto plural; should be 'cirkvitoj'"
+   }
+  ],
+  "note": "Coherent story but multiple machine tells: two garbled compounds (ljign-, arboŝ), tense drift into present, and -iĝ-/-et- affix misuse; 'elektron' (acc. of elektro) is correct and 'fajroligno', 'fabrikejo', 'maljunulo' are fine."
+ }
+}

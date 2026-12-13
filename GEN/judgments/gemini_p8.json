@@ -1,0 +1,41 @@
+{
+ "file_id": "gemini_p8",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "fortigliĝos",
+    "quote": "La pluvo fortigliĝos dumtagmeze",
+    "type": "other",
+    "why": "Non-word: stray 'l'; should be 'fortiĝos' (forta + -iĝi) or 'fortigos' if transitive."
+   },
+   {
+    "token": "pacigliĝos",
+    "quote": "la vetero pacigliĝos",
+    "type": "other",
+    "why": "Invented root 'pacigli-'; should be 'trankviliĝos' or 'paciĝos'."
+   },
+   {
+    "token": "rafaleoj",
+    "quote": "kun fortaj rafaleoj",
+    "type": "other",
+    "why": "Non-word: spurious 'e'; should be 'rafaloj' (PIV) or 'ventopuŝoj'."
+   },
+   {
+    "token": "nebulaj bankoj",
+    "quote": "pro nebulaj bankoj",
+    "type": "word_choice",
+    "why": "English calque 'fog banks'; 'banko' means a financial bank — use 'nebultavoloj' or 'nebulo'."
+   },
+   {
+    "token": "je horo",
+    "quote": "kvindek kilometroj je horo",
+    "type": "word_choice",
+    "why": "Speed should be 'kilometrojn hore' / 'en (unu) horo'; 'je horo' reads 'at an hour'."
+   }
+  ],
+  "note": "Otherwise grammatical and idiomatic weather-report Esperanto; the three corrupted verb/noun forms look like generator slips."
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "file_id": "gemini_p11",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "la servo publikaj malriĉaj",
+    "quote": "la servo publikaj malriĉaj",
+    "type": "grammar",
+    "why": "Number agreement: singular 'servo' with plural adjectives 'publikaj malriĉaj'; should be 'la publikaj servoj [estas] malriĉaj'."
+   },
+   {
+    "token": "solentecon",
+    "quote": "foje solentecon meze de amazo da homoj",
+    "type": "word_choice",
+    "why": "Invented non-word; loneliness is 'solecon' (from sola), so 'solenteco' is not a plausible Esperanto derivation."
+   }
+  ],
+  "note": "Otherwise grammatical and idiomatic; no affix misuse found."
+ }
+}

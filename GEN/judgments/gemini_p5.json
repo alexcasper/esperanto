@@ -1,0 +1,41 @@
+{
+ "file_id": "gemini_p5",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "crakadis",
+    "quote": "ĝiaj metalaj piedoj crakadis",
+    "type": "foreign",
+    "why": "'cr' is not a valid Esperanto consonant cluster; should be 'krakadis'."
+   },
+   {
+    "token": "falfoliitaj",
+    "quote": "sur la falfoliitaj folioj",
+    "type": "word_choice",
+    "why": "Implausible invented formation (fal+folii+itaj) and redundant with 'folioj'; should be '(de)falintaj folioj'."
+   },
+   {
+    "token": "tondrosentan",
+    "quote": "trenante sian tondrosentan voĉon",
+    "type": "word_choice",
+    "why": "'senta' means 'feeling/sensing'; intended 'thunder-sounding' — should be 'tondre sonantan' or 'tondrasonan'."
+   },
+   {
+    "token": "Tiu vespero",
+    "quote": "Tiu vespero, li ne hakis",
+    "type": "grammar",
+    "why": "Time expression needs accusative (or preposition): 'Tiun vesperon' / 'En tiu vespero'."
+   },
+   {
+    "token": "unubranĉon",
+    "quote": "li ne hakis eĉ unubranĉon",
+    "type": "grammar",
+    "why": "Numeral and noun must stay separate: 'eĉ unu branĉon'."
+   }
+  ],
+  "note": "Otherwise grammatical; the invented compounds (crakadis, falfoliitaj, tondrosentan) are the main defects."
+ }
+}

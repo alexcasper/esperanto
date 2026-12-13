@@ -1,0 +1,23 @@
+{
+ "file_id": "glm_p11",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "bona hospitalo",
+    "quote": "manki kulturajn eblecojn, bona hospitalo aŭ diversajn laborpostenojn",
+    "type": "grammar",
+    "why": "Inconsistent accusative: 'kulturajn'/'laborpostenojn' take -n but 'bona hospitalo' does not; with 'manki' the missing thing is the subject, so nominative throughout ('mankas kulturaj eblecoj... bona hospitalo...') is the consistent form"
+   },
+   {
+    "token": "eblas manki",
+    "quote": "Tamen eblas manki kulturajn eblecojn",
+    "type": "word_choice",
+    "why": "'eblas' = 'it is possible (to do something)'; for 'there may be a lack of' the idiomatic verb is 'povas manki'"
+   }
+  ],
+  "note": "Otherwise grammatical, including affix use (laborejo, junuloj, maljunuloj, vilaĝa all correct); the one substantive defect is the broken case parallelism after 'manki'."
+ }
+}

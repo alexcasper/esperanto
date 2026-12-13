@@ -1,0 +1,59 @@
+{
+ "file_id": "gemini_p7",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "vagonaro",
+    "quote": "mankas sufiĉe da vagonaro, busoj kaj trajnoj",
+    "type": "word_choice",
+    "why": "vagonaro = a whole train (set of cars), so it is redundant with 'trajnoj'; the intended sense is 'vagonoj' (carriages/units)."
+   },
+   {
+    "token": "transportiloj",
+    "quote": "kapaciton de la transportiloj",
+    "type": "affix_misuse",
+    "why": "-ilo denotes an instrument/tool; vehicles of transport are 'veturiloj', not 'transportiloj'."
+   },
+   {
+    "token": "devojigoj",
+    "quote": "oftaj devojigoj dum la pintaj horoj",
+    "type": "affix_misuse",
+    "why": "de-voj-ig-o would at best mean 'diversions off the route', which is not a capacity solution; the intended sense (extra departures/runs) needs 'ekveturigoj' or 'pliaj veturadoj'."
+   },
+   {
+    "token": "movigi",
+    "quote": "movigi la pintajn horojn",
+    "type": "affix_misuse",
+    "why": "causative mov-igi = 'set something in motion'; for shifting/staggering peak hours the required word is 'dislokigi', 'disigi' or 'ŝanĝi'."
+   },
+   {
+    "token": "laboreblecoj",
+    "quote": "flekslebaj laboreblecoj",
+    "type": "affix_misuse",
+    "why": "-ebl-ec- yields 'workability/feasibility', a non-word for the intended sense; flexible work arrangements are 'fleksaj labortempoj' / 'workeranĝoj'."
+   },
+   {
+    "token": "evoluigi",
+    "quote": "evoluigi novajn metroajn aŭ tramajn liniojn",
+    "type": "affix_misuse",
+    "why": "evolu- = to evolve/unfold from within; building new lines is 'disvolvi'/'konstrui', not 'evoluigi'."
+   },
+   {
+    "token": "luoj",
+    "quote": "pro la altaj luoj en la centro",
+    "type": "word_choice",
+    "why": "luo = the act of renting; 'high rents' is 'altaj luprezoj'."
+   },
+   {
+    "token": "pitrakti",
+    "quote": "por pritrakti la demandon",
+    "type": "word_choice",
+    "why": "pritrakti takes a topic/subject, not a physical demand; 'alfronti' or 'sati la demandon' fits better."
+   }
+  ],
+  "note": "Comprehensible overall; the machine text's main fault is affix misuse (-igi, -ilo, -ebl-ec-) producing near-words where plain or different roots are required."
+ }
+}

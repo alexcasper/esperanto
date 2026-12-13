@@ -1,0 +1,35 @@
+{
+ "file_id": "claude_p7",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "vojaĝas",
+    "quote": "multaj homoj samtempe vojaĝas al laboro aŭ lernejo",
+    "type": "word_choice",
+    "why": "vojaĝi denotes real journeys; daily commuting should be 'veturas'/'iras' (calque of 'travel to work')"
+   },
+   {
+    "token": "la oferton",
+    "quote": "pligrandigi kaj plibonigi la oferton",
+    "type": "word_choice",
+    "why": "oferto = a proposal/offer; the transport supply meant here is 'la servo(n)' — anglicism from 'offer'"
+   },
+   {
+    "token": "aplikojn",
+    "quote": "uzi inteligentajn biletojn kaj aplikojn",
+    "type": "affix_misuse",
+    "why": "a software app is 'aplikaĵo'; 'apliko' is the act of applying (a rule)"
+   },
+   {
+    "token": "disvastigas",
+    "quote": "kiuj disvastigas la pasaĝerojn tra malsamaj linioj",
+    "type": "word_choice",
+    "why": "disvastigi = disseminate ideas/information; distributing passengers over lines/hours needs 'disdivigas' or 'distribuas'"
+   }
+  ],
+  "note": "Otherwise grammatical and well-formed; malrapidigi, pligrandigi, multiĝi and troplena are acceptable."
+ }
+}

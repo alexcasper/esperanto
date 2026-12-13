@@ -1,0 +1,17 @@
+{
+ "file_id": "gemini_p3",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "Danke!",
+    "quote": "Danke! Tio helpus multe.",
+    "type": "word_choice",
+    "why": "Interjection should be 'Dankon'; 'danke' is an adverb ('thanks to', as in 'danke al vi')."
+   }
+  ],
+  "note": "Otherwise clean: pretigi, koncentriĝos, datenoj, revizii, kunigi and the compound vendotabelo are all correctly formed and used."
+ }
+}

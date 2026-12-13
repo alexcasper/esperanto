@@ -1,0 +1,41 @@
+{
+ "file_id": "glm_p4",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "bazejo",
+    "quote": "En la granda bazejo ĉe la placo",
+    "type": "affix_misuse",
+    "why": "bazo+-ejo is not the word for market; intended 'bazaro' — bazejo would mean a place of a base"
+   },
+   {
+    "token": "legomaŭto",
+    "quote": "la legomaŭto dekoras siajn tablojn",
+    "type": "other",
+    "why": "nonsense compound 'vegetable-car'; a vehicle cannot decorate tables — intended 'legomvendisto' (vegetable seller)"
+   },
+   {
+    "token": "flosaĵoj",
+    "quote": "La flosaĵoj de la floro-vendistino odoras",
+    "type": "affix_misuse",
+    "why": "from flosi (to float) = floating objects, not flowers; intended 'floroj'"
+   },
+   {
+    "token": "helpigi",
+    "quote": "Kelkaj laboristoj helpigi la komercistojn",
+    "type": "affix_misuse",
+    "why": "causative -igi wrongly used; intended 'helpas' (help), not 'make the merchants help'"
+   },
+   {
+    "token": "helpigi la komercistojn portas",
+    "quote": "helpigi la komercistojn portas pezajn kestojn",
+    "type": "grammar",
+    "why": "broken clause; should be 'helpas la komercistojn porti pezajn kestojn' (infinitive after helpi)"
+   }
+  ],
+  "note": "Otherwise fluent market-scene prose; the clear hits are the invented bazejo, legomaŭto, flosaĵoj and the causative helpigi with a garbled relative clause."
+ }
+}

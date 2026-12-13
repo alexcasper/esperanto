@@ -1,0 +1,23 @@
+{
+ "file_id": "glm_p2",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "absorbigante",
+    "quote": "kreskas dum monatoj, absorbigante sunlumon kaj pluvon",
+    "type": "affix_misuse",
+    "why": "kaŭzativo -ig: la planto mem absorbas, ne igas iun alian absorbi; korekte 'absorbante'"
+   },
+   {
+    "token": "miksitaj",
+    "quote": "La faruno estas miksitaj kun akvo",
+    "type": "grammar",
+    "why": "numera akordo: subjekto 'faruno' estas ununombra, do 'estas miksita'"
+   }
+  ],
+  "note": "Cetera teksto gramatike kaj afikse ĝusta; nur du eraroj."
+ }
+}

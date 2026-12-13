@@ -1,0 +1,71 @@
+{
+ "file_id": "claude_p10",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "bretajn",
+    "quote": "kisis la bretajn domojn",
+    "type": "word_choice",
+    "why": "bret- (shelf/board) can't sensibly modify domojn; likely meant lignajn/tabulajn (wooden) — semantic mistranslation"
+   },
+   {
+    "token": "maljunula",
+    "quote": "vivis maljunula fiŝkaptisto",
+    "type": "affix_misuse",
+    "why": "-ul- adjective (old-man-like/belonging to an old man) where plain maljuna (old) is required"
+   },
+   {
+    "token": "kora",
+    "quote": "sed kora plena de pacienco",
+    "type": "word_choice",
+    "why": "adjective kora (cordial) used where noun koro (heart) is needed; 'kora plena de pacienco' is ill-formed (also adjective/participle mismatch)"
+   },
+   {
+    "token": "bruiĝon",
+    "quote": "en la blankan bruiĝon de la ondoj",
+    "type": "affix_misuse",
+    "why": "-iĝ- (becoming noisy) where plain bruo/bruego (noise/roar) is required; 'blankan bruiĝon' is a non-sensical noun"
+   },
+   {
+    "token": "skvomoj",
+    "quote": "ĝiaj skvomoj brilis kiel steloj",
+    "type": "other",
+    "why": "invented/misspelled root; fish scales is skvamoj"
+   },
+   {
+    "token": "ĝiaj voĉeto",
+    "quote": "ĝiaj voĉeto diris",
+    "type": "grammar",
+    "why": "plural possessive ĝiaj with singular noun voĉeto; should be ĝia voĉeto"
+   },
+   {
+    "token": "deziratan deziro",
+    "quote": "mi plenumos vian plej deziratan deziro",
+    "type": "grammar",
+    "why": "deziro is the object of plenumos and must be accusative deziron, matching the accusative participle deziratan"
+   },
+   {
+    "token": "manoj a",
+    "quote": "Liaj manoja tremis",
+    "type": "foreign",
+    "why": "manoja is not a word; should be manoj (liaj manoj tremis)"
+   },
+   {
+    "token": "ekbrilego",
+    "quote": "tremis ĉirkaŭ la ekbrilego",
+    "type": "word_choice",
+    "why": "'great sudden flash' used as a noun referent for the fish; morphologically possible but referent is unclear — the fish itself or 'la brilanta fiŝo' is needed"
+   },
+   {
+    "token": "priskribis",
+    "quote": "lia koro priskribis voĉon de malfacila elekto",
+    "type": "word_choice",
+    "why": "'his heart described a voice of a difficult choice' is garbled; presumably sentis or prezentis was intended"
+   }
+  ],
+  "note": "Machine-generated texture with several classic affix slips (maljunula, bruiĝon), agreement errors (ĝiaj voĉeto, deziratan deziro) and two non-words (skvomoj, manoja)."
+ }
+}

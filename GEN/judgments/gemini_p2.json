@@ -1,0 +1,47 @@
+{
+ "file_id": "gemini_p2",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "bazan",
+    "quote": "la plej bazan ingrediencojn",
+    "type": "grammar",
+    "why": "Adjective must agree with plural accusative: 'bazajn'"
+   },
+   {
+    "token": "miksaĵas",
+    "quote": "zorge miksaĵas la farunon",
+    "type": "affix_misuse",
+    "why": "-aĵ- noun 'miksaĵo' forced into a verb; plain root 'miksas' required"
+   },
+   {
+    "token": "gluaĵon",
+    "quote": "formante gluaĵon",
+    "type": "word_choice",
+    "why": "'gluaĵo' means glue/adhesive paste; dough is 'pasto'/'panpasto'"
+   },
+   {
+    "token": "glutengridon",
+    "quote": "la elastan glutengridon",
+    "type": "word_choice",
+    "why": "'grido' is not a plausible root; gluten network is 'glutenreto'"
+   },
+   {
+    "token": "intenseca",
+    "quote": "la intenseca varmo",
+    "type": "affix_misuse",
+    "why": "Noun 'intenseco' with adjectival ending; intended adjective is 'intensa'"
+   },
+   {
+    "token": "ŝtonaj radoj",
+    "quote": "muelita inter grandaj ŝtonaj radoj",
+    "type": "word_choice",
+    "why": "Grinding happens between millstones ('muelŝtonoj'), not stone wheels"
+   }
+  ],
+  "note": "Overall fluent; core flaws are the non-word 'miksaĵas', 'intenseca' and the agreement error 'bazan'."
+ }
+}

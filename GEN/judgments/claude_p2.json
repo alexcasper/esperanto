@@ -1,0 +1,41 @@
+{
+ "file_id": "claude_p2",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "miksiĝas",
+    "quote": "la bakisto miksiĝas farunon kun akvo",
+    "type": "affix_misuse",
+    "why": "Intransitive -iĝ used with direct object; the baker MIXES the flour, so plain 'miksas' is required"
+   },
+   {
+    "token": "gluon",
+    "quote": "kio evoluigas la gluon",
+    "type": "word_choice",
+    "why": "'gluo' means glue/adhesive; gluten is 'gluteno'"
+   },
+   {
+    "token": "elasta",
+    "quote": "donas al la pano sian elasta strukturon",
+    "type": "grammar",
+    "why": "Adjective must take accusative agreement: 'elastan strukturon'"
+   },
+   {
+    "token": "brunigharĝas",
+    "quote": "la krusto brunigharĝas",
+    "type": "other",
+    "why": "Non-word, corrupted form; the intended word is 'bruniĝas' (becomes brown)"
+   },
+   {
+    "token": "prena",
+    "quote": "prena por esti manĝita",
+    "type": "word_choice",
+    "why": "'prena' (take-able) is a non-word here; the intended word is 'preta' (ready)"
+   }
+  ],
+  "note": "Overall fluent, but one clear -iĝ misuse ('miksiĝas'), a mangled token ('brunigharĝas'), and 'prena' for 'preta'; 'gluteno' and adjective agreement need fixing."
+ }
+}

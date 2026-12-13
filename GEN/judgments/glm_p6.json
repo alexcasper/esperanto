@@ -1,0 +1,41 @@
+{
+ "file_id": "glm_p6",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "bibliotekejon",
+    "quote": "trankvilan bibliotekejon por legado",
+    "type": "affix_misuse",
+    "why": "-ejo suffixed to 'biblioteko', which already names a place; the root requires no affix ('biblioteko') or a different root ('legejo')"
+   },
+   {
+    "token": "plivivigus",
+    "quote": "plivivigus la historian kvartalon",
+    "type": "affix_misuse",
+    "why": "pli- + -igi misused; the required affix is re- ('revivigus', bring back to life), since 'plivivigi' means 'make more alive', not 'revive'"
+   },
+   {
+    "token": "pretaj",
+    "quote": "mi ... restas pretaj kunlabori",
+    "type": "grammar",
+    "why": "adjective agrees with plural but the subject 'mi' is singular: 'restas preta'"
+   },
+   {
+    "token": "estimoj",
+    "quote": "Kun ĉiuj estimoj",
+    "type": "word_choice",
+    "why": "'estimo' is an abstract noun that does not normally pluralize; standard closing is 'Kun estimo' / 'Kun alta estimo'"
+   },
+   {
+    "token": "situon",
+    "quote": "centran situon",
+    "type": "word_choice",
+    "why": "'situo' is an avoidable latinism; standard 'loko' or 'pozicio' for a physical location"
+   }
+  ],
+  "note": "Otherwise well-formed; the -ejo/-ig words that are correct (kunvenejo, renkontiĝejo, helpejo, fortigi, transformo) were left alone."
+ }
+}

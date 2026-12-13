@@ -1,0 +1,10 @@
+{
+ "file_id": "glm_p7",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "raw": "{\"errors\": [{\"token\": \"tro plenigita\", \"quote\": \"la publika transporto ofte estas tro plenigita\", \"type\": \"word_choice\", \"why\": \"plenigita = 'filled (by someone)'; for overcrowded use 'plenplena' or 'tro plena'\"}, {\"token\": \"kreigas\", \"quote\": \"kio kreigas pintojn matene kaj vespere\", \"type\": \"affix_misuse\", \"why\": \"causative -ig- wrongly added; plain 'kreas' (or 'kaŭzas') is meant — 'kreigi' = cause to create\"}, {\"token\": \"plian homojn\", \"quote\": \"instigas plian homojn elekti busojn\", \"type\": \"",
+  "parse_error": true
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "file_id": "glm_p10",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "skvomoj",
+    "quote": "kies skvomoj brilis kiel luno sur akvo",
+    "type": "other",
+    "why": "Non-word: misspelling of 'skvamoj' (scales); 'skvom-' is not a plausible root."
+   },
+   {
+    "token": "sin luktis",
+    "quote": "Sed la fiŝo ne sin luktis",
+    "type": "word_choice",
+    "why": "'lukti' is intransitive (lukti kontraŭ / barakti); the reflexive 'sin' is a calque — 'ne rezistis' or plain 'ne luktis' is correct."
+   }
+  ],
+  "note": "Otherwise solid Esperanto; no affix misuse found ('vilaĝeto', 'reen', 'fiŝkaptisto', 'donacos' from 'donaci' are all regular and correct."
+ }
+}

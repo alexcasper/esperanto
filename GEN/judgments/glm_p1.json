@@ -1,0 +1,23 @@
+{
+ "file_id": "glm_p1",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "viskis",
+    "quote": "nur la vento viskis inter la malnovaj domoj",
+    "type": "foreign",
+    "why": "Not a plausible Esperanto root; looks like a corruption of 'veskis' (to whistle/wheeze, of wind)"
+   },
+   {
+    "token": "koviĝante",
+    "quote": "li, koviĝante sub la varmaj kovriloj",
+    "type": "affix_misuse",
+    "why": "Kov- means to brood/hatch; 'koviĝi' = be hatched — derived apparently from 'kovrilo'; intended 'kaŭriĝinte'/'envolvite' (nestling under blankets)"
+   }
+  ],
+  "note": "Otherwise well-formed narrative; 'murmuregis' and 'sensepera' are legitimate, and 'venus' as future-in-past is acceptable narration style."
+ }
+}

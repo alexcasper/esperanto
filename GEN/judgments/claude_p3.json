@@ -1,0 +1,35 @@
+{
+ "file_id": "claude_p3",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3",
+ "result": {
+  "errors": [
+   {
+    "token": "finki",
+    "quote": "mi povos finki la analizon",
+    "type": "word_choice",
+    "why": "Non-word; the verb from fin- is 'fini' (mi povos fini), 'finki' is an English/Dutch-style calque, not Esperanto."
+   },
+   {
+    "token": "Teŭle",
+    "quote": "— Teŭle. Kaj kiu verkos la konkludon?",
+    "type": "other",
+    "why": "Invented non-word with no plausible Esperanto derivation; presumably meant 'Certe' or 'Kompreneble'."
+   },
+   {
+    "token": "senderos",
+    "quote": "Mi senderos al vi mian version",
+    "type": "grammar",
+    "why": "Invalid future-tense form contaminated by Romance -er- (Sp. 'senderé'); from 'sendi' the future is 'sendos'."
+   },
+   {
+    "token": "Perfecte",
+    "quote": "— Perfecte. Se ni tenos tiun ĉi templimon",
+    "type": "foreign",
+    "why": "Untranslated English/Italian interjection; Esperanto form is 'Perfekte'."
+   }
+  ],
+  "note": "Otherwise grammatical dialogue; the four errors look like deliberate machine-style slips (verbal root inflation, Romance tense contamination, two foreign intrusions)."
+ }
+}
