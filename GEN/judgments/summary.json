@@ -1,0 +1,27 @@
+{
+ "claude": {
+  "texts": 12,
+  "errors": 50,
+  "err_per_text": 4.17,
+  "median": 4.0
+ },
+ "gemini": {
+  "texts": 12,
+  "errors": 53,
+  "err_per_text": 4.42,
+  "median": 4.5
+ },
+ "glm": {
+  "texts": 12,
+  "errors": 43,
+  "err_per_text": 3.58,
+  "median": 2.0
+ },
+ "error_types": {
+  "word_choice": 41,
+  "grammar": 36,
+  "affix_misuse": 33,
+  "foreign": 19,
+  "other": 17
+ }
+}

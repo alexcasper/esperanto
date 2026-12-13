@@ -4,7 +4,56 @@
  "judge_provider": "zai",
  "judge_model": "glm-5.3",
  "result": {
-  "raw": "{\"errors\": [{\"token\": \"tro plenigita\", \"quote\": \"la publika transporto ofte estas tro plenigita\", \"type\": \"word_choice\", \"why\": \"plenigita = 'filled (by someone)'; for overcrowded use 'plenplena' or 'tro plena'\"}, {\"token\": \"kreigas\", \"quote\": \"kio kreigas pintojn matene kaj vespere\", \"type\": \"affix_misuse\", \"why\": \"causative -ig- wrongly added; plain 'kreas' (or 'kaŭzas') is meant — 'kreigi' = cause to create\"}, {\"token\": \"plian homojn\", \"quote\": \"instigas plian homojn elekti busojn\", \"type\": \"",
-  "parse_error": true
+  "errors": [
+   {
+    "token": "kreigas",
+    "quote": "kio kreigas pintojn matene kaj vespere",
+    "type": "affix_misuse",
+    "why": "Non-word: -ig- causative on 'kreas' is wrong; plain 'kreas' or 'kaŭzas' required."
+   },
+   {
+    "token": "plian homojn",
+    "quote": "instigas plian homojn elekti busojn",
+    "type": "grammar",
+    "why": "Adjective must agree: 'pliajn homojn'."
+   },
+   {
+    "token": "plenigita",
+    "quote": "la publika transporto ofte estas tro plenigita",
+    "type": "word_choice",
+    "why": "Causative participle means 'made full (by someone)'; the state of being crowded is 'plena' / 'plenplena' / 'pleniĝinta'."
+   },
+   {
+    "token": "ofertadon",
+    "quote": "pligrandigi la ofertadon",
+    "type": "affix_misuse",
+    "why": "-ad- action-noun where the economics term 'oferto' (supply, paired with 'postulo') is required."
+   },
+   {
+    "token": "en laplejplenaj",
+    "quote": "preCipe en laplejplenaj horoj",
+    "type": "other",
+    "why": "Missing space: 'en la plejplenaj horoj'."
+   },
+   {
+    "token": "mal PLI DOTI",
+    "quote": "mal PLI DOTI flekseblajn labortempojn",
+    "type": "foreign",
+    "why": "Garbled non-Esperanto fragment; context needs something like 'instigi' / 'ebligi'."
+   },
+   {
+    "token": "decourage",
+    "quote": "kaj decourage uzadon de aŭtoj",
+    "type": "foreign",
+    "why": "English/French word, not Esperanto; should be 'malkuraĝigi' or 'malinstigi'."
+   },
+   {
+    "token": "disvastigi la postulon",
+    "quote": "Due, disvastigi la postulon",
+    "type": "word_choice",
+    "why": "'disvastigi' means to disseminate (ideas, news); spreading demand over time is 'disigi' / 'disdividi' la postulon."
+   }
+  ],
+  "note": "Otherwise grammatical; the second paragraph contains two non-Esperanto fragments (garbled 'mal PLI DOTI', 'decourage') plus agreement and spacing slips."
  }
 }
