@@ -1,0 +1,71 @@
+{
+ "file_id": "glm_p5",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "tusantaj",
+    "quote": "ĝiaj metalaj piedoj tusantaj la muskojn",
+    "type": "word_choice",
+    "why": "'tus-' = cough; the intended verb is 'tuŝi' → 'tuŝantaj'"
+   },
+   {
+    "token": "ljignhakisto",
+    "quote": "sidis ljignhakisto",
+    "type": "other",
+    "why": "invented misspelling of 'ligno'; correct compound is 'lignohakisto' (also in 'La ljignhakisto ridetas')"
+   },
+   {
+    "token": "arboŝ trunkoj",
+    "quote": "tiel sulkiĝinta kiel la arboŝ trunkoj",
+    "type": "grammar",
+    "why": "typo/broken form; should be 'la trunkoj de la arboj' or 'la arbotrunkoj'"
+   },
+   {
+    "token": "demandas",
+    "quote": "\"Kion serĉas vi...?\" demandas la maljunulo",
+    "type": "grammar",
+    "why": "narration is in past tense; reporting verb should be 'demandis'"
+   },
+   {
+    "token": "respondas",
+    "quote": "respondas la roboto per pureta voĉo",
+    "type": "grammar",
+    "why": "tense inconsistency; should be 'respondis' in the past-tense narrative"
+   },
+   {
+    "token": "pureta",
+    "quote": "respondas la roboto per pureta voĉo",
+    "type": "word_choice",
+    "why": "'-eta' on 'pura' yields an odd meaning ('somewhat pure'); likely intended 'pura' or a voice word like 'dolĉa'/'mallaŭta'"
+   },
+   {
+    "token": "ridetas kaj levis",
+    "quote": "La ljignhakisto ridetas kaj levis sian hakilon",
+    "type": "grammar",
+    "why": "mixed tenses in one clause; both should be past: 'ridetis kaj levis'"
+   },
+   {
+    "token": "neniu premio",
+    "quote": "por hejti vilaĝon. neniu premio venis al mi",
+    "type": "grammar",
+    "why": "sentence begins with lowercase after a period; should be 'Neniu'"
+   },
+   {
+    "token": "kreskiĝas",
+    "quote": "Ĝi kreskiĝas en tio, kion vi faras",
+    "type": "affix_misuse",
+    "why": "'kreski' is already inchoative; '-iĝi' is redundant/nonstandard → 'kreskas'"
+   },
+   {
+    "token": "circuitoj",
+    "quote": "ĝiaj circuitoj sentis ion varman",
+    "type": "foreign",
+    "why": "untranslated English 'circuits'; Esperanto is 'cirkvitoj'"
+   }
+  ],
+  "note": "Main issues: misspelled 'lignohakisto', redundant 'kreskiĝi', English 'circuitoj', several typos, and tense inconsistencies between past narration and present dialogue tags."
+ }
+}

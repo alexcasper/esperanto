@@ -1,0 +1,35 @@
+{
+ "file_id": "glm_p9",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "enpenetras",
+    "quote": "eta radiko eliras kaj enpenetras la teron",
+    "type": "affix_misuse",
+    "why": "'penetri' jam enhavas la sencon 'eniri'; la prefikso en- estas superflua — uzu 'penetras'"
+   },
+   {
+    "token": "fortikigita",
+    "quote": "la trunko estas fortikigita per kreskantaj jarringoj",
+    "type": "affix_misuse",
+    "why": "-ig- (kaŭzigi de ekstera agento) malĝusta; la trunko mem fortikiĝas — uzu 'fortikiĝas' aŭ 'dikiĝas'"
+   },
+   {
+    "token": "kreskigita",
+    "quote": "unu sola semo povas esti kreskigita en gigantan arbon",
+    "type": "affix_misuse",
+    "why": "-ig- implicas eksteran kultiviston, sed la tekstpriskribo memstara kresko — 'povas kreski' estas ĝusta"
+   },
+   {
+    "token": "estas kaŝitaj",
+    "quote": "novaj semoj estas kaŝitaj",
+    "type": "word_choice",
+    "why": "semoj ne 'kaŝiĝas' (deliberate hiding) sed estas enfermitaj/entenataj en la frukto"
+   }
+  ],
+  "note": "Entene Bleh-nivela teksto; ĉefaj problemoj estas -ig/-iĝ konfuzo (fortikigita, kreskigita) kaj superflua en-prefikso"
+ }
+}

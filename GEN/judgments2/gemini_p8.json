@@ -1,0 +1,47 @@
+{
+ "file_id": "gemini_p8",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "fortigliĝos",
+    "quote": "La pluvo fortigliĝos dumtagmeze",
+    "type": "affix_misuse",
+    "why": "Neologismo: 'fortigli' ne estas vorto; ĝusta formo estas 'fortiĝos' (iĝi forta)."
+   },
+   {
+    "token": "ekpluvegoj",
+    "quote": "foje kun intensaj ekpluvegoj",
+    "type": "affix_misuse",
+    "why": "'ek-' ordinare deriviĝas de verba radiko kaj jam ne utilisas ĉe 'pluvego'; pli bone 'subitaj pluvegoj' aŭ simple 'pluvegoj'."
+   },
+   {
+    "token": "rafaleoj",
+    "quote": "kun fortaj rafaleoj",
+    "type": "other",
+    "why": "Ne-vorto: la radiko estas 'rafalo', pluralo 'rafaloj'; '-e-' ne apartenas tie."
+   },
+   {
+    "token": "nebulaj bankoj",
+    "quote": "pro nebulaj bankoj",
+    "type": "word_choice",
+    "why": "Anglismo (fog bank); esperante oni diras 'nebulamasoj' aŭ 'nebulaj masoj'."
+   },
+   {
+    "token": "pacigliĝos",
+    "quote": "la vetero pacigliĝos",
+    "type": "affix_misuse",
+    "why": "Ne-vorto kun misuzitaj sufiksoj; por la vetero: 'trankviliĝos' aŭ 'kvietiĝos'."
+   },
+   {
+    "token": "malgrandaj pluvoj",
+    "quote": "kvankam malgrandaj pluvoj daŭros",
+    "type": "word_choice",
+    "why": "Natura esprimo por malforta pluvo estas 'pluvetoj' (afikso -et-), ne 'malgrandaj pluvoj'."
+   }
+  ],
+  "note": "Enteneble, sed enhavas tri inventitajn formojn (fortigliĝos, rafaleoj, pacigliĝos), unu anglismon kaj du malnaturajn esprimojn."
+ }
+}

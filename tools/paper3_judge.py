@@ -27,7 +27,12 @@ GEN = os.path.join(ROOT, 'GEN')
 OUTD = os.path.join(GEN, 'judgments')
 HERMES_HOME = os.environ.get('HERMES_HOME',
                              os.path.expanduser('~/.hermes/profiles/ops_esp'))
-JUDGE = ('zai', 'glm-5.3')
+# Judge is configurable: PAPER3_JUDGE="provider:model:outdir" (default zai
+# glm-5.3 -> judgments/). Round-3 cross-judge example:
+#   PAPER3_JUDGE="antigravity:gemini-3.7-flash:judgments2"
+_j = os.environ.get('PAPER3_JUDGE', 'zai:glm-5.3:judgments').split(':')
+JUDGE = (_j[0], _j[1])
+OUTD = os.path.join(GEN, _j[2] if len(_j) > 2 else 'judgments')
 
 RUBRIC = (
     "You are a strict Esperanto proofreader judging MACHINE-GENERATED "
@@ -105,7 +110,8 @@ def main():
                 json.dump({'file_id': file_id, 'arm': arm,
                            'judge_provider': JUDGE[0], 'judge_model': JUDGE[1],
                            'result': result}, o, ensure_ascii=False, indent=1)
-            n_err = len(result.get('errors', [])) if isinstance(result, dict) else -1
+            n_err = (-1 if result.get('parse_error')
+                     else len(result.get('errors', []))) if isinstance(result, dict) else -1
             rec = {'file_id': file_id, 'arm': arm,
                    'judge': f'{JUDGE[0]}/{JUDGE[1]}',
                    'n_errors': n_err,

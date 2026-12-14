@@ -1,0 +1,47 @@
+{
+ "file_id": "claude_p4",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "urboestas",
+    "quote": "de la urboestas ĉiam plena",
+    "type": "grammar",
+    "why": "missing space: should be 'la urbo estas'"
+   },
+   {
+    "token": "senvivan rondon",
+    "quote": "Muzikistoj trafas sian senvivan rondon",
+    "type": "affix_misuse",
+    "why": "mal- yields nonsense 'lifeless circle'; plain 'vivan' (or 'popolan') required"
+   },
+   {
+    "token": "trafas",
+    "quote": "Muzikistoj trafas sian ... rondon",
+    "type": "word_choice",
+    "why": "trafi = to hit; 'renkontas'/'akompanas' intended for meeting people"
+   },
+   {
+    "token": "sinĝojante",
+    "quote": "sinĝojante inter la homoj",
+    "type": "grammar",
+    "why": "reflexive 'sin' with ĝoji is ungrammatical/invented; 'ĝojante' or 'ludante' intended"
+   },
+   {
+    "token": "movigas",
+    "quote": "aliaj movigas pezajn kestojn",
+    "type": "affix_misuse",
+    "why": "redundant causative on already transitive movi; 'movas' or 'portas' required"
+   },
+   {
+    "token": "bakisto",
+    "quote": "dum bakisto rapide laboregas",
+    "type": "grammar",
+    "why": "missing article: 'dum la bakisto'"
+   }
+  ],
+  "note": "Mostly fluent; main problems are the mal- misuse in 'senvivan', the invented 'sinĝojante', and a missing space in 'urboestas'."
+ }
+}

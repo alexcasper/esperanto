@@ -1,0 +1,10 @@
+{
+ "file_id": "gemini_p10",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [],
+  "note": "clean"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "file_id": "claude_p6",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "Respektplene",
+    "quote": "Respektplene,",
+    "type": "affix_misuse",
+    "why": "Ne standarda ferma formulo; la idiomaĵo estas 'Respektinde' aŭ 'Respektemple' (-em-), ne kunmetaĵo kun -plen-"
+   },
+   {
+    "token": "historian konstruaĵon",
+    "quote": "protektus historian konstruaĵon kontraŭ kadukiĝo",
+    "type": "grammar",
+    "why": "Mankas la artikolo 'la' — temas pri la jam menciita konstruaĵo (la historian konstruaĵon)"
+   }
+  ],
+  "note": "Alie pura kaj ĝusta; la afiksuzo (transformiĝi, fortigi, kadukiĝo, senpaga, eblecoj) estas ĝustaj; nur malgranda artikol- kaj formul-demando."
+ }
+}

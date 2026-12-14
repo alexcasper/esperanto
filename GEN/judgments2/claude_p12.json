@@ -1,0 +1,17 @@
+{
+ "file_id": "claude_p12",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "STAÑO",
+    "quote": "STAÑO, 11-a de decembro",
+    "type": "foreign",
+    "why": "Ne-Esperanta litero ñ (hispanida); la datlinio devus esti sen ĉi tiu signo, ekz. 'STANO' aŭ la vera urbonomo."
+   }
+  ],
+  "note": "Aliokaze pura teksto: la kunmetaĵoj (biciklovojo, ripozbenko, riparstacio, ringlumilo) estas travideblaj, la afiksoj (altiros, estendi, malvarma, pliajn) ĝustaj, kaj neniuj gramatikaj aŭ leksikaj eraroj trovitaj."
+ }
+}

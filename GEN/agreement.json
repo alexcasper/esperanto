@@ -1,0 +1,33 @@
+{
+ "judge1": "zai/glm-5.3",
+ "judge2": "zai/glm-5.3-flash",
+ "n_texts": 36,
+ "per_arm": {
+  "claude": {
+   "judge1_mean": 4.17,
+   "judge2_mean": 4.08,
+   "delta": -0.08
+  },
+  "gemini": {
+   "judge1_mean": 4.42,
+   "judge2_mean": 3.58,
+   "delta": -0.83
+  },
+  "glm": {
+   "judge1_mean": 3.58,
+   "judge2_mean": 4.58,
+   "delta": 1.0
+  }
+ },
+ "pearson_r": 0.798,
+ "ranks_j1": [
+  "glm",
+  "claude",
+  "gemini"
+ ],
+ "ranks_j2": [
+  "gemini",
+  "claude",
+  "glm"
+ ]
+}

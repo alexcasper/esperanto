@@ -1,0 +1,41 @@
+{
+ "file_id": "gemini_p12",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "ledluman",
+    "quote": "havas ledluman noktan prilumon",
+    "type": "foreign",
+    "why": "English 'LED' taken as the root 'led-' (= leather in Esperanto), producing a nonsensical compound; 'LED-luma' or 'helodioda' would be required."
+   },
+   {
+    "token": "prilumon",
+    "quote": "ledluman noktan prilumon",
+    "type": "affix_misuse",
+    "why": "Non-standard 'pri-' noun form; the plain derivation 'lumigon' (or 'iluminon') is required."
+   },
+   {
+    "token": "biciklaj stands",
+    "quote": "tri ripozajn staciojn kun benkoj kaj biciklaj stands",
+    "type": "foreign",
+    "why": "Untranslated English 'stands'; should be 'biciklaj subteniloj' / 'haltigiloj'."
+   },
+   {
+    "token": "计划",
+    "quote": "La urbo计划 ankaŭ estendi la vojon",
+    "type": "foreign",
+    "why": "Untranslated Chinese word (计划 = plan) pasted into the sentence; should be 'la urbo plans' → 'la urbo ankaŭ planas...'."
+   },
+   {
+    "token": "financitajn",
+    "quote": "320 mil eŭrojn, parte financitajn de regiona subvencio",
+    "type": "grammar",
+    "why": "Participle must agree with 'la konstruado' (singular subject, not the plural-feeling sum), so 'financita' is required."
+   }
+  ],
+  "note": "Mostly correct grammar; two untranslated foreign fragments, one invented root (led- for LED), one non-standard affixed noun, and one agreement error."
+ }
+}

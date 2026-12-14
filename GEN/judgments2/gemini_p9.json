@@ -1,0 +1,23 @@
+{
+ "file_id": "gemini_p9",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "en la teron",
+    "quote": "semo estas plantita en la teron",
+    "type": "grammar",
+    "why": "akuzativo post stat-lokaj prepozicioj; devas esti 'en la tero' ĉar temas pri stato, ne movo"
+   },
+   {
+    "token": "sunteriĝanta",
+    "quote": "akvumata de la surteriĝanta pluvo",
+    "type": "affix_misuse",
+    "why": "surteriĝi signifas 'suriĝi teron' (alteriĝi, eltreniĝi el ŝipo); por falanta pluvo necessus 'falanta' aŭ simple 'pluvanta'"
+   }
+  ],
+  "note": "Ĝenerale bona teksto; nur unu gramatika eraro kaj unu afiksa misuzo; la metaforo 'patrinaj brakoj' kaj la regulaj vortoj (radiketo, disetendiĝas, preterpasantoj) estas akcepteblaj."
+ }
+}

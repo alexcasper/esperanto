@@ -1,0 +1,35 @@
+{
+ "file_id": "gemini_p7",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "movigi",
+    "quote": "movigi la pintajn horojn",
+    "type": "affix_misuse",
+    "why": "-igi form means 'to set something in motion'; for shifting/staggering peak hours one needs e.g. 'delokigi' or 'malsamtempigi la horojn' — movigi applied to an abstract time period is a misformation"
+   },
+   {
+    "token": "pritrakti la demandon",
+    "quote": "por pritrakti la demandon",
+    "type": "word_choice",
+    "why": "pritraction means to deal with/discuss a topic; for meeting passenger demand the idiomatic verb is 'kontentigi/satis la demandon' (pritraction kalques 'handle the demand')"
+   },
+   {
+    "token": "devojigoj",
+    "quote": "oftaj devojigoj dum la pintaj horoj",
+    "type": "word_choice",
+    "why": "devojigo = diversion/detour, which is no remedy for overcrowding; the intended sense is likely extra/special services ('kromaj/specialaj veturoj')"
+   },
+   {
+    "token": "sufiĉe da vagonaro",
+    "quote": "mankas sufiĉe da vagonaro, busoj kaj trajnoj",
+    "type": "word_choice",
+    "why": "vagonaro is a countable singular (= a trainset), awkward with 'sufiĉe da', and redundant next to 'trajnoj' in the same list; 'vagonoj' or 'vagonaroj' fits better"
+   }
+  ],
+  "note": "grammar is sound throughout; the real fault is 'movigi' (-igi misuse), plus three word-choice slips"
+ }
+}

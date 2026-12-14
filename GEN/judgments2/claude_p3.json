@@ -1,0 +1,41 @@
+{
+ "file_id": "claude_p3",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "finki",
+    "quote": "mi povos finki la analizon",
+    "type": "affix_misuse",
+    "why": "Plain root is required: 'finki' is a non-standard form (or means 'finigi'); 'fini' = to finish."
+   },
+   {
+    "token": "Teŭle",
+    "quote": "— Teŭle.",
+    "type": "other",
+    "why": "Invented root, not plausible Esperanto (apparently a mangled 'Bone'/'Sure')."
+   },
+   {
+    "token": "senderos",
+    "quote": "Mi senderos al vi mian version",
+    "type": "affix_misuse",
+    "why": "Invented affixed form; the future of 'sendi' is 'sendos' — 'send-er-' is not a valid derivation."
+   },
+   {
+    "token": "Perfecte",
+    "quote": "— Perfecte.",
+    "type": "foreign",
+    "why": "Untranslated Romance/English fragment; Esperanto is 'Perfekte'."
+   },
+   {
+    "token": "teni tiun ĉi templimon",
+    "quote": "Se ni tenos tiun ĉi templimon",
+    "type": "word_choice",
+    "why": "English calque of 'keep the deadline'; Esperanto idiom is 'observi/respekti la templimon' ('teni' = physically hold)."
+   }
+  ],
+  "note": "Overall fluent, but 5 errors: two invented affixed forms (finki, senderos), one invented root (Teŭle), one foreign word (Perfecte), one English calque (teni la templimon)."
+ }
+}
