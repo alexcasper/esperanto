@@ -1,0 +1,48 @@
+{
+  "version": 8,
+  "language": "eo",
+  "documents": 389454,
+  "raw_tokens": 95743959,
+  "average_document_tokens": 245.8415088816651,
+  "raw_vocabulary": 3087130,
+  "vocabulary_size": 12000,
+  "fasttext": {
+    "dim": 180,
+    "algorithm": "cbow",
+    "epoch": 1,
+    "window": 8,
+    "negative": 8,
+    "lr": 0.05,
+    "subword_bucket": 0,
+    "training_tokens": 47187822,
+    "training": "every article, restricted to the shared top-N stemmed vocabulary",
+    "timeout_seconds": null
+  },
+  "primary_table": "articles.parquet",
+  "corpus_profile": "corpus-profile.json",
+  "lexical": {
+    "language": "eo",
+    "normalization": "NFKC+casefold+quote_dash_fold",
+    "morphology": "Snowball/PyStemmer",
+    "stemmer_version": "3.0.0",
+    "stopwords": "stopwordsiso==0.7.1",
+    "stopword_count": 173,
+    "max_df_ratio": 0.5,
+    "unsupported_languages": "retain normalized tokens; no article is omitted",
+    "vocabulary_limit": 12000,
+    "idf": "ln((N+1)/(df+1))+1",
+    "tfidf": "per-article L2-normalized stemmed TF-IDF",
+    "keywords": 15,
+    "word_counts": "raw article counts"
+  },
+  "files": {
+    "articles.parquet": {
+      "bytes": 1097658663,
+      "sha256": "5e880801a2cb0f90ec58d76f1b6a788d37e9db1813502770888dfcb6ccfb4fad"
+    },
+    "corpus-profile.json": {
+      "bytes": 744461,
+      "sha256": "b2a0a0ef409d1fa7da142132915fc6ffa653a6f58eac4b1afc37d1db08feb1fc"
+    }
+  }
+}
