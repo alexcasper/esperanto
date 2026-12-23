@@ -1,0 +1,23 @@
+{
+ "file_id": "claude_p11",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "konkordanas",
+    "quote": "najbaroj konkordanas kiel familio",
+    "type": "other",
+    "why": "Neologism; the root 'konkord-' does not exist in standard Esperanto — use 'akordas', 'interakordas' or 'harmonias'"
+   },
+   {
+    "token": "proponas",
+    "quote": "la vilaĝo ofte proponas malmultajn laborpostenojn",
+    "type": "word_choice",
+    "why": "'Proponi' means 'to propose/suggest'; for jobs available, 'ofertas' is the correct verb"
+   }
+  ],
+  "note": "Otherwise fluent and grammatical; no affix misuse found ('legomon', 'laborpostenojn', 'poluon', 'distraĵoj' are all correct forms)"
+ }
+}

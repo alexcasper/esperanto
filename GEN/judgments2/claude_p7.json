@@ -1,17 +1,23 @@
 {
  "file_id": "claude_p7",
  "arm": "claude",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
-    "token": "disvastigas",
-    "quote": "kiuj disvastigas la pasaĝerojn tra malsamaj linioj",
+    "token": "uji",
+    "quote": "uji inteligentajn biletojn",
     "type": "word_choice",
-    "why": "disvastigi = disseminate/spread (information, disease); distributing passengers across lines needs distribui"
+    "why": "uji is not a word; the verb is uzi (use)"
+   },
+   {
+    "token": "en reala tempo",
+    "quote": "montras en reala tempo",
+    "type": "foreign",
+    "why": "English calque; Esperanto prefers realtempo (real time) or reale"
    }
   ],
-  "note": "Otherwise clean: all affix formations (troplena, multiĝas, malrapidigas, pligrandigi, loĝkvartaloj) are correct and idiomatic; grammar is sound."
+  "note": "Otherwise coherent and grammatically correct Esperanto"
  }
 }

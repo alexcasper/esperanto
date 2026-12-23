@@ -1,29 +1,29 @@
 {
  "file_id": "glm_p10",
  "arm": "glm",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
+    "token": "salon",
+    "quote": "portis salon kaj rakontojn",
+    "type": "word_choice",
+    "why": "salon is not a standard Esperanto word; likely a typo for sablon 'sail' or šipon 'ship'."
+   },
+   {
     "token": "ĝisiris",
-    "quote": "Kiam li ĝisiris ĝin",
-    "type": "affix_misuse",
-    "why": "ĝisiri = 'iri ĝis (iu loko)' (walk up to); for hauling in a net the plain/retroform verb is needed, e.g. 'retiris ĝin' or 'elĉerpis ĝin' — affix changes the meaning to nonsense"
+    "quote": "Kiam li ĝisiris ĝin, ĝi estis nenature peza",
+    "type": "word_choice",
+    "why": "ĝisiri appears to be a rare or non-standard prefix-combination (ĝi- + ŝiri); no standard Esperanto dictionary entry. Suggest trying more common alternatives such as sĉiri (to fish with a hook) or plukis (pulled) with proper conjugation."
    },
    {
-    "token": "skvomoj",
-    "quote": "kies skvomoj brilis",
-    "type": "other",
-    "why": "invented root; the Esperanto word for fish scales is 'skvamo' (skvamoj)"
-   },
-   {
-    "token": "ne sin luktis",
-    "quote": "la fiŝo ne sin luktis",
+    "token": "donacos",
+    "quote": "mi donacos al vi ion pli valoran",
     "type": "grammar",
-    "why": "lukti is intransitive and takes no reflexive object; correct is 'ne batalis' or 'ne sin defendis'"
+    "why": "donacos is subjunctive (3rd person conditional); subject is 'mi', so correct form is donos (1st person future)."
    }
   ],
-  "note": "Otherwise coherent and correct; three real errors, one invented root, no foreign fragments."
+  "note": "Two clear issues: salon for sail (word choice), donacos instead of donos (grammar). The verb ĝisiri is unusual but may exist in niche literature; recommended alternative forms are more standard."
  }
 }

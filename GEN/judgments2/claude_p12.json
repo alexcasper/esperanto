@@ -1,17 +1,10 @@
 {
  "file_id": "claude_p12",
  "arm": "claude",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
-  "errors": [
-   {
-    "token": "STAÑO",
-    "quote": "STAÑO, 11-a de decembro",
-    "type": "foreign",
-    "why": "Ne-Esperanta litero ñ (hispanida); la datlinio devus esti sen ĉi tiu signo, ekz. 'STANO' aŭ la vera urbonomo."
-   }
-  ],
-  "note": "Aliokaze pura teksto: la kunmetaĵoj (biciklovojo, ripozbenko, riparstacio, ringlumilo) estas travideblaj, la afiksoj (altiros, estendi, malvarma, pliajn) ĝustaj, kaj neniuj gramatikaj aŭ leksikaj eraroj trovitaj."
+  "raw": "⚠️ GitHub Copilot needs you to sign in again: run `hermes -p ops_esp auth add copilot`. Its login failed (No usable credentials found for provider 'copilot'. Set COPILOT_GITHUB_TOKEN, GH_TOKEN, GITHUB_TOKEN. Run `hermes auth add copilot` to sign in. Add it to profile 'ops_esp': run `hermes -p ops_esp config set COPILOT_GITHUB_TOKEN <your key>` (stored in ~/.hermes/profiles/ops_esp/.env).), so Hermes switched to the backup provider (zai), and the backup is rate-limiting requests. Re-authenticatin",
+  "parse_error": true
  }
 }

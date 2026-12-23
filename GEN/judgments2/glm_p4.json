@@ -1,53 +1,23 @@
 {
  "file_id": "glm_p4",
  "arm": "glm",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
     "token": "bazejo",
     "quote": "En la granda bazejo ĉe la placo",
     "type": "word_choice",
-    "why": "'bazo + -ejo' = base depot; for a marketplace 'bazarejo' (or simply 'merkato') is required"
+    "why": "incorrect root: bazarejo (marketplace) not bazejo"
    },
    {
-    "token": "inter la amaso",
-    "quote": "Aĉetuloj premas sin inter la amaso",
-    "type": "word_choice",
-    "why": "one squeezes through a crowd, not between it: should be 'tra la amaso'"
-   },
-   {
-    "token": "legomaŭto dekoras",
+    "token": "legomaŭto",
     "quote": "dum la legomaŭto dekoras siajn tablojn",
     "type": "word_choice",
-    "why": "a vegetable truck cannot decorate tables; a person is meant: 'la legomvendisto'"
-   },
-   {
-    "token": "dekoras",
-    "quote": "dum la legomaŭto dekoras siajn tablojn per ruĝaj tomatoj",
-    "type": "foreign",
-    "why": "'dekoras' is not a standard Esperanto verb; use 'ornamas'"
-   },
-   {
-    "token": "flosaĵoj",
-    "quote": "La flosaĵoj de la floro-vendistino",
-    "type": "affix_misuse",
-    "why": "'flosi' = to float, so 'flosaĵo' = floating object; intended 'floraĵoj' (or 'floroj')"
-   },
-   {
-    "token": "helpigi",
-    "quote": "Kelkaj laboristoj helpigi la komercistojn portas",
-    "type": "affix_misuse",
-    "why": "'helpigi' = cause to help, not 'help'; and the clause structure is broken — intended 'helpante la komercistojn portas' or 'helpas la komercistojn porti'"
-   },
-   {
-    "token": "historiajn rakontojn",
-    "quote": "rakontas historiajn rakontojn al la infanoj",
-    "type": "word_choice",
-    "why": "'historiaj rakontoj' means historical tales; 'rakontas historiojn' (tells histories/stories) is the intended sense"
+    "why": "nonsense compound: legomvendisto or legom-vendisto is intended"
    }
   ],
-  "note": "Affix errors concentrated in -aĵo/-igi coinages (flosaĵoj, helpigi) plus two wrong lexical choices (legomaŭto, dekoras); otherwise fluent"
+  "note": "grammar correct; only two lexical errors"
  }
 }

@@ -1,23 +1,10 @@
 {
  "file_id": "gemini_p4",
  "arm": "gemini",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
-  "errors": [
-   {
-    "token": "Frua matene",
-    "quote": "Frua matene jam ĉeestas centoj da homoj",
-    "type": "grammar",
-    "why": "Adjective 'frua' has no noun; should be 'Frue matene' (or 'Frumatene')"
-   },
-   {
-    "token": "beligas",
-    "quote": "laboristoj senprokraste forigos ĉiun malordon kaj tial beligas la angulojn",
-    "type": "grammar",
-    "why": "Tense clash: 'forigos' is future, so the coordinated verb must be future 'beligos'"
-   }
-  ],
-  "note": "Affixes (kaptitaĵo, juvelaĵo, beligi, rekomenciĝi, pometo, urbestro) are all used correctly; only two grammar slips"
+  "errors": [],
+  "note": "clean"
  }
 }

@@ -1,53 +1,29 @@
 {
  "file_id": "glm_p3",
  "arm": "glm",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
-    "token": "deadline",
-    "quote": "La deadline estas vendrede",
-    "type": "foreign",
-    "why": "Untranslated English fragment; use 'limdato' or 'la fina dato'"
-   },
-   {
-    "token": "Ne ankoraŭ",
-    "quote": "Ne ankoraŭ, Petro",
+    "token": "Kolejo",
+    "quote": "Kolejo B:",
     "type": "word_choice",
-    "why": "Unidiomatic order; standard Esperanto is 'Ankoraŭ ne'"
+    "why": "Typo. Expected 'Kolego' (with -go, not -jo). 'Kolejo' is not a standard Esperanto word (if anything, 'kolejo' could mean 'school' or 'corral', not 'colleague')."
    },
    {
-    "token": "prokrastigos",
-    "quote": "se ni ne prokrastigos",
-    "type": "affix_misuse",
-    "why": "-igi makes 'prokrasti' transitive/causative ('postpone something'); here the intransitive plain root 'ni ne prokrastos' is required (and the -os future is wrong in a se-clause anyway)"
-   },
-   {
-    "token": "revizios",
-    "quote": "mi mem revizios la konkludon",
+    "token": "vendprojekto",
+    "quote": "raporton pri la vendprojekto",
     "type": "word_choice",
-    "why": "'revizii' means to audit/inspect, not to revise text; intended meaning needs 'redaktos' or 'prilaboros'"
-   },
-   {
-    "token": "Konsentu.",
-    "quote": "Konsentu. Ni povu renkontiĝi",
-    "type": "grammar",
-    "why": "Volitive -u used as a statement of agreement; should be 'Konsentite' or 'Mi konsentas'"
-   },
-   {
-    "token": "Ni povu renkontiĝi",
-    "quote": "Ni povu renkontiĝi je la kvina",
-    "type": "grammar",
-    "why": "'povu' (volitive) makes no sense for a fixed agreement; use 'Ni povos renkontiĝi' or simply 'Ni renkontiĝu je la kvina'"
+    "why": "Invented root 'vendprojekto' (vend- is not a standard Esperanto root). Better: 'venda projekto' or 'projekto por vendi'."
    },
    {
     "token": "vizje",
-    "quote": "ni sendos ĝin al la estro vizje vendrede",
+    "quote": "estro vizje vendrede",
     "type": "other",
-    "why": "'vizje' is not an Esperanto word and the root 'vizj-' is not plausible; likely intended something like 'jam' or a deleted word"
+    "why": "Unusual / possibly erroneous form. May be an abbreviation or typo. If you meant 'viaĵe' (electronically/by mail), the expected form would be 'per retpoŝto' or 'per poŝto' (standard expressions)."
    }
   ],
-  "note": "Several genuine errors: one untranslated English word, one invented root, two volitive-misuse grammar errors, one affix misuse (-igi), plus minor word-choice/word-order issues"
+  "note": "vendprojekto: coined compound; vizje: unverified form"
  }
 }

@@ -1,29 +1,10 @@
 {
  "file_id": "claude_p8",
  "arm": "claude",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
-  "errors": [
-   {
-    "token": "kilometroj horaj",
-    "quote": "kvindek kilometroj horaj",
-    "type": "grammar",
-    "why": "Speed takes the adverbial accusative: 'kvindek kilometrojn horajn'."
-   },
-   {
-    "token": "ĝis tri metrojn altaj",
-    "quote": "ondoj ĝis tri metrojn altaj",
-    "type": "grammar",
-    "why": "Mixed construction: either 'ondoj ĝis tri metroj altaj' or 'ondoj tri metrojn altajn'."
-   },
-   {
-    "token": "kaŭzi akvon",
-    "quote": "povas kaŭzi akvon sur malaltaj stratoj",
-    "type": "word_choice",
-    "why": "'Cause water' is semantically odd; intended meaning is flooding: 'kaŭzi inundon / akvejojn'."
-   }
-  ],
-  "note": "No affix misuse; two accusative/case constructions are off and one awkward water phrasing."
+  "raw": "{\"errors\": [{\"token\": \"fulmotondroj\", \"quote\": \"proksime de la haveno\", \"type\": \"word_choice\", \"why\": \"fervoraj tondroj estas la ĝusta esprimo por 'thunderstorms'\"}, {\"token\": \"akvon\", \"quote\": \"kiuj povas kaŭzi akvon sur malaltaj stratoj\", \"type\": \"word_choice\", \"why\": \"kaŭzi inundon estas la ĝusta esprimo por 'cause flooding'\"}, {\"token\": \"pluveto\", \"quote\": \"matene malpeza pluveto, poste fortaj pluvoj\", \"type\": \"word_choice\", \"why\": \"pluveto (light rain) kaj pluvoj (heavy rain) estas akcepteb",
+  "parse_error": true
  }
 }

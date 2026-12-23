@@ -1,47 +1,29 @@
 {
  "file_id": "gemini_p1",
  "arm": "gemini",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
-    "token": "Marta",
-    "quote": "kaj Marta — li estis nomita Marteno, ja",
-    "type": "grammar",
-    "why": "Name inconsistency: the character is male and later called Marteno; 'Marta' is the feminine form and contradicts the rest of the text"
+    "token": "he",
+    "quote": "Marta — he estis nomita Marteno",
+    "type": "foreign",
+    "why": "Pronoun 'he' is English; should be 'li' (Esperanto)."
    },
    {
-    "token": "Odoris",
-    "quote": "kie la stratoj Odoris je salo",
-    "type": "grammar",
-    "why": "Wrong capitalization: verb mid-sentence should be lowercase 'odoris'"
-   },
-   {
-    "token": "Senviva",
-    "quote": "Senviva, li eliris el la stacidomo",
-    "type": "grammar",
-    "why": "Misplaced modifier: 'lifeless' logically describes the town ('senviva urbeto'), not the living man who walks out"
-   },
-   {
-    "token": "Avelino vizaĝo",
-    "quote": "La mastrino, Avelino vizaĝo kaj bonkora voĉo, donis",
-    "type": "grammar",
-    "why": "Dangling descriptive phrase lacking 'kun' (or a finite verb); and 'Avelino' is not a plausible Esperanto adjective — if 'hazel' is intended it should be 'avelkolora', if 'kind/lovely' then 'aminda'"
-   },
-   {
-    "token": "luzerno",
-    "quote": "kies luzerno brulis flave supre de la enirejo",
+    "token": "tuj",
+    "quote": "Li ne povis dormi tuj",
     "type": "word_choice",
-    "why": "False friend: 'luzerno' means the plant alfalfa/lucerne; a lamp/lantern is 'lanterno'"
+    "why": "Dictionary status uncertain; 'tuje' (adverb) is more standard for 'immediately'."
    },
    {
-    "token": "de vojaĝo",
-    "quote": "la plej memorindaj partoj de vojaĝo",
-    "type": "grammar",
-    "why": "Missing article: the specific journey referred to in context requires 'de la vojaĝo'"
+    "token": "Avelina vizaĝo",
+    "quote": "Mastrino, Avelino vizaĝo",
+    "type": "affix_misuse",
+    "why": "'Avelino vizaĝo' suggests masculine suffix '-a' for a female innkeeper; should be 'Avelina' if intended as a name, or use 'gastejestroino' for 'female innkeeper'."
    }
   ],
-  "note": "Mostly fluent text with several injected errors: name inconsistency, a false friend (luzerno/lanterno), one misplaced modifier and two article/phrase-level slips"
+  "note": "3 issues: 1 English pronoun, 1 questionable adverb, 1 potential gender affix misuse."
  }
 }

@@ -1,0 +1,23 @@
+{
+ "file_id": "glm_p12",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "biciklovon",
+    "quote": "malfermis novan biciklovon",
+    "type": "grammar",
+    "why": "The compound accusative drops the -oj- of vojo; correct form is 'biciklovojon' (as the title correctly has BICIKLOVOJON)."
+   },
+   {
+    "token": "Marta Kelon",
+    "quote": "Urbestro Marta Kelon deklaris",
+    "type": "grammar",
+    "why": "Subject of the clause must be nominative: 'Marta Kelo', not accusative 'Kelon'."
+   }
+  ],
+  "note": "Otherwise clean: regular compounds (biciklovojo, urbocentro, vendredvespere, festokoncerto), igi-construction and all affix usage are correct; the two issues are a compound typo and a case error on the name."
+ }
+}

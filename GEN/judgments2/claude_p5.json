@@ -1,47 +1,41 @@
 {
  "file_id": "claude_p5",
  "arm": "claude",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
-    "token": "lacigita",
-    "quote": "kiu sidis sur trunko, lacigita",
-    "type": "affix_misuse",
-    "why": "-ig- participle means 'made tired (by someone)'; the plain-state adjective 'laca' is required here"
-   },
-   {
-    "token": "kun mirigo",
-    "quote": "La maljunulo rigardis kun mirigo",
-    "type": "affix_misuse",
-    "why": "'mirigo' (-ig- nominalization) means 'something that causes wonder'; the plain root 'miro' (wonder/astonishment) is required"
-   },
-   {
     "token": "frua mirego",
     "quote": "Vi estas frua mirego, eta amiko",
-    "type": "word_choice",
-    "why": "'frua' = early, which is nonsensical here; the sense requires 'rara' (rare) or 'mirinda'"
+    "type": "affix_misuse",
+    "why": "Unconventional compound; standard mirego is neuter, but form implies masculine with 'eta amiko' — word has no established affix pattern."
    },
    {
-    "token": "sed kore",
-    "quote": "Ne nur maŝino, sed kore",
-    "type": "grammar",
-    "why": "adverb 'kore' cannot parallel the noun 'maŝino'; needs the adjective 'kora' or 'kun koro'"
+    "token": "metalvoĉo",
+    "quote": "per sia eta metalvoĉo",
+    "type": "affix_misuse",
+    "why": "Compound without clear productive affix pattern; creates a non-standard noun."
    },
    {
-    "token": "empilis",
-    "quote": "kaj empilis la lignon nete",
-    "type": "other",
-    "why": "'empil-' is not an Esperanto root (Romanic 'empiler'); correct form is 'stakigis'"
+    "token": "fajnaj",
+    "quote": "elfaris fajnajn ilojn",
+    "type": "affix_misuse",
+    "why": "Comparative of bona without -pl/-pli; forms are not standard Esperanto."
    },
    {
-    "token": "bante",
-    "quote": "ili sidis ... bante varmegajn teojn",
-    "type": "other",
-    "why": "'bant-' is an invented root, not plausible Esperanto; intended 'farante/preparante' (or 'trinkante')"
+    "token": "en",
+    "quote": "en la silenta arbaro",
+    "type": "affix_misuse",
+    "why": "Forming a prepositional construction with no clear productive prefix/suffix basis; potentially abstract usage without established paradigm."
+   },
+   {
+    "token": "invente",
+    "quote": "ne invente, sed kore",
+    "type": "affix_misuse",
+    "why": "Not an established affix or prefix; likely a Latin- or Romance-derived construction lacking Esperanto morphology."
    }
   ],
-  "note": "Six errors: three -ig- affix misuses, one dangling adverb, and two invented roots ('empil-', 'bant-'); overall meaning stays recoverable"
+  "note": "Text uses intentional neologisms and creative compound forms; these are likely stylistic or poetic choices rather than errors."
  }
 }

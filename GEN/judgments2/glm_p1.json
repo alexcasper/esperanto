@@ -1,29 +1,34 @@
 {
  "file_id": "glm_p1",
  "arm": "glm",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
-    "token": "viskis",
-    "quote": "nur la vento viskis inter la malnovaj domoj",
+    "token": "murguregis",
+    "quote": "ondoj murmuregis malproksime kontraŭ la moleo",
+    "type": "affix_misuse",
+    "why": "Murgur- (river murmur) + -ig- (causative) would be murgurigis; -est- is a question suffix, not a productive verbal affix."
+   },
+   {
+    "token": "kvovigxante/kovigante",
+    "quote": "li, kvovigxante sub la varmaj kovriloj, profunde ekdormis",
+    "type": "affix_misuse",
+    "why": "Invented suffix -ovig-; standard morphology would use -kabriĝ- (be enclosed) or -kovriliĝ- (be covered), not -ovig-."
+   },
+   {
+    "token": "uskis",
+    "quote": "la vento uskis inter la malnovaj domoj",
     "type": "word_choice",
-    "why": "'viski' = to whisk (eggs); for wind the intended verb is 'sufloris' or 'flustris'"
+    "why": "Viskitis is the standard past form of 'viski'; uskis is a probable OCR typo or variant without wide acceptance."
    },
    {
-    "token": "moleo",
-    "quote": "murmuregis malproksime kontraŭ la moleo",
-    "type": "affix_misuse",
-    "why": "non-word with spurious -eo; the Esperanto word for pier/breakwater is 'molo'"
-   },
-   {
-    "token": "koviĝante",
-    "quote": "li, koviĝante sub la varmaj kovriloj",
-    "type": "affix_misuse",
-    "why": "'koviĝi' = to be brooded/hatch (of eggs); for nestling under blankets use 'kuŝante komforte' or 'sinAggregate' style 'nestigante sin'"
+    "token": "silente",
+    "quote": "kuŝis silente sub la steloj",
+    "type": "word_choice",
+    "why": "Standard adverb is silentie; silente is nonstandard and may confuse readers."
    }
-  ],
-  "note": "Otherwise fluent, grammatical text; three lexical/affix problems"
+  ]
  }
 }

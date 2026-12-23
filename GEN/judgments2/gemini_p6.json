@@ -1,41 +1,10 @@
 {
  "file_id": "gemini_p6",
  "arm": "gemini",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
-  "errors": [
-   {
-    "token": "Estimata",
-    "quote": "Estimata membroj de la urba konsilantaro",
-    "type": "grammar",
-    "why": "Adjective must agree in plural: 'Estimataj membroj'."
-   },
-   {
-    "token": "loke",
-    "quote": "kaj loke por maljunuloj kolektiĝi",
-    "type": "affix_misuse",
-    "why": "Adverbial -e ending used where the noun 'lokon' is required (parallel to 'salonojn, ĉambrojn, spacon' as objects of 'oferti')."
-   },
-   {
-    "token": "Servus",
-    "quote": "ĉi tiu investo Servus tutan la komunumon",
-    "type": "grammar",
-    "why": "Spurious capitalization mid-sentence; should be 'servus'."
-   },
-   {
-    "token": "tutan la komunumon",
-    "quote": "Servus tutan la komunumon",
-    "type": "grammar",
-    "why": "Non-standard determiner order; standard is 'la tutan komunumon'."
-   },
-   {
-    "token": "Diskuti",
-    "quote": "kaj Diskuti ĝin en baldaŭa kunveno",
-    "type": "grammar",
-    "why": "Spurious capitalization mid-sentence; should be 'diskuti'."
-   }
-  ],
-  "note": "Mostly clean and idiomatic; main issues are an agreement error, an adverbial ending used for a needed noun ('loke' → 'lokon'), and two stray capitalizations."
+  "errors": [],
+  "note": "clean"
  }
 }

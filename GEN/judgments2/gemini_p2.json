@@ -1,47 +1,17 @@
 {
  "file_id": "gemini_p2",
  "arm": "gemini",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
-    "token": "miksaĵas",
-    "quote": "zorge miksaĵas la farunon",
+    "token": "plej bazan",
+    "quote": "la plej bazan ingrediencojn",
     "type": "affix_misuse",
-    "why": "'miksaĵo' is a noun (a mixture); the verb here must be plain 'miksas' — the -aĵo affix does not form verbs"
-   },
-   {
-    "token": "gluaĵon / gluaĵo",
-    "quote": "formante gluaĵon ... Poste la gluaĵo ripozas",
-    "type": "affix_misuse",
-    "why": "'gluaĵo' means glue (glui+-aĵo); the intended word for dough is 'pasto' — -aĵo derived from 'glui' changes the meaning (occurs twice)"
-   },
-   {
-    "token": "glutengridon",
-    "quote": "por evoluigi la elastan glutengridon",
-    "type": "foreign",
-    "why": "'grido' is not an Esperanto root (English 'grid'); the intended word is 'reto' — 'glutenreto'"
-   },
-   {
-    "token": "la plej bazan ingrediencojn",
-    "quote": "la plej bazan ingrediencojn de bona pano",
-    "type": "grammar",
-    "why": "adjective must agree in number with plural noun: 'la plej bazajn ingrediencojn'"
-   },
-   {
-    "token": "intenseca",
-    "quote": "kie la intenseca varmo",
-    "type": "affix_misuse",
-    "why": "'intenseca' (intens+ec+a) is a malformed derivation meaning roughly 'tending to intensity'; the plain adjective 'intensa' is required"
-   },
-   {
-    "token": "delica",
-    "quote": "kaj delican aromon",
-    "type": "foreign",
-    "why": "'delica' is not a plausible Esperanto root (Romance/English form); the standard word is 'delikata'"
+    "why": "Superlative should take bare stem (plej basa), not the accusative vowel (bazan). Using bazan incorrectly inflects the superlative with an accusative ending instead of the bare stem."
    }
   ],
-  "note": "Core affix uses (fariĝi, komenciĝas, muelejoj, leviĝi, rapidigas, malvarmiĝas) are correct; main problems are -aĵo used as a verb/for 'dough', one non-Esperanto root (grido, delica), and one agreement error"
+  "note": "Otherwise clean: correct affixes (produkti, evoluigi, knedita, fariĝi, malvarmiĝas), correct accusatives (ingrediencojn, bobelojn, glutengridon, fermentadon, aromon), correct prepositional case (dum, antaŭ ol, per, al), and plausible compounds (glutengrido, orbruna)."
  }
 }

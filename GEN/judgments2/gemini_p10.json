@@ -1,8 +1,8 @@
 {
  "file_id": "gemini_p10",
  "arm": "gemini",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [],
   "note": "clean"

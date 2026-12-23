@@ -1,0 +1,29 @@
+{
+ "file_id": "glm_p1",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "viskis",
+    "quote": "nur la vento viskis inter la malnovaj domoj",
+    "type": "word_choice",
+    "why": "'viski' = to whisk (eggs); for wind the intended verb is 'sufloris' or 'flustris'"
+   },
+   {
+    "token": "moleo",
+    "quote": "murmuregis malproksime kontraŭ la moleo",
+    "type": "affix_misuse",
+    "why": "non-word with spurious -eo; the Esperanto word for pier/breakwater is 'molo'"
+   },
+   {
+    "token": "koviĝante",
+    "quote": "li, koviĝante sub la varmaj kovriloj",
+    "type": "affix_misuse",
+    "why": "'koviĝi' = to be brooded/hatch (of eggs); for nestling under blankets use 'kuŝante komforte' or 'sinAggregate' style 'nestigante sin'"
+   }
+  ],
+  "note": "Otherwise fluent, grammatical text; three lexical/affix problems"
+ }
+}

@@ -1,23 +1,29 @@
 {
  "file_id": "gemini_p9",
  "arm": "gemini",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
-    "token": "en la teron",
-    "quote": "semo estas plantita en la teron",
+    "token": "kvankon",
+    "quote": "kvankon ventoj",
     "type": "grammar",
-    "why": "akuzativo post stat-lokaj prepozicioj; devas esti 'en la tero' ĉar temas pri stato, ne movo"
+    "why": "Typo; should be kvankam (although)."
    },
    {
-    "token": "sunteriĝanta",
+    "token": "akvumata",
     "quote": "akvumata de la surteriĝanta pluvo",
-    "type": "affix_misuse",
-    "why": "surteriĝi signifas 'suriĝi teron' (alteriĝi, eltreniĝi el ŝipo); por falanta pluvo necessus 'falanta' aŭ simple 'pluvanta'"
+    "type": "word_choice",
+    "why": "Unusual form; akvumi typically used as a transitive verb (akvumi la grundon), not with passive -ata. More natural would be akvumita or irigaciata."
+   },
+   {
+    "token": "patrinaj brakoj",
+    "quote": "tero de la patrinaj brakoj",
+    "type": "word_choice",
+    "why": "Poetic/literal translation; brasoj de la patrino is more standard."
    }
   ],
-  "note": "Ĝenerale bona teksto; nur unu gramatika eraro kaj unu afiksa misuzo; la metaforo 'patrinaj brakoj' kaj la regulaj vortoj (radiketo, disetendiĝas, preterpasantoj) estas akcepteblaj."
+  "note": "Otherwise natural Esperanto with transparent compounds and correct grammar."
  }
 }

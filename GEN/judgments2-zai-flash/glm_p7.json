@@ -1,0 +1,47 @@
+{
+ "file_id": "glm_p7",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "kreigas",
+    "quote": "kio kreigas pintojn matene kaj vespere",
+    "type": "affix_misuse",
+    "why": "-igi added redundantly to krei; plain 'krei' (or 'kaŭzi') is required, 'kreigi' is a non-word"
+   },
+   {
+    "token": "plian homojn",
+    "quote": "instigas plian homojn elekti busojn",
+    "type": "grammar",
+    "why": "adjective lacks plural-accusative agreement; should be 'pliajn homojn' (or 'aliajn homojn')"
+   },
+   {
+    "token": "laplejplenaj",
+    "quote": "precipe en laplejplenaj horoj kaj direktoj",
+    "type": "other",
+    "why": "fused non-word, missing spaces; intended 'la plej plenaj horoj'"
+   },
+   {
+    "token": "mal PLI DOTI",
+    "quote": "mal PLI DOTI flekseblajn labortempojn",
+    "type": "foreign",
+    "why": "garbled untranslated fragment with spaced 'MAL'; intended verb (e.g. 'enkonduki/subteni') is unrecoverable"
+   },
+   {
+    "token": "decourage",
+    "quote": "kaj decourage uzadon de aŭtoj",
+    "type": "foreign",
+    "why": "untranslated English verb; should be 'malinstigi' or 'malkuraĝigi'"
+   },
+   {
+    "token": "disvastigi la postulon",
+    "quote": "Due, disvastigi la postulon",
+    "type": "word_choice",
+    "why": "disvastigi = disseminate/spread (news); distributing demand over time calls for 'distribui la postulon'"
+   }
+  ],
+  "note": "Fluent overall, but two garbled untranslated fragments and one -igi over-derivation; mostly affix and fragment errors, not base grammar"
+ }
+}

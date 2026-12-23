@@ -1,10 +1,10 @@
 {
  "file_id": "gemini_p3",
  "arm": "gemini",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [],
-  "note": "clean - afiksoj (pretigi, koncentrigxi, revizii, kunigi, limdato, vendotabelo, kontada) cxiuj gxustaj; neniu gramatika aux leksika eraro trovita"
+  "note": "clean"
  }
 }

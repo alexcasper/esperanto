@@ -1,0 +1,29 @@
+{
+ "file_id": "glm_p10",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "ĝisiris",
+    "quote": "Kiam li ĝisiris ĝin",
+    "type": "affix_misuse",
+    "why": "ĝisiri = 'iri ĝis (iu loko)' (walk up to); for hauling in a net the plain/retroform verb is needed, e.g. 'retiris ĝin' or 'elĉerpis ĝin' — affix changes the meaning to nonsense"
+   },
+   {
+    "token": "skvomoj",
+    "quote": "kies skvomoj brilis",
+    "type": "other",
+    "why": "invented root; the Esperanto word for fish scales is 'skvamo' (skvamoj)"
+   },
+   {
+    "token": "ne sin luktis",
+    "quote": "la fiŝo ne sin luktis",
+    "type": "grammar",
+    "why": "lukti is intransitive and takes no reflexive object; correct is 'ne batalis' or 'ne sin defendis'"
+   }
+  ],
+  "note": "Otherwise coherent and correct; three real errors, one invented root, no foreign fragments."
+ }
+}

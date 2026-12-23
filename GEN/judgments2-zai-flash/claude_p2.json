@@ -1,0 +1,47 @@
+{
+ "file_id": "claude_p2",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "miksiĝas",
+    "quote": "la bakisto miksiĝas farunon kun akvo",
+    "type": "affix_misuse",
+    "why": "-iĝi makes it intransitive, yet it takes a direct object farunon; must be 'miksas'"
+   },
+   {
+    "token": "ingrediencon",
+    "quote": "la ĉefan ingrediencon de pano",
+    "type": "word_choice",
+    "why": "standard Esperanto form is 'ingrediento'; 'ingredienco' is a nonstandard borrowing"
+   },
+   {
+    "token": "gluon",
+    "quote": "evoluigas la gluon",
+    "type": "word_choice",
+    "why": "'gluo' means glue; the protein in bread is 'gluteno'"
+   },
+   {
+    "token": "elasta strukturon",
+    "quote": "sian elasta strukturon",
+    "type": "grammar",
+    "why": "adjective must agree with the accusative noun: 'elastan strukturon'"
+   },
+   {
+    "token": "brunigharĝas",
+    "quote": "la krusto brunigharĝas",
+    "type": "other",
+    "why": "non-word, garbled form; should be 'bruniĝas'"
+   },
+   {
+    "token": "prena",
+    "quote": "prena por esti manĝita",
+    "type": "other",
+    "why": "non-word; intended 'preta' (ready)"
+   }
+  ],
+  "note": "Overall fluent with correct -ejo/-iĝ usage, but one clear affix misuse, one agreement error, two wrong/non-words, and a garbled token."
+ }
+}

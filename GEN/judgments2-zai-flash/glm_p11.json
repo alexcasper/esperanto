@@ -1,0 +1,29 @@
+{
+ "file_id": "glm_p11",
+ "arm": "glm",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "eblas manki kulturajn eblecojn",
+    "quote": "Tamen eblas manki kulturajn eblecojn",
+    "type": "word_choice",
+    "why": "'manki' is intransitive ('esti mankanta'); for 'to lack' use 'kulturaj eblecoj povas manki' or 'eblas senti mankon de kulturaj eblecoj'"
+   },
+   {
+    "token": "bona hospitalo",
+    "quote": "manki kulturajn eblecojn, bona hospitalo aŭ diversajn laborpostenojn",
+    "type": "grammar",
+    "why": "missing accusative -n: parallel objects require 'bonan hospitalon'"
+   },
+   {
+    "token": "unuj al aliaj",
+    "quote": "restas fremdaj unuj al aliaj",
+    "type": "grammar",
+    "why": "correlative pair stays singular: 'unu la alian' / 'unu al alia' or simply 'inter si'"
+   }
+  ],
+  "note": "No affix misuse or invented roots; compounds (laborpostenoj, laborejoj, hastado) are regular. Three grammar/usage errors."
+ }
+}

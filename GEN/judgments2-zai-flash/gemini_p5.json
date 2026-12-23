@@ -1,0 +1,41 @@
+{
+ "file_id": "gemini_p5",
+ "arm": "gemini",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "crakadis",
+    "quote": "metalaj piedoj crakadis sur la falfoliitaj folioj",
+    "type": "foreign",
+    "why": "English spelling 'crak(ed)'; Esperanto root is 'krak-' → krakadis"
+   },
+   {
+    "token": "falfoliitaj folioj",
+    "quote": "crakadis sur la falfoliitaj folioj",
+    "type": "affix_misuse",
+    "why": "-it- passive participle yields 'defoliated'; intended 'fallen leaves' = falintaj folioj"
+   },
+   {
+    "token": "trenante sian tondrosentan voĉon",
+    "quote": "trenante sian tondrosentan voĉon",
+    "type": "word_choice",
+    "why": "'treni' (drag/pull) doesn't fit a voice; intended 'trailing' → lasante/Prenante? better 'mallevante' or rephrase"
+   },
+   {
+    "token": "tondrosentan",
+    "quote": "trenante sian tondrosentan voĉon",
+    "type": "affix_misuse",
+    "why": "-sent- means 'feel/perceive'; intended thunder-like → tondrorecan / tondrantan / tondroplenan"
+   },
+   {
+    "token": "unubranĉon",
+    "quote": "li ne hakis eĉ unubranĉon",
+    "type": "grammar",
+    "why": "numeral and noun are separate words: 'eĉ unu branĉon'; 'unubranĉon' is a non-word"
+   }
+  ],
+  "note": "Mostly fluent text; main issues are the foreign 'crakadis', the -it-/-int- participle slip, a strained voice metaphor, and the fused numeral compound."
+ }
+}

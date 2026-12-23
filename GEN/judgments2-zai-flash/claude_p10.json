@@ -1,0 +1,71 @@
+{
+ "file_id": "claude_p10",
+ "arm": "claude",
+ "judge_provider": "zai",
+ "judge_model": "glm-5.3-flash",
+ "result": {
+  "errors": [
+   {
+    "token": "bretajn domojn",
+    "quote": "kie la matena nebulo kisis la bretajn domojn",
+    "type": "word_choice",
+    "why": "'breto' = shelf; 'bretaj domoj' is nonsensical — almost certainly intended 'brunajn' (brown)."
+   },
+   {
+    "token": "maljunula",
+    "quote": "vivis maljunula fiŝkaptisto",
+    "type": "affix_misuse",
+    "why": "-ul makes the noun 'maljunulo'; as an attributive adjective before a person the plain root 'maljuna' is required."
+   },
+   {
+    "token": "la blankan bruiĝon de la ondoj",
+    "quote": "li remis sian malnovan boaton en la blankan bruiĝon de la ondoj",
+    "type": "affix_misuse",
+    "why": "'bruiĝi' = become noisy; nominalized 'bruiĝo' (a 'noisening') makes no sense — plain 'bruo' or 'la ŝaŭmon' was required."
+   },
+   {
+    "token": "skvomoj",
+    "quote": "ĝiaj skvomoj brilis kiel steloj",
+    "type": "other",
+    "why": "Misspelled/invented root; the Esperanto word for (fish) scale is 'skvamo' → 'skvamoj'."
+   },
+   {
+    "token": "sed kora plena de pacienco",
+    "quote": "Li estis malriĉa, sed kora plena de pacienco",
+    "type": "grammar",
+    "why": "Ungrammatical juxtaposition of two adjectives; intended 'korplena de pacienco' or 'kora kaj plena de pacienco'."
+   },
+   {
+    "token": "ĝiaj voĉeto",
+    "quote": "ĝiaj voĉeto diris",
+    "type": "grammar",
+    "why": "Number disagreement: either 'ĝia voĉeto' (singular) or 'ĝiaj voĉetoj' (plural)."
+   },
+   {
+    "token": "lia hoko",
+    "quote": "lia hoko tiris supren fiŝon mirindan",
+    "type": "grammar",
+    "why": "Possessive referring to the clause subject's own property must be 'sia hoko' (Jomar's hook), not 'lia'."
+   },
+   {
+    "token": "Liaj manoja",
+    "quote": "Liaj manoja tremis ĉirkaŭ la ekbrilego",
+    "type": "grammar",
+    "why": "Wrong plural form: 'manoj', not 'manoja' (plural in -oj only, never -oja)."
+   },
+   {
+    "token": "la ekbrilego",
+    "quote": "tremis ĉirkaŭ la ekbrilego",
+    "type": "word_choice",
+    "why": "'ekbrilego' (a huge flash) has no sensible referent; the hands presumably gripped the glinting fish — 'la ekbrilan fiŝon' or 'la fiŝon' required."
+   },
+   {
+    "token": "priskribis voĉon",
+    "quote": "lia koro priskribis voĉon de malfacila elekto",
+    "type": "word_choice",
+    "why": "A heart cannot 'describe a voice'; intended something like 'voĉis malfacilan elekton' or 'eble rakontis pri malfacila elekto'."
+   }
+  ],
+  "note": "Grammar slips dominate (plural/number agreement, sia/lia); two suspicious -ul/-iĝ nominalizations and several semantic mismatches suggest machine translation artifacts."
+ }
+}

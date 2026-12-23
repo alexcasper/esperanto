@@ -1,29 +1,23 @@
 {
  "file_id": "claude_p9",
  "arm": "claude",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
-    "token": "estas malfermataj",
-    "quote": "la unuaj folioj estas malfermataj al la sunlumo",
+    "token": "metiĝas",
+    "quote": "La semo estas metiĝas en la teron fare de vento aŭ birdoj",
     "type": "affix_misuse",
-    "why": "the leaves open by themselves; an agentless -ata passive wrongly implies an external opener — needs 'malfermiĝas'"
+    "why": "Wrong suffix: meti- + ĝiĝas (reflexive/passive) is not a standard verb; should be ĝi estas metata (passive with -ata) or ĝi estas metiĝanta (becoming)."
    },
    {
-    "token": "estas formataj",
-    "quote": "profundaj radikaj sistemoj estas formataj sub la tero",
+    "token": "malsekiĝas",
+    "quote": "Post pluvo, ĝi estas malsekiĝas kaj komencas ŝveli",
     "type": "affix_misuse",
-    "why": "no external agent forms the root system; inchoative 'formiĝas' is required"
-   },
-   {
-    "token": "estas konvertita",
-    "quote": "la delikata plantido estas konvertita en fortan arbon",
-    "type": "affix_misuse",
-    "why": "agentless change of state; should be 'konvertiĝas' or simply 'fariĝas'"
+    "why": "Wrong affix combination: mal- + sekaj + ig + ĝi = malsekiĝas (miscomposed); correct forms are malsekiĝas (becomes wet) or estas malsekiĝata (passive with -ata)."
    }
   ],
-  "note": "fluent overall; recurring pattern of agentless passive -ata/-ita forms where the inchoative -iĝi form is required"
+  "note": "Two affix misuse errors; text otherwise grammatically correct and uses standard Esperanto vocabulary."
  }
 }

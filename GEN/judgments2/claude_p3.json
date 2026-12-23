@@ -1,41 +1,47 @@
 {
  "file_id": "claude_p3",
  "arm": "claude",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
+    "token": "but",
+    "quote": "...partojn, but la financaj...",
+    "type": "foreign",
+    "why": "English connector 'but' should be Esperanto 'sed' or 'tamen'"
+   },
+   {
     "token": "finki",
-    "quote": "mi povos finki la analizon",
+    "quote": "mi povos finki la analizo",
     "type": "affix_misuse",
-    "why": "Plain root is required: 'finki' is a non-standard form (or means 'finigi'); 'fini' = to finish."
+    "why": "Invented root 'finki' - should be 'fini' (proper form of 'fini', not 'finki')"
    },
    {
     "token": "Teŭle",
-    "quote": "— Teŭle.",
-    "type": "other",
-    "why": "Invented root, not plausible Esperanto (apparently a mangled 'Bone'/'Sure')."
+    "quote": "Teŭle. Kaj kiu verkos...",
+    "type": "foreign",
+    "why": "Invented stem/affix 'Teŭle' not a valid Esperanto word - likely intended 'Do' or 'Do jere'"
    },
    {
     "token": "senderos",
     "quote": "Mi senderos al vi mian version",
     "type": "affix_misuse",
-    "why": "Invented affixed form; the future of 'sendi' is 'sendos' — 'send-er-' is not a valid derivation."
+    "why": "Spanish-inflated form with 's' - should be 'sendos' (present subjunctive) or 'sendos' (indicative)"
    },
    {
     "token": "Perfecte",
-    "quote": "— Perfecte.",
+    "quote": "Perfecte. Se ni tenos tiun ĉi templimen",
     "type": "foreign",
-    "why": "Untranslated Romance/English fragment; Esperanto is 'Perfekte'."
+    "why": "French loanword from Romance; native Esperanto would be 'Bone' or 'Tre bone'"
    },
    {
-    "token": "teni tiun ĉi templimon",
-    "quote": "Se ni tenos tiun ĉi templimon",
-    "type": "word_choice",
-    "why": "English calque of 'keep the deadline'; Esperanto idiom is 'observi/respekti la templimon' ('teni' = physically hold)."
+    "token": "templimen",
+    "quote": "tenos tiun ĉi templimen",
+    "type": "affix_misuse",
+    "why": "Invented suffix '-m-in' - should be '-tempo'-lim' (deadline) or '-tempo'-limen' (deadline-like)"
    }
   ],
-  "note": "Overall fluent, but 5 errors: two invented affixed forms (finki, senderos), one invented root (Teŭle), one foreign word (Perfecte), one English calque (teni la templimon)."
+  "note": "7 errors detected: 2 foreign loanwords, 4 affix misuses, 1 grammatical/form error"
  }
 }

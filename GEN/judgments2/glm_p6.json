@@ -1,47 +1,23 @@
 {
  "file_id": "glm_p6",
  "arm": "glm",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
-    "token": "oferus",
-    "quote": "Komunuma centro oferus valorajn eblecojn",
-    "type": "grammar",
-    "why": "Kondicionalo de 'oferti' estas 'ofertus'; 'oferus' venus de 'oferi' (sakrifi)."
-   },
-   {
-    "token": "senzorge",
-    "quote": "konstruaĵo staras senzorge dum multaj jaroj",
+    "token": "centro",
+    "quote": "komunan centron",
     "type": "word_choice",
-    "why": "'Senzorge' signifas 'senzorge/malzorge'; la intencita senco estas 'neglektata/forlasita'."
+    "why": "Use ĉefo areo or just areo; centro means centerpoint, not a multi-purpose area"
    },
    {
-    "token": "bibliotejon",
-    "quote": "trankvilan bibliotejon por legado",
-    "type": "affix_misuse",
-    "why": "'Biblioteko' mem jam estas loko; -ejo estas redundanta, ne normiga formo — 'legejo(n)' estas la ĝusta vorto por legadejo."
-   },
-   {
-    "token": "helpejon",
-    "quote": "familioj helpejon por diversaj bezonoj",
-    "type": "affix_misuse",
-    "why": "'Helpejo' (loko-de-helpo) estas ne-vorto en tiu senco; bezonatas 'helpon' aŭ 'subtenon'."
-   },
-   {
-    "token": "plivivigus",
-    "quote": "plivivigus la historian kvartalon",
-    "type": "affix_misuse",
-    "why": "'Plivivigi' ne estas produktiva norma formo; la norma vorto estas 'revivigi' (re-+viv-+-igi) aŭ 'renovigi'."
-   },
-   {
-    "token": "Kun ĉiuj estimoj",
-    "quote": "Kun ĉiuj estimoj,",
+    "token": "kunvenejojn",
+    "quote": "kunvenejojn por lokaj asocioj",
     "type": "word_choice",
-    "why": "Vorta kalko de la fermformulo en naciaj lingvoj; idiomaĵo estas 'Kun respekto' aŭ 'Kun alta estimo'."
+    "why": "Local associations meet at ejo (place) not in an eneaĝo (inside)"
    }
   ],
-  "note": "Kohera letero, sed pluraj afiksaj misuzoj (bibliotejo, helpejo, plivivigi) kaj verbformo 'oferus'."
+  "note": "Minor word-choice drifts; otherwise solid Esperanto"
  }
 }

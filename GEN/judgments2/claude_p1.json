@@ -1,35 +1,10 @@
 {
  "file_id": "claude_p1",
  "arm": "claude",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
-  "errors": [
-   {
-    "token": "concilo",
-    "quote": "Sen concilo por la nokto",
-    "type": "foreign",
-    "why": "Untranslated Romance/interlingua fragment (Sp/It 'concilio'/ lodging); Esperanto would be 'tranoktejo' or 'logxejo' → 'Sen tranoktejo por la nokto'"
-   },
-   {
-    "token": "salozenta",
-    "quote": "la salozenta vento",
-    "type": "other",
-    "why": "Invented root 'zento' (from English 'scent'); regular Esperanto would be 'salodora' or 'saleca'"
-   },
-   {
-    "token": "luzo",
-    "quote": "Malnova luzo brilis super la pordo",
-    "type": "other",
-    "why": "Invented root 'luzo' (Romance 'luz/luce'); Esperanto is 'lum-' or 'lamp-' → 'Malnova lampo'"
-   },
-   {
-    "token": "platformo",
-    "quote": "sola sur la malplena platformo",
-    "type": "word_choice",
-    "why": "'platformo' means a raised structure/podium; the station platform is 'perono' in standard Esperanto"
-   }
-  ],
-  "note": "Three non-words/foreignisms ('concilo', 'zento', 'luzo') plus one word-choice issue; grammar and affix usage elsewhere (-igi/-iĝi in 'gajigema', 'rompiĝantaj', 'malproksimiĝi', 'rifuĝejo') are correct"
+  "raw": "⚠️ **Response Stopped — Repetition Detected**\n\nThe model fell into a repetition loop while writing this response, so the stream was stopped instead of running on. The partial response was discarded.\n\n→ Switch to a different model with `/model`\n→ Or resend your message (your conversation history is preserved)",
+  "parse_error": true
  }
 }

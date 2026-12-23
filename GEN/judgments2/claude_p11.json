@@ -1,23 +1,10 @@
 {
  "file_id": "claude_p11",
  "arm": "claude",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
-  "errors": [
-   {
-    "token": "konkordanas",
-    "quote": "najbaroj konkordanas kiel familio",
-    "type": "other",
-    "why": "Neologism; the root 'konkord-' does not exist in standard Esperanto — use 'akordas', 'interakordas' or 'harmonias'"
-   },
-   {
-    "token": "proponas",
-    "quote": "la vilaĝo ofte proponas malmultajn laborpostenojn",
-    "type": "word_choice",
-    "why": "'Proponi' means 'to propose/suggest'; for jobs available, 'ofertas' is the correct verb"
-   }
-  ],
-  "note": "Otherwise fluent and grammatical; no affix misuse found ('legomon', 'laborpostenojn', 'poluon', 'distraĵoj' are all correct forms)"
+  "raw": "⚠️ GitHub Copilot needs you to sign in again: run `hermes -p ops_esp auth add copilot`. Its login failed (No usable credentials found for provider 'copilot'. Set COPILOT_GITHUB_TOKEN, GH_TOKEN, GITHUB_TOKEN. Run `hermes auth add copilot` to sign in. Add it to profile 'ops_esp': run `hermes -p ops_esp config set COPILOT_GITHUB_TOKEN <your key>` (stored in ~/.hermes/profiles/ops_esp/.env).), so Hermes switched to the backup provider (zai), and the backup is rate-limiting requests. Re-authenticatin",
+  "parse_error": true
  }
 }

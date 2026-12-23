@@ -1,0 +1,33 @@
+{
+ "judges": [
+  "zai/glm-5.3",
+  "zai/glm-5.3-flash",
+  "copilot/claude-haiku-5.5"
+ ],
+ "n_texts": 36,
+ "per_arm": {
+  "claude": {
+   "j1_glm5.3": 4.17,
+   "j2_flash": 4.08,
+   "j3_haiku": 1.42,
+   "delta_j1_to_j3": -2.75
+  },
+  "gemini": {
+   "j1_glm5.3": 4.42,
+   "j2_flash": 3.58,
+   "j3_haiku": 1.75,
+   "delta_j1_to_j3": -2.67
+  },
+  "glm": {
+   "j1_glm5.3": 3.58,
+   "j2_flash": 4.58,
+   "j3_haiku": 2.42,
+   "delta_j1_to_j3": -1.16
+  }
+ },
+ "pearson": {
+  "j1_vs_j2": 0.735,
+  "j1_vs_j3": 0.057,
+  "j2_vs_j3": 0.27
+ }
+}

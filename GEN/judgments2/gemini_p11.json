@@ -1,23 +1,17 @@
 {
  "file_id": "gemini_p11",
  "arm": "gemini",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
     "token": "servo publikaj",
     "quote": "la servo publikaj malriĉaj",
-    "type": "grammar",
-    "why": "Number disagreement: singular 'servo' with plural adjectives; should be 'la publikaj servoj (estas malbonaj)' or 'la servo publika'."
-   },
-   {
-    "token": "solentecon",
-    "quote": "foje solentecon meze de amaso",
-    "type": "other",
-    "why": "Non-word/misspelling; the correct root is 'soleco' — 'foje solecon'."
+    "type": "affix_misuse",
+    "why": "Nombra nedeformo: 'publikaj' estas plurala adjektivo, 'servo' estas nombro-unu. Pluralo estas 'servoj publikaj' aŭ kun artikolo 'la publika servo'."
    }
   ],
-  "note": "Mostly clean; two clear faults — one agreement error and one invented word ('solenteco' for 'soleco')."
+  "note": ""
  }
 }

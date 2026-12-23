@@ -1,29 +1,29 @@
 {
  "file_id": "glm_p11",
  "arm": "glm",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
-    "token": "eblas manki kulturajn eblecojn",
-    "quote": "Tamen eblas manki kulturajn eblecojn",
-    "type": "word_choice",
-    "why": "'manki' is intransitive ('esti mankanta'); for 'to lack' use 'kulturaj eblecoj povas manki' or 'eblas senti mankon de kulturaj eblecoj'"
+    "token": "eblas manki",
+    "quote": "eblas manki kulturajn eblecojn",
+    "type": "affix_misuse",
+    "why": "The infinitive form after eblas is missing: it should be 'eblas manki (ĝi) al kulturaj eblecoj'."
    },
    {
-    "token": "bona hospitalo",
-    "quote": "manki kulturajn eblecojn, bona hospitalo aŭ diversajn laborpostenojn",
+    "token": "diversaj laborpostenojn",
+    "quote": "diversaj laborpostenojn",
     "type": "grammar",
-    "why": "missing accusative -n: parallel objects require 'bonan hospitalon'"
+    "why": "Case mismatch: diversaj is nominative, laborpostenojn is accusative. Should be diversajn laborpostenojn."
    },
    {
-    "token": "unuj al aliaj",
+    "token": "restas fremdaj unuj al aliaj",
     "quote": "restas fremdaj unuj al aliaj",
     "type": "grammar",
-    "why": "correlative pair stays singular: 'unu la alian' / 'unu al alia' or simply 'inter si'"
+    "why": "Incorrect phrasing: the correct form should be 'fremdaj al si' or 'unu al la aliaj'."
    }
   ],
-  "note": "No affix misuse or invented roots; compounds (laborpostenoj, laborejoj, hastado) are regular. Three grammar/usage errors."
+  "note": ""
  }
 }

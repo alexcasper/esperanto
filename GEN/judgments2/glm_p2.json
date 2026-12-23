@@ -1,35 +1,41 @@
 {
  "file_id": "glm_p2",
  "arm": "glm",
- "judge_provider": "zai",
- "judge_model": "glm-5.3-flash",
+ "judge_provider": "copilot",
+ "judge_model": "claude-haiku-5.5",
  "result": {
   "errors": [
    {
     "token": "absorbigante",
-    "quote": "absorbigante sunlumon kaj pluvon",
+    "quote": "absorbigante sunlumon",
     "type": "affix_misuse",
-    "why": "-igi makes it transitive ('causing to absorb'); the plant absorbs itself, so plain 'absorbante' is required"
+    "why": "absorbigante is the gerund of absorbigi (to make absorb), but the context requires the simple gerund absorbante (absorbing)."
    },
    {
-    "token": "miksitaj",
-    "quote": "La faruno estas miksitaj kun akvo",
+    "token": "riksolitas",
+    "quote": "fariĝas ora, oni rikoltas ĝin",
+    "type": "affix_misuse",
+    "why": "riksolitas is not a word; should be rikoltiŝtebla (harvestable) or a phrasing like 'riksolteno' (harvested crop)."
+   },
+   {
+    "token": "muelejo",
+    "quote": "iras al muelejo",
+    "type": "affix_misuse",
+    "why": "Should be muelejo (mill), not muzejo (museum). Misspelling of muelejo."
+   },
+   {
+    "token": "estas miksitaj",
+    "quote": "faruno estas miksitaj",
     "type": "grammar",
-    "why": "participle must agree with singular subject 'faruno': 'miksita'"
+    "why": "faruno is feminine singular, so the adjective/past participle should be miksitaj (feminine singular), not miksitaj (masculine plural)."
    },
    {
-    "token": "delikatan farunon",
-    "quote": "muelas ĝin en delikatan farunon",
-    "type": "word_choice",
-    "why": "'delikata' means delicate/fragile; for finely ground flour Esperanto uses 'fajna' or 'maldike muelita'"
-   },
-   {
-    "token": "gasajn bulojn",
+    "token": "gasajn",
     "quote": "produktas gasajn bulojn",
     "type": "word_choice",
-    "why": "'bulo' is a lump/ball (e.g. meatball); gas bubbles are 'vezikoj' — 'gasajn vezikojn'"
+    "why": "gasajn is not a valid form; likely a mistaken derivation (should be gasojn or gaskajn)."
    }
   ],
-  "note": "Mostly correct; one affix misuse, one agreement error, two word-choice issues; compounds like 'rikoltmaŝino' and 'varmego' are fine"
+  "note": "Multiple affix misuse and agreement errors across the text."
  }
 }
