@@ -51,19 +51,42 @@ numbers final. esp-kul closed.
 
 ---
 
-## Paper 1 — sketch (~600 chars)
+## Paper 1 — full abstract draft v1 (~2,700 chars)
 
-**Title (working):** How a Planned Language Adapts: Diachronic Register
-Variation in a 13M-Word Esperanto Corpus
+**Title:** How a Planned Language Adapts: Diachronic Register Variation in a
+Multi-Era Esperanto Corpus
 
-Esperanto's 140-year history is a natural experiment in language adaptation.
-We assemble a multi-source corpus spanning 1900s literary classics
-(Originala Verkaro, Vallienne), mid-century textbooks and translations, and
-contemporary Wikipedia/community text, and measure lexical innovation,
-affix productivity, and recognisable-vocabulary rates per era using a
-corpus-derived dictionary of 47.7k entries. Preliminary results show stable
-core grammar with strong register-driven lexical drift and rising
-compound/derivation density in web-era text. [Analysis in progress.]
+**Abstract (draft v1, 2026-12-17):**
+
+Esperanto's 140-year history is a natural experiment in language adaptation:
+a fully regular agglutinative grammar, a closed set of productive affixes,
+and a speech community whose written register shifted from literary prose to
+encyclopaedic and technical web text. We assemble a multi-era corpus —
+early-1900s literary and foundational classics (Zamenhof's Originala
+Verkaro, the Fundamento, Krestomatio, translated classics; 206k words) and
+contemporary Wikipedia-derived text (65k words) — and measure the
+derivational profile of each era per 10,000 words, using pattern-based
+counts of the core productivity devices (mal-, -ig-, -iĝ-, -ejo, -isto,
+-eco, -ulo) and long compounds. Three findings emerge. (1) Affix-usage
+profiles are register-sensitive, not stable: prefixal negation with mal- is
+2.5× more frequent in early literary text (150.0 vs 61.2 per 10k words),
+and inchoative -iĝ- derivations more than twice as frequent (72.7 vs
+33.7), while place-noun -ejo remains stable across eras (42.7 vs 46.5) —
+evidence that individual affixes drift independently rather than as a
+block. (2) Compensatory compounding: long compounds (≥14 characters) more
+than triple in web-era text (16.7 vs 53.1 per 10k words), suggesting that
+technical vocabulary expansion is realised predominantly through
+compounding rather than through the classical affix system, consistent with
+borrowing-averse community norms. (3) Agent nominalisation (-isto) declines
+(33.7 vs 20.1) as encyclopaedic register replaces biographical and
+narrative prose. We frame these measurements against the background of the
+language's design ideology — maximal regularity, a priori derivation — and
+argue that planned languages offer a uniquely controlled setting for
+studying derivational productivity change: no sound change, no irregular
+paradigm drift, so all observed variation is attributable to register and
+community dynamics. The corpus, era labels, and counting patterns are
+released for replication. [Analysis: initial pass complete; sample sizes
+and robustness checks to be extended before submission.]
 
 ---
 
