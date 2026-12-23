@@ -73,13 +73,17 @@ profiles are register-sensitive, not stable: prefixal negation with mal- is
 and inchoative -iĝ- derivations more than twice as frequent (72.7 vs
 33.7), while place-noun -ejo remains stable across eras (42.7 vs 46.5) —
 evidence that individual affixes drift independently rather than as a
-block. (2) Compensatory compounding: long compounds (≥14 characters) more
-than triple in web-era text (16.7 vs 53.1 per 10k words), suggesting that
-technical vocabulary expansion is realised predominantly through
-compounding rather than through the classical affix system, consistent with
-borrowing-averse community norms. (3) Agent nominalisation (-isto) declines
-(33.7 vs 20.1) as encyclopaedic register replaces biographical and
-narrative prose. We frame these measurements against the background of the
+block. (2) Compensatory compounding: long compounds (≥14 characters) nearly
+triple in web-era text (16.2 [95% CI 12.9–19.7] vs 46.4 [39.1–54.3] per 10k
+words), suggesting that technical vocabulary expansion is realised
+predominantly through compounding rather than through the classical affix
+system, consistent with borrowing-averse community norms. (3) Agent
+nominalisation (-isto) declines (33.7 vs 21.8) as encyclopaedic register
+replaces biographical and narrative prose, though this difference is only
+suggestive (marginally overlapping bootstrap intervals). Bootstrap
+resampling over files yields non-overlapping 95% intervals for the mal-,
+-iĝ-, and compound contrasts; results are unchanged when religious texts
+are excluded from the literary era. We frame these measurements against the background of the
 language's design ideology — maximal regularity, a priori derivation — and
 argue that planned languages offer a uniquely controlled setting for
 studying derivational productivity change: no sound change, no irregular
