@@ -30,19 +30,24 @@ plain verbs are required (helpigi, movigas, kreigas), over-derivations
 (gajigema), and voice/valence confusions (miksiĝas with a direct object).
 Notably, affix-misuse errors are morphologically well-formed and therefore
 invisible to the lexical scorer: morphological well-formedness and semantic
-correctness dissociate. (3) Cross-judge agreement between two judges of the
-same model family is high (Pearson r = 0.80 on per-text error counts) but
-rank order is judge-sensitive: the arm related to the stronger judge
-improves its rank by two positions, and we report rankings under a
-judge-identity sensitivity analysis. We conclude that for morphologically
-productive languages, corpus-built lexicons reliably certify surface
-fluency but the discriminative evaluation target shifts to the semantics of
-productive derivation, for which lexicon-based scores alone are
-insufficient; we release prompts, generations, judgments, dictionary, and
-scorer for replication.
+correctness dissociate. (3) Because LLM-judged error rates are themselves
+uncertain, we run three independent judge models spanning two vendors
+(GLM-5.3, GLM-5.3-flash, Claude-haiku-3.5). The two same-family judges agree
+moderately (Pearson r = 0.74) and disagree on the winner; the
+vendor-independent judge flags ~60% fewer errors and its per-text agreement
+with either GLM judge is near zero (r ≤ 0.27). Rank order is judge-identity
+dependent: the arm sharing a vendor with the strongest judge ranks first
+under it but last under both independent judges, indicating vendor-linked
+judge bias; no absolute error rate is stable across judges. We conclude
+that for morphologically productive languages, corpus-built lexicons
+reliably certify surface fluency, but the discriminative evaluation target
+shifts to the semantics of productive derivation, and LLM-judged error
+counts must themselves be validated — judge-panel disagreement is not noise
+but a measurable evaluation-theoretic result. We release prompts,
+generations, all three judge outputs, dictionary, and scorer.
 
-**Status:** numbers final for round 1–3; vendor-independent judge pending
-(provider outage) — rankings reported with sensitivity analysis regardless.
+**Status:** all three judge passes complete (36 texts × 3 judges);
+numbers final. esp-kul closed.
 
 ---
 
