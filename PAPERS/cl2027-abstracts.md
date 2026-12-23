@@ -67,16 +67,38 @@ compound/derivation density in web-era text. [Analysis in progress.]
 
 ---
 
-## Paper 2 — sketch (~600 chars)
+## Paper 2 — full abstract draft v1 (~2,850 chars)
 
-**Title (working):** Review-Arbitrated Corpus Mining: Building a
-Citation-Verified Dictionary for a Constructed Language
+**Title:** Review-Arbitrated Corpus Mining: Building a Citation-Verified
+Dictionary for a Constructed Language
 
-We describe a corpus-driven lexicography pipeline for Esperanto: candidate
-mining from an aligned literary+Wikipedia corpus, tiered queueing by
-evidence strength, batch human review with arbitration, and machine
-verification of every grammar citation (45/45). The result is a 47,754-entry
-dictionary with 0 duplicate headwords; we document threshold tuning against
-measured rejection rates (stopping at ~15% rejects) and the reproducibility
-discipline (seeded pipelines, re-run-stable outputs) needed to audit each
-batch. Completed; ready to draft.
+**Abstract (draft v1, 2026-12-17):**
+
+Large constructed-language communities lack the lexicographic infrastructure
+of natural languages: no academy-maintained large dictionary reflects actual
+usage, and machine-readable lexical resources lag decades behind the text
+record. We present a corpus-driven lexicography pipeline that mines,
+verifies, and human-arbitrates dictionary entries at scale, applied to
+Esperanto. Candidates are extracted from an aligned corpus of early-1900s
+literature and contemporary Wikipedia (~13M words) via morphological
+decomposition with an affix-aware stemmer, then queued in tiers by evidence
+strength (multi-source literary citation > single-source > Wikipedia-only).
+Each batch is reviewed by a human arbiter with explicit rejection classes
+(foreign borrowings, inflected forms mis-parsed as roots, names, scanning
+errors, misspellings), and every accepted entry carries machine-verified
+grammatical citations resolvable back to corpus lines (45/45 verification
+passes). The result is a 47,754-entry dictionary with zero duplicate
+headwords, of which ~20,300 entries (~43%) were added by the pipeline's
+later batches — evidence that systematic mining of even a modest corpus
+yields lexical coverage no curated resource currently offers. We document
+the quality-control findings that generalise beyond Esperanto: (1) rejection
+rates rise monotonically with candidate rank, giving a principled stopping
+rule (we halt at ~15% rejects); (2) word-formation ambiguity (incorrect
+root/affix splits) is the dominant systematic error and is best handled by
+post-hoc override lists rather than improved automatic segmentation; (3)
+single-source literary evidence saturates as a filter once high-frequency
+candidates are exhausted, and multi-source or cross-register evidence is
+required to keep precision stable. The full pipeline is seeded and
+re-run-stable: every batch can be regenerated bit-identically for audit. We
+release the dictionary, mining code, review verdicts, and per-entry
+citations.
