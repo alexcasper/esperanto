@@ -55,3 +55,6 @@ RAW/wp-*.txt
 /esp_claude/
 /esp_gemini/
 /esp_glm/
+
+# lane sweep fix-mode (alex ruling 2026-12-23)
+RAW/hf-ffatty-eowiki-full/
